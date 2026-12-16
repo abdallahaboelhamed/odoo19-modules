@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="appointment_wizard_form_view" model="ir.ui.view">
+        <field name="name">appointment.wizard.form.view</field>
+        <field name="model">appointment.wizard</field>
+        <field name='arch' type='xml'>
+            <form>
+                <div invisible="message == ''" role="alert" class="alert alert-info">
+                    <field name="message" />
+                </div>
+                <group>
+                    <group>
+                        <field name="patient_id" invisible="1"/>
+                        <field name="appointment_time" required="1"/>
+                    </group>
+                    <group>
+                        <field name="days_availability_ids" invisible="1"/>
+                        <field name="doctor_id" required="1"/>
+                    </group>
+                </group>
+                <footer>
+                    <button string="Create Appointment" type="object" name="set_appointment"/>
+                    <button string="Cancel" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record id="appointment_wizard_action" model="ir.actions.act_window">
+        <field name="name">Create Appointment</field>
+        <field name="res_model">appointment.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="appointment_wizard_form_view"/>
+        <field name="target">new</field>
+    </record>
+</odoo>

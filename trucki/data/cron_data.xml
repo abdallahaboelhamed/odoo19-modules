@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="cron_trucki_document_expiry" model="ir.cron">
+        <field name="name">Trucki: update document expiry status</field>
+        <field name="model_id" ref="model_trucki_document_tracker"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_check_document_expiry()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+    <record id="cron_trucki_maintenance_km" model="ir.cron">
+        <field name="name">Trucki: service-due KM alerts</field>
+        <field name="model_id" ref="model_trucki_document_tracker"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_check_maintenance_km()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+</odoo>

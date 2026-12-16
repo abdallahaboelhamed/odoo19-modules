@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_trucki_route" model="ir.sequence"><field name="name">Trucki Route</field><field name="code">trucki.route</field><field name="prefix">RTE-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_discharge" model="ir.sequence"><field name="name">Trucki Discharge Customer</field><field name="code">trucki.discharge.customer</field><field name="prefix">DC-</field><field name="padding">5</field></record>
+    <record id="seq_trucki_contract" model="ir.sequence"><field name="name">Trucki Contract</field><field name="code">trucki.contract</field><field name="prefix">CTR-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_trip_order" model="ir.sequence"><field name="name">Trucki Trip Order</field><field name="code">trucki.trip.order</field><field name="prefix">TO-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_trip" model="ir.sequence"><field name="name">Trucki Trip</field><field name="code">trucki.trip</field><field name="prefix">TRP-%(year)s-</field><field name="padding">5</field></record>
+    <record id="seq_trucki_expense" model="ir.sequence"><field name="name">Trucki Trip Expense</field><field name="code">trucki.trip.expense</field><field name="prefix">EXP-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_fuel" model="ir.sequence"><field name="name">Trucki Fuel Log</field><field name="code">trucki.fuel.log</field><field name="prefix">FUEL-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_weighbridge" model="ir.sequence"><field name="name">Trucki Weighbridge Log</field><field name="code">trucki.weighbridge.log</field><field name="prefix">WB-%(year)s-</field><field name="padding">5</field></record>
+    <record id="seq_trucki_advance" model="ir.sequence"><field name="name">Trucki Driver Advance</field><field name="code">trucki.driver.advance</field><field name="prefix">ADV-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_claim" model="ir.sequence"><field name="name">Trucki Cargo Claim</field><field name="code">trucki.cargo.claim</field><field name="prefix">CCL-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_breakdown" model="ir.sequence"><field name="name">Trucki Breakdown Report</field><field name="code">trucki.breakdown.report</field><field name="prefix">BDR-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_document" model="ir.sequence"><field name="name">Trucki Document Tracker</field><field name="code">trucki.document.tracker</field><field name="prefix">DOC-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_attach" model="ir.sequence"><field name="name">Trucki Head Trailer Attach</field><field name="code">trucki.head.trailer.attach</field><field name="prefix">HTA-%(year)s-</field><field name="padding">4</field></record>
+    <record id="seq_trucki_tirelog" model="ir.sequence"><field name="name">Trucki Tire Log</field><field name="code">trucki.tire.log</field><field name="prefix">TIRE-LOG-%(year)s-</field><field name="padding">4</field></record>
+</odoo>

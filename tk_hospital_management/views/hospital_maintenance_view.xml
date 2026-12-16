@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="hospital_maintenance_form_view" model="ir.ui.view">
+            <field name="name">hospital.maintenance.form.view</field>
+            <field name="model">hospital.maintenance</field>
+            <field name="arch" type="xml">
+                <form string="ModelTitle">
+                    <header>
+
+                        <button name="action_close" type="object" string="Close Request"
+                                invisible="stage in ['close', 'cancel']"/>
+                        <button name="action_cancel" type="object" string="Cancel Request" class="btn-outline-danger"
+                                invisible="stage in ['close', 'cancel']"/>
+                        <button name="action_bill" type="object" string="Create Bill"
+                                invisible="stage in ['close', 'cancel']"/>
+                        <field name="stage" widget="statusbar" statusbar_visible="requested,close"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button class="oe_stat_button" type="object" name="action_view_bill"
+                                    icon="fa-users">
+                                <field name="view_bill" string='Bills' widget="statinfo"/>
+                            </button>
+                        </div>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="seq_no"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <group>
+                                <field name="type" required="1" widget="radio" options="{'horizontal': True}"
+                                       readonly="stage in ['close', 'cancel']"/>
+                                <field name="maintenance_date" required="1" readonly="stage in ['close', 'cancel']"/>
+                            </group>
+                            <group>
+                                <field name="days_availability_ids" invisible="1"/>
+                                <field name="cleaner_id" required="1" string="Employee"
+                                       readonly="stage in ['close', 'cancel']"/>
+                                <field name="supplier_id" required="1" readonly="stage in ['close', 'cancel']"/>
+                            </group>
+                        </group>
+                        <group>
+                            <group>
+                                <field name="description" readonly="stage in ['close', 'cancel']"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="hospital_maintenance_tree_view" model="ir.ui.view">
+            <field name="name">hospital.maintenance.tree.view</field>
+            <field name="model">hospital.maintenance</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="seq_no" string="Maintenance Order No."/>
+                    <field name="cleaner_id" string="Employee"/>
+                    <field name="supplier_id" string="Supplier"/>
+                    <field name="type"/>
+                    <field name="stage" widget="badge" string="Status" decoration-success="stage == 'close'"
+                           decoration-warning="stage == 'requested'"
+                           decoration-danger="stage == 'cancel'"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="hospital_maintenance_search_view" model="ir.ui.view">
+            <field name="name">hospital.maintenance.search.view</field>
+            <field name="model">hospital.maintenance</field>
+            <field name="arch" type="xml">
+                <search string="ModelTitle">
+                    <field name="seq_no"/>
+                    <field name="type"/>
+                    <filter string="Close" name="close" domain="[('stage', '=', 'close')]"/>
+                    <filter string="Cancel" name="cancel" domain="[('stage', '=', 'cancel')]"/>
+                    <filter string="Requested" name="requested" domain="[('stage', '=', 'requested')]"/>
+                    <group>
+                        <filter string="Stage" name="stage" context="{'group_by': 'stage'}"/>
+                        <filter string="Type" name="type" context="{'group_by': 'type'}"/>
+                        <filter string="Employee" name="employee" context="{'group_by': 'cleaner_id'}"/>
+                        <filter string="Supplier" name="supplier" context="{'group_by': 'supplier_id'}"/>
+                    </group>
+                    <searchpanel>
+                        <field name="stage" string="Status" select="multi" enable_counters="1" icon="fa-filter"/>
+                    </searchpanel>
+                </search>
+            </field>
+        </record>
+
+        <record id="hospital_maintenance_action" model="ir.actions.act_window">
+            <field name="name">Maintenance Orders</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">hospital.maintenance</field>
+            <field name="view_mode">list,form,search</field>
+        </record>
+
+
+    </data>
+</odoo>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="appointment_confirmed_mail_template" model="mail.template">
+            <field name="name">Hospital Management: Appointment Confirmed Information Mail Template</field>
+            <field name="model_id" ref="tk_hospital_management.model_confirm_appointment_wizard"/>
+            <field name="subject">Appointment Confirmation at {{ object.company_id.name }}</field>
+            <field name="email_from">{{object.company_id.email}}</field>
+            <field name="email_to">{{ object.patient_id.email }}</field>
+            <field name="body_html" type="html">
+                <table style="width:100%">
+                    <tr>
+                        <td>
+                            Dear
+                            <t t-out="object.patient_name"/>,
+                        </td>
+                    </tr>
+                </table>
+                <hr/>
+                <p>
+                    This email to inform you that your appointment has been confirmed at
+                    <t t-out="object.company_id.name"/>.
+                </p>
+                <strong>Appointment Details:</strong>
+                <ul>
+                    <li>
+                        <strong>Date &amp; Time:</strong>
+                        <span t-field="object.confirm_appointment_time"/>
+                    </li>
+                    <li>
+                        <strong>Location:</strong>
+                        <t t-if="object.company_id.street">
+                            <span t-field="object.company_id.street"/>,
+                        </t>
+                        <t t-if="object.company_id.city">
+                            <span t-field="object.company_id.city"/>,
+                        </t>
+                        <t t-if="object.company_id.state_id">
+                            <span t-field="object.company_id.state_id.code"/>,
+                        </t>
+                        <t t-if="object.company_id.country_id">
+                            <span t-field="object.company_id.country_id.name"/>
+                        </t>
+                    </li>
+                    <li>
+                        <strong>Appointment Ref.:</strong>
+                        <t t-out="object.appointment_id.appointment_seq"/>
+                    </li>
+                </ul>
+                <p>
+                    <strong>Please arrive 15 minutes early at
+                        <t t-out="object.company_id.name"/>
+                        and bring an ID proof with you.
+                    </strong>
+                </p>
+                <p>
+                    If you need to reschedule or cancel, contact us at
+                    <t t-out="object.company_id.phone"/>
+                    or
+                    <t t-out="object.company_id.email"/>
+                    at least 24 hours in advance.
+                </p>
+                <p>
+                    Thank you for choosing
+                    <t t-out="object.company_id.name"/>
+                    for your healthcare needs. We're committed to
+                    providing you with exceptional care and support. See you soon!
+                </p>
+                <h4>
+                    Best regards,
+                </h4>
+                <hr/>
+                <span>
+                    <h4>
+                        <t t-out="object.company_id.name"/>
+                    </h4>
+                    <t t-out="object.company_id.phone"/>
+                    <br/>
+                    <t t-out="object.company_id.email"/>
+                    <br/>
+                    <t t-out="object.company_id.website"/>
+                </span>
+            </field>
+        </record>
+    </data>
+</odoo>

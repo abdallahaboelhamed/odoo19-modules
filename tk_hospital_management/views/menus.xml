@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <!-- Main Menu -->
+    <menuitem id="main_menu_hospital_management"
+              name="Hospital"
+              web_icon="tk_hospital_management,static/description/icon.png"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_doctor,tk_hospital_management.hospital_nurse,tk_hospital_management.hospital_therapist,tk_hospital_management.hospital_pharmacist,tk_hospital_management.hospital_lab_technician"/>
+
+    <!--Dashboard Menu-->
+    <menuitem id="menu_hospital_dashboard"
+              name="Statistics"
+              sequence="0"
+              action="action_hospital_dashboard"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist"
+              parent="main_menu_hospital_management"/>
+
+    <menuitem id="menu_hospital_appointment"
+              name="Appointments"
+              sequence="5"
+              action="hospital_appointment_action"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist"
+              parent="main_menu_hospital_management"/>
+
+    <menuitem name="Cases" id="menu_hospital_case"
+              parent="main_menu_hospital_management"
+              action="patient_case_action"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_doctor,tk_hospital_management.hospital_nurse,tk_hospital_management.hospital_therapist"
+              sequence="10"/>
+    <menuitem id="menu_hospital_patient"
+              name="Patients"
+              parent="main_menu_hospital_management"
+              action="hospital_patient_action"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_doctor,tk_hospital_management.hospital_nurse,tk_hospital_management.hospital_therapist"
+              sequence="15"/>
+    <menuitem id="menu_hospital_patient_report"
+              name="Medical Reports"
+              parent="main_menu_hospital_management"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_lab_technician"
+              action="patient_report_action"
+              sequence="20"/>
+
+    <!--Staff-->
+    <menuitem id="menu_hospital_staff"
+              name="Medical Staff"
+              parent="main_menu_hospital_management"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_doctor"
+              sequence="25"/>
+    <menuitem id="menu_staff_doctor"
+              name="Doctors"
+              parent="menu_hospital_staff"
+              action="doctor_staff_action"
+              sequence="1"/>
+    <menuitem id="menu_staff_nurse"
+              name="Nurses"
+              parent="menu_hospital_staff"
+              action="nurse_staff_action"
+              sequence="2"/>
+    <menuitem id="menu_staff_therapist"
+              name="Therapists"
+              parent="menu_hospital_staff"
+              action="therapist_staff_action"
+              sequence="3"/>
+    <menuitem id="menu_staff_employee"
+              name="Support Staff"
+              parent="menu_hospital_staff"
+              action="employee_staff_action"
+              sequence="4"/>
+
+    <!-- Prescription Report-->
+    <menuitem id="menu_pharmacy"
+              name="Pharmacy"
+              parent="main_menu_hospital_management"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_pharmacist,tk_hospital_management.hospital_doctor"
+              sequence="30"/>
+    <menuitem name="Prescriptions"
+              id="menu_hospital_prescription"
+              parent="menu_pharmacy"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_pharmacist"
+              action="hospital_prescription_action"
+              sequence="1"/>
+    <menuitem id="menu_medicine_product"
+              name="Medicines Details"
+              parent="menu_pharmacy"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_pharmacist"
+              action="medicine_product_action"/>
+    <menuitem name="Medicament Groups"
+              id="menu_medicament_group"
+              parent="menu_pharmacy"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist,tk_hospital_management.hospital_doctor"
+              action="medicament_group_action"/>
+
+    <!-- Excel - Report-->
+    <menuitem id="menu_hospital_report"
+              name="Reports"
+              parent="main_menu_hospital_management"
+              groups="tk_hospital_management.hospital_manager"
+              sequence="35"/>
+    <menuitem id="menu_appointment_report"
+              name="Cases Details"
+              parent="menu_hospital_report"
+              action="appointment_details_wizard_action"
+              sequence="1"/>
+    <!-- Maintenance-->
+    <menuitem name="Maintenance Orders"
+              id="menu_hospital_maintenance"
+              parent="main_menu_hospital_management"
+              groups="tk_hospital_management.hospital_manager,tk_hospital_management.hospital_receptionist"
+              action="hospital_maintenance_action"
+              sequence="40"/>
+
+    <!-- Configuration Menu-->
+    <menuitem id="menu_hospital_configuration"
+              name="Configurations"
+              parent="main_menu_hospital_management"
+              groups="tk_hospital_management.hospital_manager"
+              sequence="45"/>
+    <!-- Surgery Details-->
+    <menuitem id="menu_hospital_surgeries_configuration"
+              name="Surgery Details"
+              parent="menu_hospital_configuration"/>
+    <menuitem name='Surgery Details'
+              id="menu_surgery_details"
+              parent="menu_hospital_surgeries_configuration"
+              action="surgery_details_action"/>
+    <menuitem id="menu_surgery_tag"
+              name="Surgery Tags"
+              parent="menu_hospital_surgeries_configuration"
+              action="surgery_tag_action"/>
+
+    <menuitem id="menu_hospital_disease_configuration"
+              name="Diseases"
+              parent="menu_hospital_configuration"/>
+    <menuitem id="menu_hospital_disease"
+              name="Diseases Details"
+              parent="menu_hospital_disease_configuration"
+              action="disease_details_action"/>
+
+    <menuitem id="menu_hospital_treatment_configuration"
+              name="Treatments"
+              parent="menu_hospital_configuration"/>
+    <menuitem id="menu_hospital_treatment_type"
+              name="Treatment Types"
+              parent="menu_hospital_treatment_configuration"
+              action="treatment_type_action"/>
+
+    <menuitem id="menu_hospital_vaccine_configuration"
+              name="Vaccines"
+              parent="menu_hospital_configuration"/>
+    <menuitem id="menu_hospital_patient_vaccine"
+              name="Vaccine Details"
+              parent="menu_hospital_vaccine_configuration"
+              action="patient_vaccine_action"/>
+
+
+    <!-- Report Configuration-->
+    <menuitem id="menu_hospital_report_configuration"
+              name="Reports"
+              parent="menu_hospital_configuration"/>
+    <menuitem id="menu_hospital_medical_report"
+              name="Medical Reports"
+              parent="menu_hospital_report_configuration"
+              action="medical_report_action"/>
+
+    <menuitem id="menu_hospital_misc_configuration"
+              name="Medicines"
+              parent="menu_hospital_configuration"/>
+    <menuitem name='Intake Medicines'
+              id="menu_intake_medicine"
+              parent="menu_hospital_misc_configuration"
+              action="intake_medicine_action"/>
+
+
+    <menuitem id="menu_hospital_room_configuration"
+              name="Rooms"
+              parent="menu_hospital_configuration"/>
+    <menuitem id="menu_hospital_room"
+              name="Rooms"
+              parent="menu_hospital_room_configuration"
+              action="hospital_room_action"/>
+
+
+</odoo>

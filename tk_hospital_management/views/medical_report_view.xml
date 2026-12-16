@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="medical_report_form_view" model="ir.ui.view">
+        <field name="name">medical.report.form.view</field>
+        <field name="model">medical.report</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1>
+                            <field name="name" placeholder="Report Name" required="1"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id" invisible="1"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="price"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="medical_report_tree_view" model="ir.ui.view">
+        <field name="name">medical.report.tree.view</field>
+        <field name="model">medical.report</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="price"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="medical_report_action" model="ir.actions.act_window">
+        <field name="name">Medical Reports</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">medical.report</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

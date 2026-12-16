@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="trucki.Dashboard">
+        <div class="o_trucki_dashboard overflow-auto h-100 p-3 bg-view">
+            <div class="d-flex flex-wrap gap-2 align-items-end mb-3">
+                <h3 class="me-auto mb-0">Trucki Dashboard</h3>
+                <div><label class="form-label small mb-0">From</label><input type="date" class="form-control form-control-sm" t-att-value="state.filters.date_from" t-on-change="(ev) => this.onFilter(ev, 'date_from')"/></div>
+                <div><label class="form-label small mb-0">To</label><input type="date" class="form-control form-control-sm" t-att-value="state.filters.date_to" t-on-change="(ev) => this.onFilter(ev, 'date_to')"/></div>
+                <div><label class="form-label small mb-0">Truck Head</label>
+                    <select class="form-select form-select-sm" t-on-change="(ev) => this.onFilter(ev, 'truck_id')">
+                        <option value="">All</option>
+                        <t t-foreach="state.options.trucks" t-as="o" t-key="o.id"><option t-att-value="o.id" t-esc="o.display_name"/></t>
+                    </select></div>
+                <div><label class="form-label small mb-0">Driver</label>
+                    <select class="form-select form-select-sm" t-on-change="(ev) => this.onFilter(ev, 'driver_id')">
+                        <option value="">All</option>
+                        <t t-foreach="state.options.drivers" t-as="o" t-key="o.id"><option t-att-value="o.id" t-esc="o.name"/></t>
+                    </select></div>
+                <div><label class="form-label small mb-0">Customer</label>
+                    <select class="form-select form-select-sm" t-on-change="(ev) => this.onFilter(ev, 'partner_id')">
+                        <option value="">All</option>
+                        <t t-foreach="state.options.customers" t-as="o" t-key="o.id"><option t-att-value="o.id" t-esc="o.display_name"/></t>
+                    </select></div>
+                <button class="btn btn-sm btn-primary" t-on-click="openTrips">Open Trips</button>
+            </div>
+
+            <t t-if="state.data">
+                <div class="row g-2 mb-3">
+                    <t t-foreach="tiles" t-as="tile" t-key="tile.key">
+                        <div class="col-6 col-md-4 col-xl-2">
+                            <div t-attf-class="card h-100 border-start border-4 trucki-tile-{{tile.color}}">
+                                <div class="card-body py-2">
+                                    <div class="text-muted small" t-esc="tile.label"/>
+                                    <div class="fs-4 fw-bold" t-esc="tile.value"/>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-lg-8"><div class="card"><div class="card-header fw-bold">Revenue vs Cost — last 12 months</div>
+                        <div class="card-body" style="height:280px"><canvas t-ref="trend"/></div></div></div>
+                    <div class="col-lg-4"><div class="card"><div class="card-header fw-bold">Fleet Utilisation (truck heads)</div>
+                        <div class="card-body" style="height:280px"><canvas t-ref="util"/></div></div></div>
+                </div>
+
+                <div class="card mb-3"><div class="card-header fw-bold">Risk &amp; Compliance <span class="text-muted small">(click to open)</span></div>
+                    <div class="card-body"><div class="row g-2">
+                        <t t-foreach="state.data.risk" t-as="r" t-key="r.key">
+                            <div class="col-6 col-md-3">
+                                <div t-attf-class="p-2 rounded border text-center o_trucki_risk {{r.count ? 'border-' + r.level + ' text-' + r.level : 'text-muted'}}" role="button" t-on-click="() => this.openRisk(r)">
+                                    <div class="fs-3 fw-bold" t-esc="r.count"/><div class="small" t-esc="r.label"/>
+                                </div>
+                            </div>
+                        </t>
+                    </div></div></div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-lg-8"><div class="card"><div class="card-header fw-bold">Truck Head Performance</div>
+                        <div class="table-responsive"><table class="table table-sm table-hover mb-0">
+                            <thead><tr><th>Truck</th><th class="text-end">Trips</th><th class="text-end">Tons</th><th class="text-end">KM</th><th class="text-end">km/L</th><th class="text-end">Revenue</th><th class="text-end">Cost</th><th class="text-end">Profit</th><th class="text-end">Margin</th></tr></thead>
+                            <tbody>
+                                <t t-foreach="state.data.trucks" t-as="r" t-key="r.id">
+                                    <tr><td t-esc="r.name"/><td class="text-end" t-esc="r.trips"/><td class="text-end" t-esc="num(r.tons)"/><td class="text-end" t-esc="num(r.km)"/><td class="text-end" t-esc="num(r.km_per_liter)"/>
+                                        <td class="text-end" t-esc="money(r.revenue)"/><td class="text-end" t-esc="money(r.cost)"/>
+                                        <td t-attf-class="text-end fw-bold {{r.profit &lt; 0 ? 'text-danger' : 'text-success'}}" t-esc="money(r.profit)"/>
+                                        <td class="text-end"><t t-esc="r.margin_pct"/>%</td></tr>
+                                </t>
+                                <tr t-if="!state.data.trucks.length"><td colspan="9" class="text-center text-muted p-3">No trips in this period.</td></tr>
+                            </tbody></table></div></div></div>
+                    <div class="col-lg-4">
+                        <div class="card mb-3"><div class="card-header fw-bold">Trip Billing (completed trips)</div>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between"><span>Unbilled</span><b t-esc="money(state.data.billing.unbilled)"/></li>
+                                <li class="list-group-item d-flex justify-content-between"><span>Prepared</span><b t-esc="money(state.data.billing.prepared)"/></li>
+                                <li class="list-group-item d-flex justify-content-between"><span>Invoiced</span><b t-esc="money(state.data.billing.invoiced)"/></li>
+                                <li class="list-group-item d-flex justify-content-between"><span>Paid</span><b t-esc="money(state.data.billing.paid)"/></li>
+                            </ul></div>
+                        <div class="card"><div class="card-header fw-bold">Top Customers</div>
+                            <ul class="list-group list-group-flush">
+                                <t t-foreach="state.data.customers" t-as="c" t-key="c.name">
+                                    <li class="list-group-item d-flex justify-content-between"><span><t t-esc="c.name"/> <span class="text-muted small">(<t t-esc="c.trips"/>)</span></span><b t-esc="money(c.revenue)"/></li>
+                                </t>
+                            </ul></div>
+                    </div>
+                </div>
+            </t>
+            <div t-if="state.loading" class="text-center text-muted p-4">Loading…</div>
+        </div>
+    </t>
+</templates>

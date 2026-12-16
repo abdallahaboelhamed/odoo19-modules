@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="prescription_qweb_report_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <style>
+                            tr.noBorder td {
+                            border: 0;
+                            }
+                            table {
+                            border-collapse: collapse;
+                            width: 100%;
+                            }
+                            th, td {
+                            padding: 8px;
+                            text-align: left;
+                            border-bottom: 1px solid #ddd;
+                            }
+                        </style>
+                        <h1 class="text-center mb-4 display-6">Prescription -
+                            <span t-field="doc.prescription_no"/>
+                        </h1>
+                        <div class="row">
+                            <div class="col-6">
+                                <div class="row my-1">
+                                    <div class="col-5">
+                                        <span>Doctor</span>
+                                    </div>
+                                    <div class="col-2">
+                                        <span>:</span>
+                                    </div>
+                                    <div class="col-5">
+                                        <strong>
+                                            <span t-field="doc.doctor_id"/>
+                                        </strong>
+                                    </div>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-5">
+                                        <span>Case</span>
+                                    </div>
+                                    <div class="col-2">
+                                        <span>:</span>
+                                    </div>
+                                    <div class="col-5">
+                                        <strong>
+                                            <span t-field="doc.case_id"/>
+                                        </strong>
+                                    </div>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-5">
+                                        <span>Phone No.</span>
+                                    </div>
+                                    <div class="col-2">
+                                        <span>:</span>
+                                    </div>
+                                    <div class="col-5">
+                                        <strong>
+                                            <span t-field="doc.phone"/>
+                                        </strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-5 ms-3">
+                                <div class="row my-1">
+                                    <div class="col-5">
+                                        <span>Date</span>
+                                    </div>
+                                    <div class="col-2">
+                                        <span>:</span>
+                                    </div>
+                                    <div class="col-5">
+                                        <strong>
+                                            <span t-field="doc.prescription_date"/>
+                                        </strong>
+                                    </div>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-5">
+                                        <span>Patient</span>
+                                    </div>
+                                    <div class="col-2">
+                                        <span>:</span>
+                                    </div>
+                                    <div class="col-5">
+                                        <strong>
+                                            <span t-field="doc.patient_id"/>
+                                        </strong>
+                                    </div>
+                                </div>
+                                <t t-if="doc.email">
+                                    <div class="row my-1">
+                                        <div class="col-5">
+                                            <span>Email</span>
+                                        </div>
+                                        <div class="col-2">
+                                            <span>:</span>
+                                        </div>
+                                        <div class="col-5">
+                                            <strong>
+                                                <span t-field="doc.email"/>
+                                            </strong>
+                                        </div>
+                                    </div>
+                                </t>
+                            </div>
+                        </div>
+
+                        <br/>
+                        <h6 style="background-color:#e9ecef;" class="py-1">
+                            <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                          rx="1" transform="rotate(-180 18 13)"
+                                          fill="currentColor"/>
+                                    <path
+                                            d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                            fill="currentColor"/>
+                                </svg>
+                            </span>
+                            Prescription Details
+                        </h6>
+                        <br/>
+                        <table class="table table-light">
+                            <tr>
+                                <th>
+                                    <strong>Medicine</strong>
+                                </th>
+                                <th>
+                                    <strong>Intake Time</strong>
+                                </th>
+                                <th>
+                                    <strong>Qty.</strong>
+                                </th>
+                                <th>
+                                    <strong>Form</strong>
+                                </th>
+                                <th>
+                                    <strong>Duration</strong>
+                                </th>
+                                <th>
+                                    <strong>Frequency</strong>
+                                </th>
+
+                            </tr>
+                            <t t-foreach="doc.prescription_line_ids" t-as="rec">
+                                <tr>
+                                    <td>
+                                        <span t-field="rec.product_id"/>
+                                    </td>
+                                    <td>
+                                        <span t-field="rec.intake_ids"/>
+                                    </td>
+                                    <td>
+                                        <span t-field="rec.quantity"/>
+                                    </td>
+                                    <td>
+                                        <span t-field="rec.form"/>
+                                    </td>
+                                    <td>
+                                        <span t-field="rec.duration"/>
+                                    </td>
+                                    <td>
+                                        <span t-field="rec.frequency"/>
+                                    </td>
+                                </tr>
+                            </t>
+                        </table>
+                    </div>
+
+                </t>
+                <div class="page">
+                    <t t-if="doc.invoice_id">
+                        <t t-set="docs" t-value="doc.invoice_id"/>
+                        <t t-call="account.report_invoice_with_payments"/>
+                    </t>
+                </div>
+            </t>
+
+        </t>
+    </template>
+    <record id="medicine_prescription_qweb_report_template" model="ir.actions.report">
+        <field name="name">Prescription</field>
+        <field name="model">hospital.prescription</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">tk_hospital_management.prescription_qweb_report_template</field>
+        <field name="report_file">tk_hospital_management.prescription_qweb_report_template</field>
+        <field name="binding_model_id" ref="model_hospital_prescription"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">'Print Prescription'</field>
+    </record>
+
+</odoo>

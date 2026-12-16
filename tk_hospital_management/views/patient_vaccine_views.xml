@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="patient_vaccine_form_view" model="ir.ui.view">
+            <field name="name">patient.vaccine.form.view</field>
+            <field name="model">patient.vaccine</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="name" placeholder="e.g.Vaccine Name"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <group>
+                                <field name="charges"/>
+                                <field name="currency_id" invisible="1"/>
+                            </group>
+                            <group>
+                                <field name="company_id" invisible="1"/>
+                            </group>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="patient_vaccine_tree_view" model="ir.ui.view">
+            <field name="name">patient.vaccine.tree.view</field>
+            <field name="model">patient.vaccine</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="name"/>
+                    <field name="charges"/>
+                    <field name="company_id" column_invisible="1"/>
+                    <field name="currency_id" column_invisible="1"/>
+                </list>
+            </field>
+        </record>
+        <record id="patient_vaccine_action" model="ir.actions.act_window">
+            <field name="name">Patient Vaccines</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">patient.vaccine</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+    </data>
+</odoo>

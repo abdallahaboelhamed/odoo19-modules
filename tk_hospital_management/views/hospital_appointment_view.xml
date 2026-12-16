@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="hospital_appointment_view_form" model="ir.ui.view">
+            <field name="name">hospital_appointment_view_form</field>
+            <field name="model">hospital.appointment</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+                        <field name="state" widget="statusbar" nolabel="1" statusbar_visible="draft,confirmed"/>
+                        <button name="%(confirm_appointment_wizard_action)d" type="action"
+                                string="Confirm Appointment" invisible="state in ['confirmed', 'cancel']"
+                                class="btn-success"/>
+                        <button name="action_cancel" type="object" string="Cancel"
+                                invisible="state in ['confirmed', 'cancel']"
+                                class="btn-danger"/>
+                        <button name="action_reset_to_draft" string="Reset to Draft" class="btn-primary"
+                                invisible="state != 'cancel'" type="object"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button class="oe_stat_button" type="object" name="action_patient_view"
+                                    icon="fa-user" string="Patient" invisible="not patient_id">
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_case_view"
+                                    icon="fa-clipboard" string="Case" invisible="not case_id">
+                            </button>
+                        </div>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="name" placeholder="Enter Name" nolabel="1"
+                                       readonly="state in ['confirmed', 'cancel']"/>
+                            </h1>
+                            <h4>
+                                <field name="appointment_seq" readonly="1"/>
+                            </h4>
+                        </div>
+                        <group>
+                            <group>
+                                <field name="phone" required="1" readonly="state in ['confirmed', 'cancel']"/>
+                                <field name="email" required="1" readonly="state in ['confirmed', 'cancel']"/>
+                            </group>
+                            <group>
+                                <field name="message" readonly="state in ['confirmed', 'cancel']"/>
+                                <field name="patient_id" readonly="1" invisible="1"/>
+                                <field name="case_id" readonly="1" invisible="1"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="hospital_appointment_view_tree" model="ir.ui.view">
+            <field name="name">hospital_appointment_view_tree</field>
+            <field name="model">hospital.appointment</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="appointment_seq"/>
+                    <field name="name"/>
+                    <field name="phone"/>
+                    <field name="email"/>
+                    <field name="state" widget="badge" decoration-success="state == 'confirmed'"
+                           decoration-info="state == 'draft'" string="Status"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="hospital_appointment_view_search" model="ir.ui.view">
+            <field name="name">hospital.appointment.search.view</field>
+            <field name="model">hospital.appointment</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="appointment_seq"/>
+                    <field name="name"/>
+                    <field name="phone"/>
+                    <field name="email"/>
+                    <filter string="Draft" name="draft" domain="[('state','=','draft')]"/>
+                    <filter string="Confirmed" name="confirmed" domain="[('state','=','confirmed')]"/>
+                    <group>
+                        <filter string="Status" name="state" context="{'group_by':'state'}"/>
+                    </group>
+                    <searchpanel>
+                        <field name="state" string="Status" select="multi" enable_counters="1" icon="fa-filter"/>
+                    </searchpanel>
+                </search>
+            </field>
+        </record>
+
+        <record id="hospital_appointment_action" model="ir.actions.act_window">
+            <field name="name">Appointments</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">hospital.appointment</field>
+            <field name="view_mode">list,form</field>
+        </record>
+    </data>
+</odoo>

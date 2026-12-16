@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <data noupdate="1">
+        <record id="product_category_hospital" model="product.category">
+            <field name="name">Medical</field>
+        </record>
+        <record id="room_product_1" model="product.product">
+            <field name="name">Room</field>
+            <field name="type">service</field>
+            <field name="categ_id" ref="tk_hospital_management.product_category_hospital"/>
+        </record>
+        <record id="consultancy_product_1" model="product.product">
+            <field name="name">Consultancy</field>
+            <field name="type">service</field>
+            <field name="categ_id" ref="tk_hospital_management.product_category_hospital"/>
+        </record>
+        <record id="report_product_1" model="product.product">
+            <field name="name">Report</field>
+            <field name="type">service</field>
+            <field name="categ_id" ref="tk_hospital_management.product_category_hospital"/>
+        </record>
+        <record id="surgery_product_1" model="product.product">
+            <field name="name">Surgery</field>
+            <field name="type">service</field>
+            <field name="categ_id" ref="tk_hospital_management.product_category_hospital"/>
+        </record>
+        <record id="treatment_product_1" model="product.product">
+            <field name="name">Treatment</field>
+            <field name="type">service</field>
+            <field name="categ_id" ref="tk_hospital_management.product_category_hospital"/>
+        </record>
+        <record id="vaccination_product_1" model="product.product">
+            <field name="name">Vaccine</field>
+            <field name="type">service</field>
+            <field name="categ_id" ref="tk_hospital_management.product_category_hospital"/>
+        </record>
+    </data>
+</odoo>

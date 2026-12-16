@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="medicament_group_view_form" model="ir.ui.view">
+            <field name="name">medicament_group_view_form</field>
+            <field name="model">medicament.group</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_title">
+                            <label for="disease_id"/>
+                            <h1>
+                                <field name="disease_id" placeholder="Disease Name" required="1"/>
+                            </h1>
+                        </div>
+                        <notebook>
+                            <page string="Medicines">
+                                <field name="medicine_line_ids">
+                                    <list editable="top">
+                                        <field name="medicine_id" required="1"/>
+                                        <field name="intake_ids" required="1" widget="many2many_tags"/>
+                                        <field name="frequency"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="medicament_group_view_tree" model="ir.ui.view">
+            <field name="name">medicament_group_view_tree</field>
+            <field name="model">medicament.group</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="disease_id"/>
+                    <field name="medicine_line_ids" required="1" widget="many2many_tags"/>
+                </list>
+            </field>
+        </record>
+        <record id="medicament_group_action" model="ir.actions.act_window">
+            <field name="name">Medicament Groups</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">medicament.group</field>
+            <field name="view_mode">list,form</field>
+        </record>
+    </data>
+</odoo>

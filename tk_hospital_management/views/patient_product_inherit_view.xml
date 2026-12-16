@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="patient_product_inherit_form_view" model="ir.ui.view">
+            <field name="name">patient.report.inherit.form.view</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="product.product_normal_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//label[@for='purchase_ok']" position="after">
+                    <span class="d-inline-block">
+                        <field name="is_medicine"/>
+                        <label for="is_medicine"/>
+                    </span>
+                </xpath>
+                <xpath expr="//notebook/page[@name='invoicing']" position="after">
+                    <page name="medicine" string="Medicine" invisible="not is_medicine">
+                        <group>
+                            <group>
+                                <field name="medicine_form"/>
+                                <field name="pack_size"/>
+                            </group>
+                        </group>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+        <record id="medicine_product_action" model="ir.actions.act_window">
+            <field name="name">Medicines</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">product.product</field>
+            <field name="domain">[('is_medicine','=',True)]</field>
+            <field name="context">{'default_is_medicine':True, 'default_type': 'consu', 'default_is_storable': True}</field>
+            <field name="view_mode">list,form</field>
+        </record>
+    </data>
+</odoo>

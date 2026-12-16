@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="room_invoice_lines_inherit_form_view" model="ir.ui.view">
+            <field name="name">room.invoice.lines.inherit.form.view</field>
+            <field name="model">account.move.line</field>
+            <field name="inherit_id" ref="account.view_move_line_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//sheet/group/field[@name='name']" position="after">
+                    <field name="room_id"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Trip Order -->
+    <record id="trucki_trip_order_view_list" model="ir.ui.view">
+        <field name="name">trucki.trip.order.list</field><field name="model">trucki.trip.order</field>
+        <field name="arch" type="xml"><list><field name="name"/><field name="order_date"/><field name="partner_id"/><field name="route_id"/><field name="number_of_trips"/><field name="required_date"/><field name="state" widget="badge"/></list></field>
+    </record>
+    <record id="trucki_trip_order_view_form" model="ir.ui.view">
+        <field name="name">trucki.trip.order.form</field><field name="model">trucki.trip.order</field>
+        <field name="arch" type="xml"><form>
+            <header>
+                <button name="action_confirm" string="Confirm" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                <button name="action_create_trip" string="Create Trip" type="object" class="btn-primary" invisible="state not in ('confirmed','dispatched')"/>
+                <button name="action_cancel" string="Cancel" type="object" invisible="state in ('cancelled','completed')"/>
+                <button name="action_draft" string="Set to Draft" type="object" invisible="state != 'cancelled'"/>
+                <field name="state" widget="statusbar" statusbar_visible="draft,confirmed,dispatched,completed"/>
+            </header>
+            <sheet>
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_view_trips" type="object" class="oe_stat_button" icon="fa-truck"><field name="trip_count" widget="statinfo" string="Trips"/></button>
+                </div>
+                <div class="oe_title"><h1><field name="name"/></h1></div>
+                <group>
+                    <group><field name="partner_id"/><field name="route_id"/><field name="distance_km"/><field name="trailer_type_required"/><field name="number_of_trips"/></group>
+                    <group><field name="order_date"/><field name="required_date"/><field name="company_id" groups="base.group_multi_company"/><field name="currency_id" invisible="1"/></group>
+                </group>
+                <notebook>
+                    <page string="Cargo"><group><group><field name="estimated_weight_tons"/><field name="is_hazmat"/><field name="requires_escort"/><field name="temperature_required"/></group>
+                        <group><field name="cargo_description"/></group></group></page>
+                    <page string="Pricing"><group><group><field name="pricing_method"/><field name="contract_id" invisible="pricing_method != 'contract'"/><field name="price_list_id" invisible="pricing_method != 'price_list'"/><field name="rate_basis"/><field name="agreed_rate"/></group></group></page>
+                    <page string="Round Trip"><group><group><field name="is_round_trip"/><field name="return_partner_id" invisible="not is_round_trip"/><field name="return_route_id" invisible="not is_round_trip"/></group>
+                        <group invisible="not is_round_trip"><field name="return_pricing_method"/><field name="return_rate_basis"/><field name="return_agreed_rate"/></group></group></page>
+                    <page string="Instructions"><field name="special_instructions"/></page>
+                </notebook>
+            </sheet>
+            <chatter/>
+        </form></field>
+    </record>
+    <record id="trucki_trip_order_action" model="ir.actions.act_window">
+        <field name="name">Trip Orders</field><field name="res_model">trucki.trip.order</field><field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Trip -->
+    <record id="trucki_trip_view_list" model="ir.ui.view">
+        <field name="name">trucki.trip.list</field><field name="model">trucki.trip</field>
+        <field name="arch" type="xml"><list decoration-info="state in ('dispatched','loading','in_transit','unloading')" decoration-success="state == 'completed'" decoration-muted="state == 'cancelled'">
+            <field name="name"/><field name="trip_date"/><field name="partner_id"/><field name="route_id"/><field name="truck_id"/><field name="driver_id"/>
+            <field name="payable_weight" optional="show"/><field name="total_revenue" sum="Revenue"/><field name="total_cost" sum="Cost" optional="show"/><field name="trip_margin" sum="Margin"/>
+            <field name="billing_status" widget="badge" optional="show"/><field name="state" widget="badge"/><field name="currency_id" column_invisible="1"/>
+        </list></field>
+    </record>
+    <record id="trucki_trip_view_kanban" model="ir.ui.view">
+        <field name="name">trucki.trip.kanban</field><field name="model">trucki.trip</field>
+        <field name="arch" type="xml"><kanban default_group_by="state" group_create="false" quick_create="false">
+            <templates><t t-name="card">
+                <div class="fw-bold"><field name="name"/></div>
+                <field name="partner_id"/>
+                <div class="text-muted"><field name="route_id"/></div>
+                <div class="d-flex justify-content-between"><field name="truck_id"/><field name="total_revenue" widget="monetary"/></div>
+            </t></templates>
+        </kanban></field>
+    </record>
+    <record id="trucki_trip_view_form" model="ir.ui.view">
+        <field name="name">trucki.trip.form</field><field name="model">trucki.trip</field>
+        <field name="arch" type="xml"><form>
+            <header>
+                <button name="action_dispatch" string="Dispatch" type="object" class="btn-primary" invisible="state not in ('draft','pending_pricing')"/>
+                <button name="action_set_pending_pricing" string="Pending Pricing" type="object" invisible="state != 'draft'"/>
+                <button name="action_loading" string="Start Loading" type="object" class="btn-primary" invisible="state != 'dispatched'"/>
+                <button name="action_in_transit" string="In Transit" type="object" class="btn-primary" invisible="state != 'loading'"/>
+                <button name="action_unloading" string="Start Unloading" type="object" class="btn-primary" invisible="state != 'in_transit'"/>
+                <button name="action_delivered" string="Delivered" type="object" class="btn-primary" invisible="state not in ('in_transit','unloading')"/>
+                <button name="action_complete" string="Complete" type="object" class="btn-primary" invisible="state != 'delivered'"/>
+                <button name="action_cancel" string="Cancel" type="object" invisible="state not in ('draft','pending_pricing','dispatched')" confirm="Cancel this trip?"/>
+                <button name="action_reset_draft" string="Set to Draft" type="object" invisible="state != 'cancelled'"/>
+                <field name="state" widget="statusbar" statusbar_visible="draft,dispatched,loading,in_transit,unloading,delivered,completed"/>
+            </header>
+            <sheet>
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_view_fuel" type="object" class="oe_stat_button" icon="fa-tint"><field name="fuel_log_count" widget="statinfo" string="Fuel"/></button>
+                    <button name="action_view_expenses" type="object" class="oe_stat_button" icon="fa-money"><field name="expense_count" widget="statinfo" string="Expenses"/></button>
+                    <button name="action_view_weighbridge" type="object" class="oe_stat_button" icon="fa-balance-scale"><field name="weighbridge_count" widget="statinfo" string="Weighbridge"/></button>
+                    <button name="action_view_claims" type="object" class="oe_stat_button" icon="fa-exclamation-triangle" invisible="claim_count == 0"><field name="claim_count" widget="statinfo" string="Claims"/></button>
+                </div>
+                <div class="oe_title"><h1><field name="name"/></h1></div>
+                <group>
+                    <group string="Order">
+                        <field name="trip_order_id"/><field name="partner_id" readonly="state not in ('draft','pending_pricing')"/>
+                        <field name="route_id" readonly="state not in ('draft','pending_pricing')"/><field name="distance_km"/><field name="discharge_customer_id"/>
+                    </group>
+                    <group string="Assets">
+                        <field name="trip_date"/>
+                        <field name="truck_id" readonly="state not in ('draft','pending_pricing')"/><field name="trailer_id"/><field name="trailer_type"/>
+                        <field name="driver_id"/><field name="driver_mobile"/>
+                        <field name="is_subcontracted"/><field name="subcontractor_id" invisible="not is_subcontracted" required="is_subcontracted"/><field name="subcontractor_rate" invisible="not is_subcontracted"/>
+                        <field name="company_id" groups="base.group_multi_company"/><field name="currency_id" invisible="1"/>
+                    </group>
+                </group>
+                <notebook>
+                    <page string="Cargo &amp; Weights" name="cargo">
+                        <group>
+                            <group><field name="cargo_description"/><field name="is_hazmat"/><field name="cargo_volume_cbm"/>
+                                <field name="weighbridge_required"/><field name="payable_weight_basis" invisible="not weighbridge_required"/></group>
+                            <group><field name="origin_weight_tons" invisible="weighbridge_required"/><field name="destination_weight_tons" invisible="weighbridge_required"/>
+                                <field name="loading_net_weight"/><field name="discharge_net_weight"/><field name="weight_difference"/><field name="payable_weight"/></group>
+                        </group>
+                        <field name="weighbridge_log_ids" readonly="1"><list><field name="name"/><field name="log_type"/><field name="ticket_number"/><field name="gross_weight"/><field name="tare_weight"/><field name="net_weight"/><field name="state"/></list></field>
+                    </page>
+                    <page string="Timeline" name="timeline">
+                        <group>
+                            <group string="Origin"><field name="dispatch_time"/><field name="arrival_at_origin"/><field name="loading_start"/><field name="loading_end"/><field name="loading_number"/><field name="loading_wait_hours"/></group>
+                            <group string="Destination"><field name="arrival_at_destination"/><field name="unloading_start"/><field name="unloading_end"/><field name="unloading_number"/><field name="unloading_wait_hours"/><field name="completion_time"/></group>
+                            <group string="Totals"><field name="total_transit_hours"/><field name="total_trip_hours"/></group>
+                        </group>
+                    </page>
+                    <page string="Pricing &amp; Revenue" name="pricing">
+                        <group>
+                            <group string="Rate">
+                                <field name="pricing_method"/><field name="contract_id" invisible="pricing_method != 'contract'"/><field name="price_list_id" invisible="pricing_method != 'price_list'"/>
+                                <field name="rate_basis"/><field name="rate"/><field name="quantity"/><field name="base_amount"/>
+                            </group>
+                            <group string="Charges">
+                                <field name="demurrage_hours"/><field name="demurrage_rate_per_hour"/><field name="demurrage_amount"/>
+                                <field name="additional_charges"/><field name="additional_charges_description"/>
+                                <field name="total_revenue" class="fw-bold"/>
+                            </group>
+                        </group>
+                    </page>
+                    <page string="Costs &amp; Margin" name="costs">
+                        <group>
+                            <group string="Costs"><field name="fuel_cost"/><field name="toll_cost"/><field name="driver_allowance"/><field name="other_expenses"/><field name="subcontractor_cost"/><field name="total_cost" class="fw-bold"/></group>
+                            <group string="Result"><field name="total_revenue"/><field name="trip_margin" class="fw-bold"/><field name="margin_percent" widget="percentage"/></group>
+                        </group>
+                    </page>
+                    <page string="Distance" name="distance">
+                        <group><group><field name="odometer_start"/><field name="odometer_end"/><field name="actual_distance_km"/></group>
+                        <group><field name="empty_return_km"/><field name="loaded_return"/></group></group>
+                    </page>
+                    <page string="Delivery &amp; Billing" name="billing">
+                        <group>
+                            <group string="Proof of Delivery"><field name="pod_received"/><field name="pod_date"/><field name="receiver_name"/><field name="pod_attachment_ids" widget="many2many_binary"/><field name="delivery_notes"/></group>
+                            <group string="Billing"><field name="billing_status"/><field name="invoice_id"/></group>
+                        </group>
+                    </page>
+                    <page string="Fuel &amp; Expenses" name="fuel_expenses">
+                        <field name="fuel_log_ids" readonly="1"><list><field name="name"/><field name="fueling_date"/><field name="liters"/><field name="total_cost"/><field name="state"/></list></field>
+                        <field name="expense_ids" readonly="1"><list><field name="name"/><field name="expense_date"/><field name="expense_type"/><field name="amount"/><field name="state"/></list></field>
+                    </page>
+                </notebook>
+            </sheet>
+            <chatter/>
+        </form></field>
+    </record>
+    <record id="trucki_trip_view_search" model="ir.ui.view">
+        <field name="name">trucki.trip.search</field><field name="model">trucki.trip</field>
+        <field name="arch" type="xml"><search>
+            <field name="name"/><field name="partner_id"/><field name="route_id"/><field name="truck_id"/><field name="driver_id"/>
+            <filter name="active_trips" string="In Progress" domain="[('state','in',('dispatched','loading','in_transit','unloading'))]"/>
+            <filter name="completed" string="Completed" domain="[('state','=','completed')]"/>
+            <filter name="unbilled" string="Unbilled" domain="[('billing_status','=','unbilled'),('state','=','completed')]"/>
+            <group>
+                <filter name="g_customer" string="Customer" context="{'group_by':'partner_id'}"/><filter name="g_truck" string="Truck" context="{'group_by':'truck_id'}"/>
+                <filter name="g_driver" string="Driver" context="{'group_by':'driver_id'}"/><filter name="g_route" string="Route" context="{'group_by':'route_id'}"/>
+                <filter name="g_state" string="Status" context="{'group_by':'state'}"/><filter name="g_month" string="Month" context="{'group_by':'trip_date:month'}"/>
+            </group>
+        </search></field>
+    </record>
+    <record id="trucki_trip_view_pivot" model="ir.ui.view">
+        <field name="name">trucki.trip.pivot</field><field name="model">trucki.trip</field>
+        <field name="arch" type="xml"><pivot><field name="partner_id" type="row"/><field name="trip_date" interval="month" type="col"/><field name="total_revenue" type="measure"/><field name="total_cost" type="measure"/><field name="trip_margin" type="measure"/></pivot></field>
+    </record>
+    <record id="trucki_trip_view_graph" model="ir.ui.view">
+        <field name="name">trucki.trip.graph</field><field name="model">trucki.trip</field>
+        <field name="arch" type="xml"><graph type="bar"><field name="trip_date" interval="month"/><field name="total_revenue" type="measure"/><field name="trip_margin" type="measure"/></graph></field>
+    </record>
+    <record id="trucki_trip_action" model="ir.actions.act_window">
+        <field name="name">Trips</field><field name="res_model">trucki.trip</field><field name="view_mode">list,kanban,form,pivot,graph</field>
+        <field name="context">{'search_default_active_trips': 0}</field>
+    </record>
+</odoo>

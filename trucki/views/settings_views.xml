@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_trucki" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.trucki</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="91"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Trucki" id="trucki" string="Trucki" name="trucki" groups="trucki.group_trucki_manager">
+                    <block title="Pricing" id="trucki_pricing">
+                        <setting string="Price Contracts By Route Only" help="Match contract rates on route only, ignoring trailer type.">
+                            <field name="trucki_price_by_route_only"/>
+                        </setting>
+                        <setting string="Require POD Before Invoicing">
+                            <field name="trucki_require_pod_for_invoice"/>
+                        </setting>
+                    </block>
+                    <block title="Demurrage &amp; Fuel" id="trucki_demurrage">
+                        <setting string="Demurrage" help="Free waiting hours per trip and the default hourly rate.">
+                            <div class="content-group"><div class="row mt8"><label class="col-lg-5" for="trucki_demurrage_free_hours"/><field name="trucki_demurrage_free_hours"/></div>
+                            <div class="row"><label class="col-lg-5" for="trucki_demurrage_rate"/><field name="trucki_demurrage_rate"/></div></div>
+                        </setting>
+                        <setting string="Default Fuel Price / Liter">
+                            <field name="trucki_default_fuel_price"/>
+                        </setting>
+                    </block>
+                    <block title="Alerts" id="trucki_alerts">
+                        <setting string="Document Expiry Alert (days)"><field name="trucki_document_expiry_alert_days"/></setting>
+                        <setting string="Service Alert Threshold (KM)"><field name="trucki_pm_alert_km"/></setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+    <record id="trucki_config_settings_action" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'trucki', 'bin_size': False}</field>
+    </record>
+</odoo>

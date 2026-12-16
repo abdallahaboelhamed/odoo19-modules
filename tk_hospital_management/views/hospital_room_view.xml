@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="hospital_room_form_view" model="ir.ui.view">
+            <field name="name">hospital.room.form.view</field>
+            <field name="model">hospital.room</field>
+            <field name="arch" type="xml">
+                <form string="Ward">
+                    <header>
+                        <field name="stage" widget="statusbar" nolabel="1"/>
+                        <button name="action_free" type="object" string="Available"/>
+                        <button name="action_maintenance" type="object" string="Maintenance"/>
+                    </header>
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="company_id" invisible="1"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="room_no"/>
+                                <field name="charge"/>
+                            </group>
+                            <group>
+                                <field name="type"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page name="bed" string="Beds">
+                                <field name="bed_ids">
+                                    <list editable="bottom">
+                                        <field name="bed_no"/>
+                                        <field name="stage" string="Status" widget="badge"
+                                               decoration-success="stage == 'free'"
+                                               decoration-danger="stage == 'book'"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="hospital_room_tree_view" model="ir.ui.view">
+            <field name="name">hospital.room.tree.view</field>
+            <field name="model">hospital.room</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="room_no"/>
+                    <field name="type"/>
+                    <field name="charge"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="hospital_room_action" model="ir.actions.act_window">
+            <field name="name">Room Details</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">hospital.room</field>
+            <field name="view_mode">list,form</field>
+        </record>
+    </data>
+</odoo>

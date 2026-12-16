@@ -1,0 +1,3568 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tk_hospital_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 22:45+0000\n"
+"PO-Revision-Date: 2026-12-12 22:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgeries_tag__tags
+msgid " Surgery Tag"
+msgstr " وسم العملية"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "%1 hidden"
+msgstr "%1 مخفي"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "%1 shown"
+msgstr "%1 معروض"
+
+#. module: tk_hospital_management
+#: model:ir.actions.report,print_report_name:tk_hospital_management.patient_information_report_id
+msgid "'%s Information' %(object.patient_name)"
+msgstr "'معلومات %s' %(object.patient_name)"
+
+#. module: tk_hospital_management
+#: model:ir.actions.report,print_report_name:tk_hospital_management.patient_card_report_id
+msgid "'Patient Card %s ' %(object.patient_name)"
+msgstr "'بطاقة المريض %s ' %(object.patient_name)"
+
+#. module: tk_hospital_management
+#: model:ir.actions.report,print_report_name:tk_hospital_management.medicine_prescription_qweb_report_template
+msgid "'Print Prescription'"
+msgstr "'طباعة الوصفة الطبية'"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid ""
+"<span class=\"o_form_label o_td_label\" name=\"address_name\">\n"
+"                                    <b>Address</b>\n"
+"                                </span>"
+msgstr ""
+"<span class=\"o_form_label o_td_label\" name=\"address_name\">\n"
+"                                    <b>العنوان</b>\n"
+"                                </span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+msgid ""
+"<span class=\"o_form_label o_td_label\" name=\"address_name\">\n"
+"                            <b>Address</b>\n"
+"                        </span>"
+msgstr ""
+"<span class=\"o_form_label o_td_label\" name=\"address_name\">\n"
+"                            <b>العنوان</b>\n"
+"                        </span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<span>:</span>"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.res_config_settings_view_form_hospital
+msgid "<span>Cancel Draft Appointment in</span>"
+msgstr "<span>إلغاء الموعد المسودة خلال</span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<span>Case</span>"
+msgstr "<span>الحالة</span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<span>Date</span>"
+msgstr "<span>التاريخ</span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<span>Doctor</span>"
+msgstr "<span>الطبيب</span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<span>Email</span>"
+msgstr "<span>البريد الإلكتروني</span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<span>Patient</span>"
+msgstr "<span>المريض</span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<span>Phone No.</span>"
+msgstr "<span>رقم الهاتف</span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.res_config_settings_view_form_hospital
+msgid "<span>days</span>"
+msgstr "<span>يوم</span>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                                Invoice\n"
+"                                            </strong>"
+msgstr ""
+"<strong>\n"
+"                                                الفاتورة\n"
+"                                            </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                                Invoice Date\n"
+"                                            </strong>"
+msgstr ""
+"<strong>\n"
+"                                                تاريخ الفاتورة\n"
+"                                            </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                                Invoice For\n"
+"                                            </strong>"
+msgstr ""
+"<strong>\n"
+"                                                فاتورة عن\n"
+"                                            </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Admit Date\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        تاريخ الدخول\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Appointment Date\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        تاريخ الموعد\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Case No.\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        رقم الحالة\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Date\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        التاريخ\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Description\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        الوصف\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Discharge Date\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        تاريخ الخروج\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Invoice\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        الفاتورة\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Payable Amount\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        المبلغ المستحق\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Prescription Date\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        تاريخ الوصفة\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Prescription No.\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        رقم الوصفة\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Room\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        الغرفة\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Surgen\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        الجراح\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Surgery\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        العملية الجراحية\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid ""
+"<strong>\n"
+"                                        Surgery Code\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        رمز العملية\n"
+"                                    </strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<strong>Duration</strong>"
+msgstr "<strong>المدة</strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<strong>Form</strong>"
+msgstr "<strong>الشكل</strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<strong>Frequency</strong>"
+msgstr "<strong>التكرار</strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<strong>Intake Time</strong>"
+msgstr "<strong>وقت التناول</strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<strong>Medicine</strong>"
+msgstr "<strong>الدواء</strong>"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "<strong>Qty.</strong>"
+msgstr "<strong>الكمية</strong>"
+
+#. module: tk_hospital_management
+#: model:mail.template,body_html:tk_hospital_management.appointment_confirmed_mail_template
+msgid ""
+"<table style=\"width:100%\">\n"
+"                    <tr>\n"
+"                        <td>\n"
+"                            Dear\n"
+"                            <t t-out=\"object.patient_name\"/>,\n"
+"                        </td>\n"
+"                    </tr>\n"
+"                </table>\n"
+"                <hr/>\n"
+"                <p>\n"
+"                    This email to inform you that your appointment has been confirmed at\n"
+"                    <t t-out=\"object.company_id.name\"/>.\n"
+"                </p>\n"
+"                <strong>Appointment Details:</strong>\n"
+"                <ul>\n"
+"                    <li>\n"
+"                        <strong>Date &amp; Time:</strong>\n"
+"                        <span t-field=\"object.confirm_appointment_time\"/>\n"
+"                    </li>\n"
+"                    <li>\n"
+"                        <strong>Location:</strong>\n"
+"                        <t t-if=\"object.company_id.street\">\n"
+"                            <span t-field=\"object.company_id.street\"/>,\n"
+"                        </t>\n"
+"                        <t t-if=\"object.company_id.city\">\n"
+"                            <span t-field=\"object.company_id.city\"/>,\n"
+"                        </t>\n"
+"                        <t t-if=\"object.company_id.state_id\">\n"
+"                            <span t-field=\"object.company_id.state_id.code\"/>,\n"
+"                        </t>\n"
+"                        <t t-if=\"object.company_id.country_id\">\n"
+"                            <span t-field=\"object.company_id.country_id.name\"/>\n"
+"                        </t>\n"
+"                    </li>\n"
+"                    <li>\n"
+"                        <strong>Appointment Ref.:</strong>\n"
+"                        <t t-out=\"object.appointment_id.appointment_seq\"/>\n"
+"                    </li>\n"
+"                </ul>\n"
+"                <p>\n"
+"                    <strong>Please arrive 15 minutes early at\n"
+"                        <t t-out=\"object.company_id.name\"/>\n"
+"                        and bring an ID proof with you.\n"
+"                    </strong>\n"
+"                </p>\n"
+"                <p>\n"
+"                    If you need to reschedule or cancel, contact us at\n"
+"                    <t t-out=\"object.company_id.phone\"/>\n"
+"                    or\n"
+"                    <t t-out=\"object.company_id.email\"/>\n"
+"                    at least 24 hours in advance.\n"
+"                </p>\n"
+"                <p>\n"
+"                    Thank you for choosing\n"
+"                    <t t-out=\"object.company_id.name\"/>\n"
+"                    for your healthcare needs. We're committed to\n"
+"                    providing you with exceptional care and support. See you soon!\n"
+"                </p>\n"
+"                <h4>\n"
+"                    Best regards,\n"
+"                </h4>\n"
+"                <hr/>\n"
+"                <span>\n"
+"                    <h4>\n"
+"                        <t t-out=\"object.company_id.name\"/>\n"
+"                    </h4>\n"
+"                    <t t-out=\"object.company_id.phone\"/>\n"
+"                    <br/>\n"
+"                    <t t-out=\"object.company_id.email\"/>\n"
+"                    <br/>\n"
+"                    <t t-out=\"object.company_id.website\"/>\n"
+"                </span>\n"
+"            "
+msgstr ""
+"<table style=\"width:100%\">\n"
+"                    <tr>\n"
+"                        <td>\n"
+"                            عزيزي\n"
+"                            <t t-out=\"object.patient_name\"/>,\n"
+"                        </td>\n"
+"                    </tr>\n"
+"                </table>\n"
+"                <hr/>\n"
+"                <p>\n"
+"                    نفيدكم بأنه تم تأكيد موعدكم في\n"
+"                    <t t-out=\"object.company_id.name\"/>.\n"
+"                </p>\n"
+"                <strong>تفاصيل الموعد:</strong>\n"
+"                <ul>\n"
+"                    <li>\n"
+"                        <strong>التاريخ والوقت:</strong>\n"
+"                        <span t-field=\"object.confirm_appointment_time\"/>\n"
+"                    </li>\n"
+"                    <li>\n"
+"                        <strong>الموقع:</strong>\n"
+"                        <t t-if=\"object.company_id.street\">\n"
+"                            <span t-field=\"object.company_id.street\"/>,\n"
+"                        </t>\n"
+"                        <t t-if=\"object.company_id.city\">\n"
+"                            <span t-field=\"object.company_id.city\"/>,\n"
+"                        </t>\n"
+"                        <t t-if=\"object.company_id.state_id\">\n"
+"                            <span t-field=\"object.company_id.state_id.code\"/>,\n"
+"                        </t>\n"
+"                        <t t-if=\"object.company_id.country_id\">\n"
+"                            <span t-field=\"object.company_id.country_id.name\"/>\n"
+"                        </t>\n"
+"                    </li>\n"
+"                    <li>\n"
+"                        <strong>مرجع الموعد:</strong>\n"
+"                        <t t-out=\"object.appointment_id.appointment_seq\"/>\n"
+"                    </li>\n"
+"                </ul>\n"
+"                <p>\n"
+"                    <strong>يرجى الحضور قبل 15 دقيقة في\n"
+"                        <t t-out=\"object.company_id.name\"/>\n"
+"                        وإحضار إثبات هوية.\n"
+"                    </strong>\n"
+"                </p>\n"
+"                <p>\n"
+"                    إذا رغبتم في إعادة الجدولة أو الإلغاء، يرجى التواصل معنا على\n"
+"                    <t t-out=\"object.company_id.phone\"/>\n"
+"                    أو\n"
+"                    <t t-out=\"object.company_id.email\"/>\n"
+"                    قبل 24 ساعة على الأقل.\n"
+"                </p>\n"
+"                <p>\n"
+"                    شكراً لاختياركم\n"
+"                    <t t-out=\"object.company_id.name\"/>\n"
+"                    لتلبية احتياجاتكم الصحية. نحن ملتزمون بتقديم\n"
+"                    رعاية ودعم استثنائيين لكم. نراكم قريباً!\n"
+"                </p>\n"
+"                <h4>\n"
+"                    مع أطيب التحيات،\n"
+"                </h4>\n"
+"                <hr/>\n"
+"                <span>\n"
+"                    <h4>\n"
+"                        <t t-out=\"object.company_id.name\"/>\n"
+"                    </h4>\n"
+"                    <t t-out=\"object.company_id.phone\"/>\n"
+"                    <br/>\n"
+"                    <t t-out=\"object.company_id.email\"/>\n"
+"                    <br/>\n"
+"                    <t t-out=\"object.company_id.website\"/>\n"
+"                </span>\n"
+"            "
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "A"
+msgstr ""
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/patient.py:0
+msgid ""
+"A patient record that contains a transaction history cannot be deleted."
+msgstr "لا يمكن حذف سجل مريض يحتوي على سجل معاملات."
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_confirm_appointment_wizard
+msgid "A wizard for confirming Appointment"
+msgstr "معالج لتأكيد الموعد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__blood_group__a+
+msgid "A+"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__blood_group__a-
+msgid "A-"
+msgstr ""
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "A.M."
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__blood_group__ab+
+msgid "AB+"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__blood_group__ab-
+msgid "AB-"
+msgstr ""
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "AM"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_needaction
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_needaction
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_needaction
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_needaction
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_needaction
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_needaction
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_needaction
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_needaction
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__state__in_consultation
+msgid "Active"
+msgstr "نشط"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Active Cases"
+msgstr "الحالات النشطة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_exception_decoration
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_exception_decoration
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_exception_decoration
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_exception_decoration
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_exception_decoration
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_exception_decoration
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_exception_decoration
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_exception_decoration
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_type_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_type_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_type_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_type_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_type_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_type_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_type_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_type_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Add to Bill"
+msgstr "إضافة إلى الفاتورة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Address"
+msgstr "العنوان"
+
+#. module: tk_hospital_management
+#: model:res.groups,name:tk_hospital_management.hospital_manager
+msgid "Admin"
+msgstr "مدير"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.admit_wizard_action
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__is_admit
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.admit_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Admit"
+msgstr "إدخال"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__admit_count
+msgid "Admit Count"
+msgstr "عدد حالات الإدخال"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__admit_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__admit_date
+msgid "Admit Date"
+msgstr "تاريخ الدخول"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Admit Details"
+msgstr "تفاصيل الإدخال"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Admit Patients"
+msgstr "المرضى المقيمون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__age
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__age
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__age
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_card_qweb_report_template
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Age"
+msgstr "العمر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__agreement
+msgid "Agreement"
+msgstr "الاتفاقية"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "All Statistics"
+msgstr "كل الإحصائيات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__patient_id
+msgid "Animal"
+msgstr "المريض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__appointment_id
+msgid "Appointment"
+msgstr "الموعد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_config_settings__appointment_cancel_days
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.res_config_settings_view_form_hospital
+msgid "Appointment Cancellation Days"
+msgstr "أيام إلغاء المواعيد"
+
+#. module: tk_hospital_management
+#: model:mail.template,subject:tk_hospital_management.appointment_confirmed_mail_template
+msgid "Appointment Confirmation at {{ object.company_id.name }}"
+msgstr "تأكيد الموعد في {{ object.company_id.name }}"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__surgery_count
+msgid "Appointment Count"
+msgstr "عدد المواعيد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__appointment_date
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+msgid "Appointment Date"
+msgstr "تاريخ الموعد"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+msgid "Appointment Details"
+msgstr "تفاصيل الموعد"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_appointment
+msgid "Appointment For Patients"
+msgstr "مواعيد المرضى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__appointment_seq
+msgid "Appointment No."
+msgstr "رقم الموعد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__appointment_state
+msgid "Appointment State"
+msgstr "حالة الموعد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__confirm_appointment_time
+msgid "Appointment Time"
+msgstr "وقت الموعد"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.hospital_appointment_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_appointment
+msgid "Appointments"
+msgstr "المواعيد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_attachment_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_attachment_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_attachment_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_attachment_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_attachment_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_attachment_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_attachment_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_attachment_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__availability
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "Availability"
+msgstr "التوافر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_bed__stage__free
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_room__stage__free
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_room_form_view
+msgid "Available"
+msgstr "متاح"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__doctor_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__doctor_ids
+msgid "Available Doctors"
+msgstr "الأطباء المتاحون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__available_nurse_ids
+msgid "Available Nurse"
+msgstr "الممرض المتاح"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__available_therapist_ids
+msgid "Available Therapist"
+msgstr "المعالج المتاح"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__blood_group__b+
+msgid "B+"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__blood_group__b-
+msgid "B-"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__bed_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__bed_id
+msgid "Bed"
+msgstr "سرير"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_bed
+msgid "Bed Management For Patient"
+msgstr "إدارة أسرّة المرضى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__bed_no
+msgid "Bed No."
+msgstr "رقم السرير"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_room_form_view
+msgid "Beds"
+msgstr "الأسرّة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__view_bill
+msgid "Bill"
+msgstr "فاتورة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__bill_ids
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Bills"
+msgstr "الفواتير"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__date_of_brith
+msgid "Birth Date"
+msgstr "تاريخ الميلاد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__birthdate
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__birthdate
+msgid "Birthdate"
+msgstr "تاريخ الميلاد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__blood_group
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Blood Group"
+msgstr "فصيلة الدم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_bed__stage__book
+msgid "Booked"
+msgstr "محجوز"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+msgid "Booked Appointments"
+msgstr "المواعيد المحجوزة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_appointment__state__cancel
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_maintenance__stage__cancel
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_prescription__stage__cancel
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_surgery__stage__cancel
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_case__state__cancel
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_report__stages__cancel
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.admit_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.appointment_details_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_form
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_search_view
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_form_view
+msgid "Cancel Request"
+msgstr "طلب إلغاء"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Cancelled Invoice"
+msgstr "فاتورة ملغاة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__product_product__medicine_form__capsules
+msgid "Capsules"
+msgstr "كبسولات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_disease_details__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__case_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_form
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medical_bill_view_search
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_tree_view
+msgid "Case"
+msgstr "الحالة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__cases_count
+msgid "Case Count"
+msgstr "عدد الحالات"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_case_invoice
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__case_invoice_ids
+msgid "Case Invoice"
+msgstr "فاتورة الحالة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_bank_statement_line__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_move__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__case_seq
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_tree_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.room_manage_tree_view
+msgid "Case No."
+msgstr "رقم الحالة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Case No. -"
+msgstr "رقم الحالة -"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__case_ids
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_case
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+msgid "Cases"
+msgstr "الحالات"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Cases By Days"
+msgstr "الحالات حسب الأيام"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Cases By Months"
+msgstr "الحالات حسب الأشهر"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.appointment_details_wizard_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_appointment_report
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Cases Details"
+msgstr "تفاصيل الحالات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__charge
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__charges
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__charges
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__charges
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__charge
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__charges
+msgid "Charges"
+msgstr "الرسوم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__charges_added
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__charges_added
+msgid "Charges Added"
+msgstr "تمت إضافة الرسوم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__charge
+msgid "Charges/Hour"
+msgstr "الرسوم/ساعة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__city
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__city
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__city
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "City"
+msgstr "المدينة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__cleaner_id
+msgid "Cleaner"
+msgstr "عامل نظافة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_maintenance__type__room
+msgid "Cleaning"
+msgstr "تنظيف"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_maintenance__stage__close
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__state__done
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_case__state__done
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_form_view
+msgid "Close Request"
+msgstr "طلب إغلاق"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__surgery_code
+msgid "Code"
+msgstr "الرمز"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgeries_tag__color
+msgid "Color"
+msgstr "اللون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__company_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_surgery__stage__done
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_report__stages__complete
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_surgery_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_search_view
+msgid "Complete"
+msgstr "مكتمل"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التهيئة"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_configuration
+msgid "Configurations"
+msgstr "الإعدادات"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.confirm_appointment_wizard_action
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_form
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Confirm Appointment"
+msgstr "تأكيد الموعد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_case__state__confirm
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_search
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_appointment__state__confirmed
+msgid "Confirmed Appointment"
+msgstr "موعد مؤكد"
+
+#. module: tk_hospital_management
+#: model:product.template,name:tk_hospital_management.consultancy_product_1_product_template
+msgid "Consultancy"
+msgstr "استشارة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__consultancy_charge
+msgid "Consultancy Charges"
+msgstr "رسوم الاستشارة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__consultancy_type
+msgid "Consultancy Type"
+msgstr "نوع الاستشارة"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_res_partner
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__contact_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__contact_state
+msgid "Contact State"
+msgstr "حالة جهة الاتصال"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__country_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__country_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__country_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "Country"
+msgstr "الدولة"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.appointment_wizard_action
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+msgid "Create Appointment"
+msgstr "إنشاء موعد"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_form_view
+msgid "Create Bill"
+msgstr "إنشاء فاتورة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medical_bill_view_form
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_form_view
+msgid "Create Invoice"
+msgstr "إنشاء فاتورة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Create Prescription"
+msgstr "إنشاء وصفة طبية"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+msgid "Create Sale Order"
+msgstr "إنشاء أمر بيع"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_details_wizard__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_disease_details__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_dashboard__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_intake_medicine__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicament_group__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgeries_tag__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__create_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_details_wizard__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_disease_details__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_dashboard__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_intake_medicine__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicament_group__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgeries_tag__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__create_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__currency_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "DN8735A"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__maintenance_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__prescription_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__date
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_search_view
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__days_availability_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__days_availability_ids
+msgid "Days Availability"
+msgstr "أيام التوافر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__degrees
+msgid "Degrees"
+msgstr "الشهادات العلمية"
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/hospital_staff.py:0
+msgid ""
+"Deleting a doctor's record that is connected to a patient's record is "
+"prohibited."
+msgstr "يُمنع حذف سجل طبيب مرتبط بسجل مريض."
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__desc
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__description
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__description
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__description
+msgid "Description"
+msgstr "الوصف"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__description
+msgid "Descriptions"
+msgstr "الأوصاف"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_maintenance
+msgid "Details About any type of Maintenance"
+msgstr "تفاصيل عن أي نوع من الصيانة"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_prescription_line
+msgid "Details about Prescription"
+msgstr "تفاصيل الوصفة الطبية"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.room_manage_form_view
+msgid "Discharge"
+msgstr "خروج"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Discharge & Create Invoice"
+msgstr "خروج وإنشاء فاتورة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__today_date
+msgid "Discharge Date"
+msgstr "تاريخ الخروج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__is_discharge
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__is_discharge
+msgid "Discharged"
+msgstr "تم الخروج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicament_group__disease_id
+msgid "Disease"
+msgstr "المرض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__disease_description
+msgid "Disease Description"
+msgstr "وصف المرض"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.disease_details_action
+#: model:ir.model,name:tk_hospital_management.model_disease_details
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Disease Details"
+msgstr "تفاصيل المرض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_disease_details__disease_name
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.disease_details_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medicament_group_view_form
+msgid "Disease Name"
+msgstr "اسم المرض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__disease_ids
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_disease_configuration
+msgid "Diseases"
+msgstr "الأمراض"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_disease
+msgid "Diseases Details"
+msgstr "تفاصيل الأمراض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_move__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_details_wizard__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_disease_details__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_dashboard__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_intake_medicine__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicament_group__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_product_product__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_partner__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_sale_order__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgeries_tag__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__display_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__doctor_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__doctor_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__doctor_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__doctor_id
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__staff__doctor
+#: model:res.groups,name:tk_hospital_management.hospital_doctor
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+msgid "Doctor"
+msgstr "الطبيب"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+#: model:ir.actions.act_window,name:tk_hospital_management.doctor_staff_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_staff_doctor
+msgid "Doctors"
+msgstr "الأطباء"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_surgery_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Doctors/Nurses"
+msgstr "الأطباء/الممرضون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__document
+msgid "Documents"
+msgstr "المستندات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_prescription__stage__done
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_search_view
+msgid "Done"
+msgstr "منجز"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_appointment__state__draft
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__state__draft
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_prescription__stage__draft
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_surgery__stage__draft
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_case__state__draft
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_search
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_search_view
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Draft Invoice"
+msgstr "فاتورة مسودة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__product_product__medicine_form__drops
+msgid "Drops"
+msgstr "قطرات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__duration
+msgid "Duration(Days)"
+msgstr "المدة (أيام)"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Effective Up to."
+msgstr "ساري حتى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_surgery__surgery_type__elective
+msgid "Elective"
+msgstr "اختيارية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_maintenance__type__electrical
+msgid "Electrical"
+msgstr "كهربائي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__email
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__email
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__email
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__email
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_view_search
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_card_qweb_report_template
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_tree_view
+msgid "Employee"
+msgstr "موظف"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.employee_staff_action
+msgid "Employees"
+msgstr "الموظفون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_details_wizard__end_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__vaccine_end
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__end_date
+msgid "End Time"
+msgstr "وقت الانتهاء"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_form
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+msgid "Enter Name"
+msgstr "أدخل الاسم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_maintenance__type__equipment
+msgid "Equipment"
+msgstr "المعدات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__surgery_charge
+msgid "Estimated Cost"
+msgstr "التكلفة التقديرية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_surgery__surgery_type__expedited
+msgid "Expedited"
+msgstr "مستعجلة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__confirm_appointment_wizard__gender__f
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__gender__f
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__gender__f
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_view_search
+msgid "Female"
+msgstr "أنثى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__agreement_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__file_name
+msgid "File Name"
+msgstr "اسم الملف"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_appointment_details_wizard
+msgid "Find Cases list between two dates "
+msgstr "البحث عن الحالات بين تاريخين "
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_follower_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_follower_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_follower_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_follower_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_follower_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_follower_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_follower_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_follower_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_partner_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_partner_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_partner_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_partner_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_partner_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_partner_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_partner_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_partner_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__followups
+msgid "Followup Description"
+msgstr "وصف المتابعة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Followups"
+msgstr "المتابعات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__activity_type_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__activity_type_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__activity_type_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__activity_type_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__activity_type_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__activity_type_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__activity_type_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__activity_type_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثل fa-tasks"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_admit_wizard
+msgid "For Admitting Wizard in Ward and Change Stage"
+msgstr "معالج الإدخال في العنبر وتغيير المرحلة"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_patient_report
+msgid "For Creating Many Report"
+msgstr "لإنشاء عدة تقارير"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_patient
+msgid "For Registration patient and crete appointment"
+msgstr "لتسجيل المريض وإنشاء موعد"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_appointment_wizard
+msgid "For creating New Appointment Using Wizard in patient"
+msgstr "لإنشاء موعد جديد من المريض عبر المعالج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__form
+#: model:ir.model.fields,field_description:tk_hospital_management.field_product_product__medicine_form
+msgid "Form"
+msgstr "الشكل"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__frequency
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__frequency
+msgid "Frequency"
+msgstr "التكرار"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__friday
+msgid "Friday"
+msgstr "الجمعة"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "From %1"
+msgstr "من %1"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "From %1 to %2"
+msgstr "من %1 إلى %2"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__from_case
+msgid "From Case"
+msgstr "من الحالة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__gender
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__gender
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__gender
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_view_search
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_card_qweb_report_template
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Gender"
+msgstr "الجنس"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "General Information"
+msgstr "معلومات عامة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__government_identity
+msgid "Government Identity"
+msgstr "الهوية الحكومية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__graduation_institute
+msgid "Graduation Institute"
+msgstr "جهة التخرج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__has_message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__has_message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__has_message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__has_message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__has_message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__has_message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__has_message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__has_message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__height
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Height"
+msgstr "الطول"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__consultancy_type__hospital
+#: model:ir.ui.menu,name:tk_hospital_management.main_menu_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.res_config_settings_view_form_hospital
+msgid "Hospital"
+msgstr "المستشفى"
+
+#. module: tk_hospital_management
+#: model:ir.actions.client,name:tk_hospital_management.action_hospital_dashboard
+#: model:res.groups.privilege,name:tk_hospital_management.module_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.res_config_settings_view_form_hospital
+msgid "Hospital Management"
+msgstr "إدارة المستشفى"
+
+#. module: tk_hospital_management
+#: model:mail.template,name:tk_hospital_management.appointment_confirmed_mail_template
+msgid "Hospital Management: Appointment Confirmed Information Mail Template"
+msgstr "إدارة المستشفى: قالب بريد تأكيد الموعد"
+
+#. module: tk_hospital_management
+#: model:ir.actions.server,name:tk_hospital_management.validate_appointment_date_based_ir_actions_server
+msgid ""
+"Hospital Management: Validate Appointment Status based on Cancellation Days"
+msgstr "إدارة المستشفى: التحقق من حالة الموعد بحسب أيام الإلغاء"
+
+#. module: tk_hospital_management
+#: model:ir.actions.server,name:tk_hospital_management.validate_cases_date_based_ir_actions_server
+msgid "Hospital Management: Validate Patient Cases Status date based"
+msgstr "إدارة المستشفى: التحقق من حالة حالات المرضى بحسب التاريخ"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_prescription
+msgid "Hospital prescription Details"
+msgstr "تفاصيل وصفات المستشفى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__hours
+msgid "Hours"
+msgstr "ساعات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_move__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_details_wizard__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_disease_details__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_dashboard__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_intake_medicine__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicament_group__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_product_product__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_config_settings__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_partner__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_sale_order__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgeries_tag__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_exception_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_exception_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_exception_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_exception_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_exception_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_exception_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_exception_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_exception_icon
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_exception_icon
+msgid "Icon"
+msgstr "أيقونة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__activity_exception_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__activity_exception_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__activity_exception_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__activity_exception_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__activity_exception_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__activity_exception_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__activity_exception_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__activity_exception_icon
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للدلالة على نشاط استثنائي."
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_card_qweb_report_template
+msgid "Id"
+msgstr "المعرف"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__message_needaction
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__message_needaction
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__message_needaction
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__message_needaction
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__message_needaction
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__message_needaction
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__message_needaction
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__message_needaction
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديده، فهناك رسائل جديدة تتطلب انتباهك."
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__message_has_sms_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__message_has_sms_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__message_has_sms_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__message_has_sms_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__message_has_sms_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__message_has_sms_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__message_has_sms_error
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__message_has_sms_error
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__message_has_error
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديده، فبعض الرسائل بها خطأ في التسليم."
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__avatar
+msgid "Image"
+msgstr "صورة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_surgery__surgery_type__immediate
+msgid "Immediate"
+msgstr "فورية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_case__state__in_consultation
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+msgid "In Consultation"
+msgstr "قيد الاستشارة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_surgery__stage__in_progress
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_report__stages__in_progress
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_surgery_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_search_view
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_surgeries_tag
+msgid "Information about Surgeries"
+msgstr "معلومات عن العمليات الجراحية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__product_product__medicine_form__inhalers
+msgid "Inhalers"
+msgstr "بخاخات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__product_product__medicine_form__injections
+msgid "Injections"
+msgstr "حقن"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.intake_medicine_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_intake_medicine
+msgid "Intake Medicines"
+msgstr "مواعيد تناول الأدوية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_intake_medicine__name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__intake_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__intake_ids
+msgid "Intake Time"
+msgstr "وقت التناول"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__invoice_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__invoice_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__invoice_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__total_invoiced
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__invoice_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+msgid "Invoice"
+msgstr "الفاتورة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__case_invoice_id
+msgid "Invoice "
+msgstr "الفاتورة "
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__invoice_count
+msgid "Invoice Count"
+msgstr "عدد الفواتير"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__name
+msgid "Invoice For"
+msgstr "فاتورة عن"
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/patient_case.py:0
+msgid "Invoice Payment Pending"
+msgstr "دفع الفاتورة معلق"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__invoice_state
+msgid "Invoice State"
+msgstr "حالة الفاتورة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medical_bill_view_search
+msgid "Invoiced"
+msgstr "مفوتر"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Invoices"
+msgstr "الفواتير"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_is_follower
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_is_follower
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_is_follower
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_is_follower
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_is_follower
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_is_follower
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_is_follower
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_is_follower
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__is_invoiced
+msgid "Is Invoiced"
+msgstr "مفوتر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__is_surgery
+msgid "Is Surgery"
+msgstr "عملية جراحية"
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/hospital_room.py:0
+msgid "It is not allowed for you to delete an invoiced record."
+msgstr "لا يُسمح لك بحذف سجل تم تفويته."
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/patient_case.py:0
+msgid "It is prohibited for you to remove a posted invoice."
+msgstr "يُمنع حذف فاتورة مرحّلة."
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__lab_technician_id
+#: model:res.groups,name:tk_hospital_management.hospital_lab_technician
+msgid "Lab Technician"
+msgstr "فني مختبر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_details_wizard__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_disease_details__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_dashboard__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_intake_medicine__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicament_group__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgeries_tag__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__write_uid
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_details_wizard__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_disease_details__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_dashboard__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_intake_medicine__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicament_group__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgeries_tag__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__write_date
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__license
+msgid "Licence #"
+msgstr "رقم الترخيص"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__product_product__medicine_form__liquid
+msgid "Liquid"
+msgstr "سائل"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__seq_no
+msgid "Maintainable-No"
+msgstr "رقم الصيانة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_bank_statement_line__maintenance_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_move__maintenance_id
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_room__stage__maintenance
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_room_form_view
+msgid "Maintenance"
+msgstr "صيانة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_tree_view
+msgid "Maintenance Order No."
+msgstr "رقم أمر الصيانة"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.hospital_maintenance_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_maintenance
+msgid "Maintenance Orders"
+msgstr "أوامر الصيانة"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Maintenances"
+msgstr "الصيانات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__confirm_appointment_wizard__gender__m
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__gender__m
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__gender__m
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_view_search
+msgid "Male"
+msgstr "ذكر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__marital_status
+msgid "Marital Status"
+msgstr "الحالة الاجتماعية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__marital_status__married
+msgid "Married"
+msgstr "متزوج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__medical_bill_count
+msgid "Medical Bill Count"
+msgstr "عدد الفواتير الطبية"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Medical Bills"
+msgstr "الفواتير الطبية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__medical_history
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__medical_history
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Medical History"
+msgstr "التاريخ المرضي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__invoice_count
+msgid "Medical Invoice Count"
+msgstr "عدد الفواتير الطبية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__is_medical_report
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Medical Report"
+msgstr "تقرير طبي"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.medical_report_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_medical_report
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_patient_report
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Medical Reports"
+msgstr "التقارير الطبية"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_staff
+msgid "Medical Staff"
+msgstr "الطاقم الطبي"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_medical_treatment
+msgid "Medical Treatment that Provided by Doctor"
+msgstr "العلاج الطبي المقدم من الطبيب"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_medical_report
+msgid "Medical test and creating report"
+msgstr "الفحص الطبي وإنشاء التقرير"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__medicament_group_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__medicament_group_id
+msgid "Medicament Group"
+msgstr "مجموعة أدوية"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.medicament_group_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_medicament_group
+msgid "Medicament Groups"
+msgstr "مجموعات الأدوية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicine_line__medicine_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__product_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_product_product__is_medicine
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_product_inherit_form_view
+msgid "Medicine"
+msgstr "الدواء"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+msgid "Medicine Details"
+msgstr "تفاصيل الدواء"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_intake_medicine
+msgid "Medicine Intake time"
+msgstr "وقت تناول الدواء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medicament_group__medicine_line_ids
+msgid "Medicine Line"
+msgstr "بند الدواء"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.medicine_product_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_misc_configuration
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medicament_group_view_form
+msgid "Medicines"
+msgstr "الأدوية"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_medicine_product
+msgid "Medicines Details"
+msgstr "تفاصيل الأدوية"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_medicine_line
+msgid "Medicines For Medicament Group"
+msgstr "أدوية مجموعة الأدوية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__message
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message
+msgid "Message"
+msgstr "رسالة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_has_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_has_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_has_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_has_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_has_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_has_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_has_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_has_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_dashboard
+msgid "Model For Dashboard data"
+msgstr "نموذج بيانات لوحة التحكم"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_medicament_group
+msgid "Model For Medicine Group"
+msgstr "نموذج مجموعة الأدوية"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medicine_intake_form_view
+msgid "ModelTitle"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__monday
+msgid "Monday"
+msgstr "الاثنين"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__patient_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__patient_name
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_view_search
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_card_qweb_report_template
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Name"
+msgstr "الاسم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__nationality
+msgid "Nationality"
+msgstr "الجنسية"
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/prescription.py:0
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__patient_report__stages__draft
+msgid "New"
+msgstr "جديد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_calendar_event_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث التقويم للنشاط التالي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_date_deadline
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_summary
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_summary
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_summary
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_summary
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_summary
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_summary
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_summary
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_summary
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_type_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_type_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_type_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_type_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_type_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_type_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_type_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_type_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medical_bill_view_search
+msgid "Not Invoiced"
+msgstr "غير مفوتر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_needaction_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_needaction_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_needaction_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_needaction_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_needaction_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_needaction_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_needaction_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_needaction_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_has_error_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_has_error_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_has_error_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_has_error_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_has_error_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_has_error_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_has_error_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_has_error_counter
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__message_needaction_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__message_needaction_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__message_needaction_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__message_needaction_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__message_needaction_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__message_needaction_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__message_needaction_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__message_needaction_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__message_has_error_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__message_has_error_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__message_has_error_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__message_has_error_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__message_has_error_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__message_has_error_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__message_has_error_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__message_has_error_counter
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__nurse_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__nurse_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__nurse_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__nurse_id
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__staff__nurse
+#: model:res.groups,name:tk_hospital_management.hospital_nurse
+msgid "Nurse"
+msgstr "الممرض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__nurse_patient_count
+msgid "Nurse Patient Count"
+msgstr "عدد مرضى الممرض"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+#: model:ir.actions.act_window,name:tk_hospital_management.nurse_staff_action
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__nurse_ids
+#: model:ir.ui.menu,name:tk_hospital_management.menu_staff_nurse
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Nurses"
+msgstr "الممرضون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__blood_group__o+
+msgid "O+"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__blood_group__o-
+msgid "O-"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__occupation
+msgid "Occupation"
+msgstr "المهنة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__confirm_appointment_wizard__gender__o
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_maintenance__type__other
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__gender__o
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__gender__o
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_view_search
+msgid "Other"
+msgstr "أخرى"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "P"
+msgstr ""
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "P.M."
+msgstr ""
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "PM"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_product_product__pack_size
+msgid "Pack Size"
+msgstr "حجم العبوة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__passport_number
+msgid "Passport Number"
+msgstr "رقم جواز السفر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__product_product__medicine_form__patches
+msgid "Patches"
+msgstr "لصقات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__case_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_partner__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_users__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__case_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.contact_patient_inherit_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_form
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+msgid "Patient"
+msgstr "المريض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__patient_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_partner__is_patient
+#: model:ir.model.fields,field_description:tk_hospital_management.field_res_users__is_patient
+msgid "Patient "
+msgstr "المريض "
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Patient By Gender"
+msgstr "المرضى حسب الجنس"
+
+#. module: tk_hospital_management
+#: model:ir.actions.report,name:tk_hospital_management.patient_card_report_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_card_qweb_report_template
+msgid "Patient Card"
+msgstr "بطاقة المريض"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_calendar_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Patient Case"
+msgstr "حالة المريض"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_patient_case
+msgid "Patient Case Related to Hospital"
+msgstr "حالة المريض المرتبطة بالمستشفى"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.patient_case_action
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "Patient Cases"
+msgstr "حالات المرضى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__patient_count
+msgid "Patient Count"
+msgstr "عدد المرضى"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_tree_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Patient Details"
+msgstr "تفاصيل المريض"
+
+#. module: tk_hospital_management
+#: model:ir.actions.report,name:tk_hospital_management.patient_information_report_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Patient Information"
+msgstr "معلومات المريض"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__patient_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__name
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_surgery_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Patient Name"
+msgstr "اسم المريض"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_tree_view
+msgid "Patient No."
+msgstr "رقم المريض"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.patient_report_action
+msgid "Patient Reports"
+msgstr "تقارير المرضى"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.room_manage_action
+msgid "Patient Room Details"
+msgstr "تفاصيل غرفة المريض"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_surgery
+msgid "Patient Surgery and Room Management"
+msgstr "إدارة عمليات وغرف المرضى"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_patient_vaccine
+msgid "Patient Vaccine"
+msgstr "تطعيم المريض"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.patient_vaccine_action
+msgid "Patient Vaccines"
+msgstr "تطعيمات المرضى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__seq_no
+msgid "Patient-No"
+msgstr "رقم المريض"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.hospital_patient_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_patient
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "Patients"
+msgstr "المرضى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__amount
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__amount
+msgid "Payable Amount"
+msgstr "المبلغ المستحق"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__payment_state
+msgid "Payment State"
+msgstr "حالة الدفع"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Payment Status"
+msgstr "حالة الدفع"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Pending Appointments"
+msgstr "المواعيد المعلقة"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Pending Bills"
+msgstr "الفواتير المعلقة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Pending Invoice"
+msgstr "فاتورة معلقة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "Personal Information"
+msgstr "معلومات شخصية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__pharmacist_id
+#: model:res.groups,name:tk_hospital_management.hospital_pharmacist
+msgid "Pharmacist"
+msgstr "الصيدلي"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_pharmacy
+msgid "Pharmacy"
+msgstr "الصيدلية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__phone
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__phone
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__phone_no
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__phone
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_card_qweb_report_template
+msgid "Phone"
+msgstr "الهاتف"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_view_search
+msgid "Phone No."
+msgstr "رقم الهاتف"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__zip
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__zip
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__zip
+msgid "Pin Code"
+msgstr "الرمز البريدي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__precautions
+msgid "Precautions"
+msgstr "الاحتياطات"
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/patient_case.py:0
+#: model:ir.actions.report,name:tk_hospital_management.medicine_prescription_qweb_report_template
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_bank_statement_line__prescription_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_move__prescription_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__prescription_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__prescription_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_sale_order__prescription_id
+msgid "Prescription"
+msgstr "الوصفة الطبية"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "Prescription -"
+msgstr "الوصفة الطبية -"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__prescription_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__prescription_count
+msgid "Prescription Count"
+msgstr "عدد الوصفات"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.prescription_qweb_report_template
+msgid "Prescription Details"
+msgstr "تفاصيل الوصفة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__prescription_line_ids
+msgid "Prescription Lines"
+msgstr "بنود الوصفة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__prescription_no
+msgid "Prescription No."
+msgstr "رقم الوصفة"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_prescription
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Prescriptions"
+msgstr "الوصفات الطبية"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.hospital_prescription_action
+msgid "Prescriptions Orders"
+msgstr "أوامر الوصفات الطبية"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "Press ENTER to toggle"
+msgstr "اضغط ENTER للتبديل"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__price
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__price
+msgid "Price"
+msgstr "السعر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_prescription_line__price
+msgid "Price at which the product is sold to customers."
+msgstr "السعر الذي يُباع به المنتج للعملاء."
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__primary_doctor_id
+msgid "Primary Care Doctor"
+msgstr "طبيب الرعاية الأولية"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.appointment_details_wizard_form_view
+msgid "Print"
+msgstr "طباعة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medical_bill_view_search
+msgid "Product"
+msgstr "المنتج"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_product_product
+msgid "Product Variant"
+msgstr "متغير المنتج"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "Professional Information"
+msgstr "المعلومات المهنية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__quantity
+msgid "Qty."
+msgstr "الكمية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__rating_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__rating_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__rating_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__rating_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__rating_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__rating_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__rating_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__rating_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: tk_hospital_management
+#: model:res.groups,name:tk_hospital_management.hospital_receptionist
+msgid "Receptionist"
+msgstr "موظف استقبال"
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/patient_case.py:0
+msgid ""
+"Records that are in the consultation or closed states cannot be deleted."
+msgstr "لا يمكن حذف السجلات الموجودة في حالة الاستشارة أو المغلقة."
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Ref."
+msgstr "المرجع"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_staff
+msgid "Registration For hospital staff employee,doctor,nurse,therapist"
+msgstr "تسجيل طاقم المستشفى: موظف، طبيب، ممرض، معالج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__related_partner_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+msgid "Related Partner"
+msgstr "الشريك المرتبط"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__followup
+msgid "Remark"
+msgstr "ملاحظة"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Remarks"
+msgstr "الملاحظات"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Remarks.."
+msgstr "ملاحظات.."
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__patient_report_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__report_id
+#: model:product.template,name:tk_hospital_management.report_product_1_product_template
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_search_view
+msgid "Report"
+msgstr "تقرير"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__patient_report_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__patient_report_count
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__report_count
+msgid "Report Count"
+msgstr "عدد التقارير"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_form_view
+msgid "Report Details"
+msgstr "تفاصيل التقرير"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medical_report_form_view
+msgid "Report Name"
+msgstr "اسم التقرير"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_report
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_report_configuration
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Reports"
+msgstr "التقارير"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_maintenance__stage__requested
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+msgid "Requested"
+msgstr "مطلوب"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_form
+msgid "Reset to Draft"
+msgstr "إعادة إلى مسودة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__consultancy_type__residential
+msgid "Residential"
+msgstr "سكني"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__activity_user_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__activity_user_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__activity_user_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__activity_user_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__activity_user_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__activity_user_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__activity_user_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__activity_user_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__room_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__room_id
+#: model:product.template,name:tk_hospital_management.room_product_1_product_template
+msgid "Room"
+msgstr "الغرفة"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.hospital_room_action
+msgid "Room Details"
+msgstr "تفاصيل الغرفة"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_room_manage
+msgid "Room Management"
+msgstr "إدارة الغرف"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_room
+msgid "Room Management for Patient"
+msgstr "إدارة غرف المرضى"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__room_no
+msgid "Room No."
+msgstr "رقم الغرفة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__room_id
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_room
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_room_configuration
+msgid "Rooms"
+msgstr "الغرف"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__message_has_sms_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__message_has_sms_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__message_has_sms_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__message_has_sms_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__message_has_sms_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__message_has_sms_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__message_has_sms_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__message_has_sms_error
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسالة النصية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__sale_order_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+msgid "Sale Order"
+msgstr "أمر بيع"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_sale_order
+msgid "Sales Order"
+msgstr "أمر بيع"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__saturday
+msgid "Saturday"
+msgstr "السبت"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_surgery_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Schedule"
+msgstr "الجدول"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__schedule_date
+msgid "Schedule Date"
+msgstr "تاريخ الجدولة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_case_invoice__product_id
+msgid "Service Type"
+msgstr "نوع الخدمة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_patient__marital_status__single
+msgid "Single"
+msgstr "أعزب"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__specification
+msgid "Specification"
+msgstr "التخصص"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__staff
+msgid "Staff"
+msgstr "الموظفون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_bed__stage
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__stage
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__stage
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__stage
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__stage
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+msgid "Stage"
+msgstr "المرحلة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__stages
+msgid "Stages"
+msgstr "المراحل"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_details_wizard__start_date
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__start_date
+msgid "Start Time"
+msgstr "وقت البدء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__state_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__state_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__state
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "State"
+msgstr "الحالة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__state
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__state_id
+msgid "State "
+msgstr "الحالة "
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_dashboard
+msgid "Statistics"
+msgstr "الإحصائيات"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_search
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_appointment_view_tree
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_tree_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_tree_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_room_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_tree_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_report_tree_view
+msgid "Status"
+msgstr "الحالة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__activity_state
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__activity_state
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__activity_state
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__activity_state
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__activity_state
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__activity_state
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__activity_state
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__activity_state
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق قد مضى\n"
+"اليوم: تاريخ النشاط اليوم\n"
+"مخطط: أنشطة مستقبلية."
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "Street 2..."
+msgstr "الشارع 2..."
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "Street..."
+msgstr "الشارع..."
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__street
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__street
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__street
+msgid "Street1"
+msgstr "الشارع 1"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_confirm_appointment_wizard__street2
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__street2
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__street2
+msgid "Street2"
+msgstr "الشارع 2"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__sunday
+msgid "Sunday"
+msgstr "الأحد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__supplier_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_tree_view
+msgid "Supplier"
+msgstr "المورّد"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__staff__employee
+#: model:ir.ui.menu,name:tk_hospital_management.menu_staff_employee
+msgid "Support Staff"
+msgstr "موظف دعم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__supportive_doctor_ids
+msgid "Supportive Doctors"
+msgstr "الأطباء المساعدون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__product_product__medicine_form__suppositories
+msgid "Suppositories"
+msgstr "تحاميل"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__doctor_id
+msgid "Surgeon"
+msgstr "الجراح"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+#: model:ir.actions.act_window,name:tk_hospital_management.hospital_surgery_action
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__surgery_count
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Surgeries"
+msgstr "العمليات الجراحية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_bank_statement_line__surgery_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_account_move__surgery_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__surgery_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__surgery_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__name
+#: model:product.template,name:tk_hospital_management.surgery_product_1_product_template
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Surgery"
+msgstr "العملية الجراحية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__surgery_count
+msgid "Surgery Count"
+msgstr "عدد العمليات"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.surgery_details_action
+#: model:ir.model,name:tk_hospital_management.model_surgery_details
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_surgeries_configuration
+#: model:ir.ui.menu,name:tk_hospital_management.menu_surgery_details
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_surgery_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Surgery Details"
+msgstr "تفاصيل العملية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_surgery_details__duration
+msgid "Surgery Duration"
+msgstr "مدة العملية"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.surgery_details_form_view
+msgid "Surgery Name"
+msgstr "اسم العملية"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.surgery_tag_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_surgery_tag
+msgid "Surgery Tags"
+msgstr "وسوم العمليات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__bed_ids
+msgid "Table"
+msgstr "الجدول"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__product_product__medicine_form__tablet
+msgid "Tablet"
+msgstr "أقراص"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__tag_ids
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.surgery_tag_tree_view
+msgid "Tags"
+msgstr "الوسوم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__t_price
+msgid "Tax excl."
+msgstr "بدون ضريبة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__taxed_price
+msgid "Tax incl."
+msgstr "شامل الضريبة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__tax_ids
+msgid "Taxes"
+msgstr "الضرائب"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_report__name
+msgid "Test Name"
+msgstr "اسم الفحص"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_admit_wizard__therapist_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__therapist_id
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__therapist_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_room_manage__therapist_id
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_staff__staff__therapist
+#: model:res.groups,name:tk_hospital_management.hospital_therapist
+msgid "Therapist"
+msgstr "المعالج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__therapist_patient_count
+msgid "Therapist Patient Count"
+msgstr "عدد مرضى المعالج"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+#: model:ir.actions.act_window,name:tk_hospital_management.therapist_staff_action
+#: model:ir.ui.menu,name:tk_hospital_management.menu_staff_therapist
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Therapists"
+msgstr "المعالجون"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__thursday
+msgid "Thursday"
+msgstr "الخميس"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_appointment_wizard__appointment_time
+msgid "Time"
+msgstr "الوقت"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_treatment_type__title
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.medicine_intake_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.surgery_tag_form_view
+msgid "Title"
+msgstr "العنوان"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "To %1"
+msgstr "إلى %1"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Today's Statistics"
+msgstr "إحصائيات اليوم"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "Top 5 Medicines"
+msgstr "أكثر 5 أدوية"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_prescription_form_view
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__total_amount
+msgid "Total Amount"
+msgstr "المبلغ الإجمالي"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__total_report_charge
+msgid "Total Report Charges"
+msgstr "إجمالي رسوم التقارير"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__total_room_charge
+msgid "Total Room Charges"
+msgstr "إجمالي رسوم الغرف"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__total_treatment_charge
+msgid "Total Treatment Charges"
+msgstr "إجمالي رسوم العلاج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__total_vaccination_charge
+msgid "Total Vaccination Charges"
+msgstr "إجمالي رسوم التطعيم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__is_any_treatment
+#: model:product.template,name:tk_hospital_management.treatment_product_1_product_template
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Treatment"
+msgstr "العلاج"
+
+#. module: tk_hospital_management
+#: model:ir.actions.act_window,name:tk_hospital_management.treatment_type_action
+#: model:ir.model,name:tk_hospital_management.model_treatment_type
+msgid "Treatment Type"
+msgstr "نوع العلاج"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_treatment_type
+msgid "Treatment Types"
+msgstr "أنواع العلاج"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__treatment_ids
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_treatment_configuration
+msgid "Treatments"
+msgstr "العلاجات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__tuesday
+msgid "Tuesday"
+msgstr "الثلاثاء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__type
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_room__type
+#: model:ir.model.fields,field_description:tk_hospital_management.field_medical_treatment__type_id
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_maintenance_search_view
+msgid "Type"
+msgstr "النوع"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__activity_exception_decoration
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__activity_exception_decoration
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__activity_exception_decoration
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__activity_exception_decoration
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__activity_exception_decoration
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__activity_exception_decoration
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__activity_exception_decoration
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__activity_exception_decoration
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي في السجل."
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_prescription_line__price
+msgid "Unit Price"
+msgstr "سعر الوحدة"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__surgery_type
+msgid "Urgency"
+msgstr "الأولوية"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields.selection,name:tk_hospital_management.selection__hospital_surgery__surgery_type__urgent
+msgid "Urgent"
+msgstr "عاجل"
+
+#. module: tk_hospital_management
+#: model:ir.model,name:tk_hospital_management.model_hospital_vaccination_details
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__is_vaccination
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "Vaccination"
+msgstr "التطعيم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__vaccine_data
+msgid "Vaccination Date"
+msgstr "تاريخ التطعيم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__vaccination_ids
+msgid "Vaccination Details"
+msgstr "تفاصيل التطعيم"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__vaccination_name
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_vaccine__name
+#: model:product.template,name:tk_hospital_management.vaccination_product_1_product_template
+msgid "Vaccine"
+msgstr "اللقاح"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_patient_vaccine
+msgid "Vaccine Details"
+msgstr "تفاصيل اللقاح"
+
+#. module: tk_hospital_management
+#: model:ir.ui.menu,name:tk_hospital_management.menu_hospital_vaccine_configuration
+msgid "Vaccines"
+msgstr "اللقاحات"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__room_ids
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_room_form_view
+msgid "Ward"
+msgstr "العنبر"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_appointment__website_message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_maintenance__website_message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__website_message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_prescription__website_message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__website_message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_surgery__website_message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_vaccination_details__website_message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_case__website_message_ids
+#: model:ir.model.fields,field_description:tk_hospital_management.field_patient_report__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_appointment__website_message_ids
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_maintenance__website_message_ids
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_patient__website_message_ids
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_prescription__website_message_ids
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_staff__website_message_ids
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_surgery__website_message_ids
+#: model:ir.model.fields,help:tk_hospital_management.field_hospital_vaccination_details__website_message_ids
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_case__website_message_ids
+#: model:ir.model.fields,help:tk_hospital_management.field_patient_report__website_message_ids
+msgid "Website communication history"
+msgstr "سجل التواصل عبر الموقع"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__wednesday
+msgid "Wednesday"
+msgstr "الأربعاء"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_patient__weight
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_information_qweb_report_template
+msgid "Weight"
+msgstr "الوزن"
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/hospital_appointment.py:0
+msgid "When an appointment is confirmed, you are not permitted to delete it."
+msgstr "لا يُسمح بحذف الموعد بعد تأكيده."
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__email
+msgid "Work Email"
+msgstr "البريد الإلكتروني للعمل"
+
+#. module: tk_hospital_management
+#: model:ir.model.fields,field_description:tk_hospital_management.field_hospital_staff__phone_no
+msgid "Work Mobile"
+msgstr "جوال العمل"
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/prescription.py:0
+msgid "You are not allowed to delete a prescription record in the done stage."
+msgstr "لا يُسمح بحذف وصفة طبية في مرحلة المنجز."
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/patient_report.py:0
+msgid "You are not allowed to delete records in progress or complete stages."
+msgstr "لا يُسمح بحذف السجلات قيد التنفيذ أو المكتملة."
+
+#. module: tk_hospital_management
+#. odoo-python
+#: code:addons/tk_hospital_management/models/patient_case.py:0
+msgid "You cannot close an appointment until all the invoices are paid."
+msgstr "لا يمكن إغلاق الموعد قبل سداد جميع الفواتير."
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.confirm_appointment_wizard_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_patient_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "ZIP"
+msgstr "الرمز البريدي"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "_duration_year"
+msgstr ""
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/js/lib/index.js:0
+msgid "_second"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_staff_form_view
+msgid "abc@gmail.com"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.hospital_surgery_form_view
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_case_form_view
+msgid "cancel"
+msgstr ""
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.treatment_type_form_view
+msgid "e.g.Treatment Name"
+msgstr "مثال: اسم العلاج"
+
+#. module: tk_hospital_management
+#: model_terms:ir.ui.view,arch_db:tk_hospital_management.patient_vaccine_form_view
+msgid "e.g.Vaccine Name"
+msgstr "مثال: اسم اللقاح"
+
+#. module: tk_hospital_management
+#. odoo-javascript
+#: code:addons/tk_hospital_management/static/src/xml/template.xml:0
+msgid "users"
+msgstr "المستخدمون"

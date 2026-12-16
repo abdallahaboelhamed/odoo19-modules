@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_trucki_root" name="Trucki" web_icon="fleet,static/description/icon.png" sequence="30" groups="group_trucki_user"/>
+
+    <record id="trucki_dashboard_action" model="ir.actions.client">
+        <field name="name">Trucki Dashboard</field>
+        <field name="tag">trucki_dashboard</field>
+    </record>
+    <menuitem id="menu_trucki_dashboard" name="Dashboard" parent="menu_trucki_root" action="trucki_dashboard_action" sequence="5"/>
+
+    <menuitem id="menu_trucki_ops" name="Operations" parent="menu_trucki_root" sequence="10"/>
+    <menuitem id="menu_trucki_trip_order" name="Trip Orders" parent="menu_trucki_ops" action="trucki_trip_order_action" sequence="10"/>
+    <menuitem id="menu_trucki_trip" name="Trips" parent="menu_trucki_ops" action="trucki_trip_action" sequence="20"/>
+    <menuitem id="menu_trucki_weighbridge" name="Weighbridge Logs" parent="menu_trucki_ops" action="trucki_wb_action" sequence="30"/>
+    <menuitem id="menu_trucki_expense" name="Trip Expenses" parent="menu_trucki_ops" action="trucki_expense_action" sequence="40"/>
+    <menuitem id="menu_trucki_fuel" name="Fuel Logs" parent="menu_trucki_ops" action="trucki_fuel_action" sequence="50"/>
+    <menuitem id="menu_trucki_advance" name="Driver Advances" parent="menu_trucki_ops" action="trucki_advance_action" sequence="60"/>
+    <menuitem id="menu_trucki_claim" name="Cargo Claims" parent="menu_trucki_ops" action="trucki_claim_action" sequence="70"/>
+
+    <menuitem id="menu_trucki_commercial" name="Commercial" parent="menu_trucki_root" sequence="20"/>
+    <menuitem id="menu_trucki_contract" name="Customer Contracts" parent="menu_trucki_commercial" action="trucki_contract_action" sequence="10"/>
+    <menuitem id="menu_trucki_price_list" name="Price Lists" parent="menu_trucki_commercial" action="trucki_price_list_action" sequence="20"/>
+    <menuitem id="menu_trucki_route" name="Routes" parent="menu_trucki_commercial" action="trucki_route_action" sequence="30"/>
+    <menuitem id="menu_trucki_discharge" name="Discharge Customers" parent="menu_trucki_commercial" action="trucki_discharge_action" sequence="40"/>
+
+    <menuitem id="menu_trucki_fleet" name="Fleet" parent="menu_trucki_root" sequence="30"/>
+    <menuitem id="menu_trucki_vehicle" name="Vehicles" parent="menu_trucki_fleet" action="fleet.fleet_vehicle_action" sequence="10"/>
+    <menuitem id="menu_trucki_trailer" name="Trailers" parent="menu_trucki_fleet" action="trucki_trailer_action" sequence="20"/>
+    <menuitem id="menu_trucki_attach" name="Head / Trailer Attach" parent="menu_trucki_fleet" action="trucki_attach_action" sequence="30"/>
+    <menuitem id="menu_trucki_driver" name="Drivers" parent="menu_trucki_fleet" action="trucki_driver_action" sequence="40"/>
+    <menuitem id="menu_trucki_tire" name="Tires" parent="menu_trucki_fleet" action="trucki_tire_action" sequence="50"/>
+    <menuitem id="menu_trucki_tire_log" name="Tire Assignment Log" parent="menu_trucki_fleet" action="trucki_tire_log_action" sequence="60"/>
+    <menuitem id="menu_trucki_breakdown" name="Breakdown Reports" parent="menu_trucki_fleet" action="trucki_breakdown_action" sequence="70"/>
+    <menuitem id="menu_trucki_document" name="Document Tracker" parent="menu_trucki_fleet" action="trucki_document_action" sequence="80"/>
+
+    <menuitem id="menu_trucki_config" name="Configuration" parent="menu_trucki_root" sequence="90" groups="group_trucki_manager"/>
+    <record id="trucki_load_demo_action" model="ir.actions.server">
+        <field name="name">Load Demo Data</field>
+        <field name="model_id" ref="model_trucki_driver"/>
+        <field name="state">code</field>
+        <field name="code">action = env['trucki.demo'].load()</field>
+    </record>
+    <record id="trucki_remove_demo_action" model="ir.actions.server">
+        <field name="name">Remove Demo Data</field>
+        <field name="model_id" ref="model_trucki_driver"/>
+        <field name="state">code</field>
+        <field name="code">action = env['trucki.demo'].remove()</field>
+    </record>
+    <menuitem id="menu_trucki_load_demo" name="Load Demo Data" parent="menu_trucki_config" action="trucki_load_demo_action" sequence="20" groups="group_trucki_manager"/>
+    <menuitem id="menu_trucki_remove_demo" name="Remove Demo Data" parent="menu_trucki_config" action="trucki_remove_demo_action" sequence="30" groups="group_trucki_manager"/>
+    <menuitem id="menu_trucki_settings" name="Settings" parent="menu_trucki_config" action="trucki_config_settings_action" sequence="10" groups="base.group_system"/>
+</odoo>

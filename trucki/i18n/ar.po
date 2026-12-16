@@ -1,0 +1,4478 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* trucki
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 22:18+0000\n"
+"PO-Revision-Date: 2026-12-11 22:18+0000\n"
+"Last-Translator: \n"
+"Language: ar\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "%(v)s is due for service in %(km)s KM"
+msgstr "%(v)s مستحقة للصيانة بعد %(km)s كم"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/demo.py:0
+msgid "%s could not be removed (used by your own data)."
+msgstr "تعذّر حذف %s (مستخدمة في بياناتك)."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "%s is not flagged as a Head Vehicle."
+msgstr "%s غير محددة كرأس شاحنة."
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "(click to open)"
+msgstr "(اضغط للفتح)"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "A %(type)s weighbridge log already exists for trip %(trip)s: %(log)s"
+msgstr "يوجد سجل ميزان من نوع %(type)s للرحلة %(trip)s: %(log)s"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_breakdown_view_form
+msgid "Acknowledge"
+msgstr "إقرار الاستلام"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__state__acknowledged
+msgid "Acknowledged"
+msgstr "تم الاستلام"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__action
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__action
+msgid "Action"
+msgstr "إجراء"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__action_date
+msgid "Action Date"
+msgstr "تاريخ الإجراء"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_needaction
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+msgid "Activate"
+msgstr "تفعيل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__active
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__active
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__active
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__active
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__state__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+msgid "Active Trucks"
+msgstr "الشاحنات النشطة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_exception_decoration
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_exception_decoration
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_exception_decoration
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_exception_decoration
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_exception_decoration
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_exception_decoration
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_exception_decoration
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_state
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_state
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_state
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_state
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_state
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_state
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_state
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_type_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_type_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_type_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_type_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_type_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_type_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_type_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__actual_distance_km
+msgid "Actual Distance Km"
+msgstr "المسافة الفعلية (كم)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__additional_charges
+msgid "Additional Charges"
+msgstr "رسوم إضافية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__additional_charges_description
+msgid "Additional Charges Description"
+msgstr "وصف الرسوم الإضافية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__address
+msgid "Address"
+msgstr "العنوان"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_discharge_view_form
+msgid "Address..."
+msgstr "العنوان..."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__advance_ids
+msgid "Advance"
+msgstr "سُلفة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__advance_amount
+msgid "Advance Amount"
+msgstr "مبلغ السلفة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__advance_date
+msgid "Advance Date"
+msgstr "تاريخ السلفة"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Advance amount must be positive."
+msgstr "يجب أن يكون مبلغ السلفة موجباً."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__agreed_rate
+msgid "Agreed Rate"
+msgstr "السعر المتفق عليه"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__alert_days_before
+msgid "Alert Days Before"
+msgstr "التنبيه قبل (أيام)"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Alerts"
+msgstr "التنبيهات"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "All"
+msgstr "الكل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__allowed_tolerance_tons
+msgid "Allowed Tolerance Tons"
+msgstr "السماحية المسموحة (طن)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__contract_type__annual
+msgid "Annual"
+msgstr "سنوي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__applied
+msgid "Applied"
+msgstr "مُطبّق"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_driver_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_driver_view_search
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_route_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_route_view_search
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__arrival_at_destination
+msgid "Arrival At Destination"
+msgstr "الوصول إلى الوجهة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__arrival_at_origin
+msgid "Arrival At Origin"
+msgstr "الوصول إلى المصدر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__asset_type
+msgid "Asset Type"
+msgstr "نوع الأصل"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Assets"
+msgstr "الأصول"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_head_trailer_attach__action__attach
+msgid "Attach"
+msgstr "ربط"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__status__attached
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_search
+msgid "Attached"
+msgstr "مربوط"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__attached_since
+msgid "Attached Since"
+msgstr "مربوط منذ"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Attachment"
+msgstr "المرفق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_attachment_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__attachment_ids
+msgid "Attachments"
+msgstr "المرفقات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__auto_renewal
+msgid "Auto Renewal"
+msgstr "تجديد تلقائي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__availability_status
+msgid "Availability"
+msgstr "التوفر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__availability_status
+msgid "Availability Status"
+msgstr "حالة التوفّر"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__availability_status__available
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver__availability_status__available
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_driver_view_search
+msgid "Available"
+msgstr "متاح"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__payable_weight_basis__avg_both
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__payable_weight_basis__avg_both
+msgid "Average of Both"
+msgstr "متوسط الاثنين"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+msgid "Avg Revenue / Trip"
+msgstr "متوسط الإيراد / رحلة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__axle_config
+msgid "Axle Configuration"
+msgstr "تكوين المحاور"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__base_amount
+msgid "Base Amount"
+msgstr "المبلغ الأساسي"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__contract_type__bi_annual
+msgid "Bi-Annual"
+msgstr "نصف سنوي"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__invoicing_cycle__bi_weekly
+msgid "Bi-Weekly"
+msgstr "كل أسبوعين"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__vehicle_class__bike
+msgid "Bike"
+msgstr "دراجة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Billing"
+msgstr "الفوترة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__billing_status
+msgid "Billing Status"
+msgstr "حالة الفوترة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__reason__blowout
+msgid "Blowout"
+msgstr "انفجار"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__bonus_distance_basis
+msgid "Bonus Distance Basis"
+msgstr "أساس مسافة المكافأة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__bonus_rate_per_1000km
+msgid "Bonus Rate Per 1000Km"
+msgstr "معدل المكافأة لكل 1000 كم"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__brand
+msgid "Brand"
+msgstr "الماركة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__breakdown_datetime
+msgid "Breakdown Datetime"
+msgstr "تاريخ ووقت العطل"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_breakdown_report
+msgid "Breakdown Report"
+msgstr "بلاغ عطل"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_breakdown_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_breakdown
+msgid "Breakdown Reports"
+msgstr "تقارير الأعطال"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__bulker
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__bulker
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__bulker
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__bulker
+msgid "Bulker"
+msgstr "ناقلة سوائب"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__vehicle_class__bus
+msgid "Bus"
+msgstr "حافلة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_advance_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_breakdown_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_claim_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_expense_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_fuel_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_wb_view_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_attach_view_form
+msgid "Cancel / Reverse"
+msgstr "إلغاء / عكس"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Cancel this trip?"
+msgstr "هل تريد إلغاء هذه الرحلة؟"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__state__cancelled
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__state__cancelled
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver_advance__state__cancelled
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__state__cancelled
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_head_trailer_attach__state__cancel
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__cancelled
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__state__cancelled
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__state__cancelled
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_weighbridge_log__state__cancelled
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "Cannot complete trip: enter the origin weight (tons)."
+msgstr "لا يمكن إكمال الرحلة: أدخل وزن المصدر (بالطن)."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "Cannot complete trip: enter the volume (CBM)."
+msgstr "لا يمكن إكمال الرحلة: أدخل الحجم (م³)."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "Cannot complete trip: weighbridge is required. Missing %s log(s)."
+msgstr "لا يمكن إكمال الرحلة: الميزان مطلوب. سجلات ناقصة: %s."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "Cannot move trip %(name)s from %(old)s to %(new)s."
+msgstr "لا يمكن نقل الرحلة %(name)s من %(old)s إلى %(new)s."
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Capacity"
+msgstr "السعة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__vehicle_class__car
+msgid "Car"
+msgstr "سيارة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+msgid "Cargo"
+msgstr "شحنة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Cargo & Weights"
+msgstr "الحمولة والأوزان"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_cargo_claim
+msgid "Cargo Claim"
+msgstr "مطالبة بضائع"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+#: model:ir.actions.act_window,name:trucki.trucki_claim_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_claim
+msgid "Cargo Claims"
+msgstr "مطالبات البضائع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__cargo_description
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__cargo_description
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__cargo_description
+msgid "Cargo Description"
+msgstr "وصف الشحنة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__payment_method__cash
+msgid "Cash"
+msgstr "نقدي"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__destination_region__central
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__origin_region__central
+msgid "Central"
+msgstr "الوسطى"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__chargeable_loss_tons
+msgid "Chargeable Loss Tons"
+msgstr "الفاقد المحتسب (طن)"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Charges"
+msgstr "الرسوم"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__claim_ids
+msgid "Claim"
+msgstr "مطالبة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__claim_count
+msgid "Claim Count"
+msgstr "عدد المطالبات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__claim_date
+msgid "Claim Date"
+msgstr "تاريخ المطالبة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__claim_type
+msgid "Claim Type"
+msgstr "نوع المطالبة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Claims"
+msgstr "المطالبات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.fleet_vehicle_view_form_trucki
+msgid "Classification"
+msgstr "التصنيف"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__cleaning
+msgid "Cleaning"
+msgstr "تنظيف"
+
+#. module: trucki
+#: model:ir.ui.menu,name:trucki.menu_trucki_commercial
+msgid "Commercial"
+msgstr "التجاري"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__company_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__payment_method__account
+msgid "Company Account"
+msgstr "حساب الشركة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__paid_by__card
+msgid "Company Card"
+msgstr "بطاقة الشركة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__ownership_type__owned
+msgid "Company Owned"
+msgstr "مملوكة للشركة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Complete"
+msgstr "مكتمل"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__completed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__state__completed
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "Completed"
+msgstr "مكتمل"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/dashboard.py:0
+msgid "Completed, not invoiced"
+msgstr "مكتملة وغير مفوترة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__completion_time
+msgid "Completion Time"
+msgstr "وقت الإنجاز"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التكوين"
+
+#. module: trucki
+#: model:ir.ui.menu,name:trucki.menu_trucki_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_attach_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_expense_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_fuel_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_wb_view_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__state__confirmed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__state__confirmed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__state__confirmed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_weighbridge_log__state__confirmed
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__partner_id
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__contact_name
+msgid "Contact Name"
+msgstr "اسم جهة الاتصال"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__contact_number
+msgid "Contact Number"
+msgstr "رقم جهة الاتصال"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__contact_phone
+msgid "Contact Phone"
+msgstr "رقم الاتصال"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__container
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__container
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__container
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__container
+msgid "Container"
+msgstr "حاوية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__claim_type__contamination
+msgid "Contamination"
+msgstr "تلوث"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__contract_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__contract_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__contract_id
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__pricing_method__contract
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__pricing_method__contract
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__return_pricing_method__contract
+msgid "Contract"
+msgstr "العقد"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_contract_route
+msgid "Contract Route"
+msgstr "مسار العقد"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__route_ids
+msgid "Contract Routes"
+msgstr "مسارات العقد"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__contract_type
+msgid "Contract Type"
+msgstr "نوع العقد"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/dashboard.py:0
+msgid "Contracts ending ≤ 30d"
+msgstr "عقود تنتهي خلال 30 يوماً"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__state__converted
+msgid "Converted"
+msgstr "تم التحويل"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_fuel_view_list
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_list
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__cost_per_km
+msgid "Cost Per Km"
+msgstr "التكلفة لكل كم"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Costs"
+msgstr "التكاليف"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Costs & Margin"
+msgstr "التكاليف والهامش"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_breakdown_view_form
+msgid "Create Fleet Service Log"
+msgstr "إنشاء سجل خدمة للأسطول"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+msgid "Create Trip"
+msgstr "إنشاء رحلة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__create_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__create_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__severity__critical
+msgid "Critical"
+msgstr "حرج"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__currency_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_tire_view_form
+msgid "Current Assignment"
+msgstr "التخصيص الحالي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__current_km
+msgid "Current Km"
+msgstr "العداد الحالي (كم)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__current_position
+msgid "Current Position"
+msgstr "الموضع الحالي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__current_trailer_id
+msgid "Current Trailer"
+msgstr "المقطورة الحالية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__current_truck_head_id
+msgid "Current Truck Head"
+msgstr "رأس الشاحنة الحالي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__current_vehicle_id
+msgid "Current Vehicle"
+msgstr "المركبة الحالية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__curtain_side
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__curtain_side
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__curtain_side
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__curtain_side
+msgid "Curtain Side"
+msgstr "ستائري"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__partner_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__partner_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__partner_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__partner_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__partner_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__partner_id
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "Customer"
+msgstr "العميل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__customer_claim_reference
+msgid "Customer Claim Reference"
+msgstr "مرجع مطالبة العميل"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_contract
+msgid "Customer Contract"
+msgstr "عقد العميل"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_contract_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_contract
+msgid "Customer Contracts"
+msgstr "عقود العملاء"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__claim_type__damage
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__reason__damage
+msgid "Damage"
+msgstr "تلف"
+
+#. module: trucki
+#: model:ir.ui.menu,name:trucki.menu_trucki_dashboard
+msgid "Dashboard"
+msgstr "لوحة المعلومات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__days_to_expiry
+msgid "Days To Expiry"
+msgstr "أيام حتى انتهاء الصلاحية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__trucki_default_fuel_price
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Default Fuel Price / Liter"
+msgstr "سعر الوقود الافتراضي / لتر"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__delivered
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Delivered"
+msgstr "مُسلَّم"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Delivery & Billing"
+msgstr "التسليم والفوترة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__delivery_notes
+msgid "Delivery Notes"
+msgstr "ملاحظات التسليم"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/demo.py:0
+msgid "Demo data is already loaded. Use \"Remove Demo Data\" first to reload."
+msgstr "البيانات التجريبية محمّلة بالفعل. استخدم \"حذف البيانات التجريبية\" أولاً لإعادة التحميل."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/demo.py:0
+msgid ""
+"Demo data loaded: %(t)s trips, %(tr)s trucks, %(c)s contracts and more. Open"
+" Trucki → Dashboard."
+msgstr "تم تحميل البيانات التجريبية: %(t)s رحلة و%(tr)s شاحنات و%(c)s عقود وغيرها. افتح نقليات ← لوحة المعلومات."
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Demurrage"
+msgstr "أرضيات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Demurrage & Fuel"
+msgstr "الأرضيات والوقود"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__demurrage_amount
+msgid "Demurrage Amount"
+msgstr "مبلغ الأرضيات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__trucki_demurrage_free_hours
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__demurrage_free_hours
+msgid "Demurrage Free Hours"
+msgstr "ساعات الأرضيات المجانية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__demurrage_hours
+msgid "Demurrage Hours"
+msgstr "ساعات الأرضيات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__trucki_demurrage_rate
+msgid "Demurrage Rate / Hour"
+msgstr "سعر الأرضيات / ساعة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__demurrage_rate_per_hour
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__demurrage_rate_per_hour
+msgid "Demurrage Rate Per Hour"
+msgstr "معدل أرضيات في الساعة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_breakdown_view_form
+msgid "Describe what happened..."
+msgstr "صف ما حدث..."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__description
+msgid "Description"
+msgstr "الوصف"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__road_type__desert
+msgid "Desert Track"
+msgstr "طريق صحراوي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__destination
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_route_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Destination"
+msgstr "الوجهة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__destination_region
+msgid "Destination Region"
+msgstr "منطقة الوجهة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__destination_weight_tons
+msgid "Destination Weight (tons)"
+msgstr "وزن الوجهة (طن)"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_head_trailer_attach__action__detach
+msgid "Detach"
+msgstr "فك"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__fuel_type__diesel
+msgid "Diesel"
+msgstr "ديزل"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_weighbridge_log__log_type__discharge
+msgid "Discharge"
+msgstr "التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__discharge_customer_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__discharge_customer_id
+msgid "Discharge Customer"
+msgstr "عميل التفريغ"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_discharge_customer
+msgid "Discharge Customer (delivery point)"
+msgstr "عميل التفريغ (نقطة التسليم)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__discharge_customer_name
+msgid "Discharge Customer Name"
+msgstr "اسم عميل التفريغ"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_discharge_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_discharge
+msgid "Discharge Customers"
+msgstr "عملاء التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__discharge_net_weight
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__discharge_net_weight
+msgid "Discharge Net Weight"
+msgstr "صافي وزن التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__payable_weight_basis__discharge
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__payable_weight_basis__discharge
+msgid "Discharge Weight"
+msgstr "وزن التفريغ"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Dispatch"
+msgstr "إرسال"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__dispatch_time
+msgid "Dispatch Time"
+msgstr "وقت الإرسال"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__availability_status__dispatched
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__dispatched
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__state__dispatched
+msgid "Dispatched"
+msgstr "مُرسَل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__display_name
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_dashboard__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_demo__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_sequenced_mixin__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__display_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_route_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Distance"
+msgstr "المسافة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__distance_km
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__distance_km
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__distance_km
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__distance_km
+msgid "Distance (KM)"
+msgstr "المسافة (كم)"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+msgid "Distance (km)"
+msgstr "المسافة (كم)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__distance_km
+msgid "Distance Km"
+msgstr "المسافة (كم)"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "Distance cannot be negative."
+msgstr "لا يمكن أن تكون المسافة سالبة."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__trucki_document_expiry_alert_days
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Document Expiry Alert (days)"
+msgstr "تنبيه انتهاء المستندات (أيام)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__document_number
+msgid "Document Number"
+msgstr "رقم المستند"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_document_action
+#: model:ir.model,name:trucki.model_trucki_document_tracker
+#: model:ir.ui.menu,name:trucki.menu_trucki_document
+msgid "Document Tracker"
+msgstr "متعقب المستندات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__document_type
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_document_view_search
+msgid "Document Type"
+msgstr "نوع المستند"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__documentation_status
+msgid "Documentation Status"
+msgstr "حالة التوثيق"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_driver_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Documents"
+msgstr "المستندات"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/dashboard.py:0
+msgid "Documents expiring ≤ 30d"
+msgstr "مستندات تنتهي خلال 30 يوماً"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_head_trailer_attach__state__done
+msgid "Done"
+msgstr "منجز"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__state__draft
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__state__draft
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver_advance__state__draft
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__state__draft
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_head_trailer_attach__state__draft
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__draft
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__state__draft
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__state__draft
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_weighbridge_log__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__drive-l1
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__drive-l1
+msgid "Drive-L1"
+msgstr "قيادة - يسار 1"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__drive-l2
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__drive-l2
+msgid "Drive-L2"
+msgstr "قيادة - يسار 2"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__drive-l3
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__drive-l3
+msgid "Drive-L3"
+msgstr "قيادة - يسار 3"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__drive-l4
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__drive-l4
+msgid "Drive-L4"
+msgstr "قيادة - يسار 4"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__drive-r1
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__drive-r1
+msgid "Drive-R1"
+msgstr "قيادة - يمين 1"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__drive-r2
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__drive-r2
+msgid "Drive-R2"
+msgstr "قيادة - يمين 2"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__drive-r3
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__drive-r3
+msgid "Drive-R3"
+msgstr "قيادة - يمين 3"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__drive-r4
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__drive-r4
+msgid "Drive-R4"
+msgstr "قيادة - يمين 4"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.model,name:trucki.model_trucki_driver
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__driver_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__driver_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__driver_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__driver_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__driver_id
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__reference_type__driver
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "Driver"
+msgstr "السائق"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_driver_advance
+msgid "Driver Advance"
+msgstr "سلفة السائق"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_advance_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_advance
+msgid "Driver Advances"
+msgstr "سلف السائقين"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__driver_allowance
+msgid "Driver Allowance"
+msgstr "بدل السائق"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__paid_by__advance
+msgid "Driver Cash Advance"
+msgstr "سلفة نقدية للسائق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__driver_deduction_amount
+msgid "Driver Deduction Amount"
+msgstr "مبلغ الخصم من السائق"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__driver_license
+msgid "Driver License"
+msgstr "رخصة القيادة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__paid_by__personal
+msgid "Driver Personal"
+msgstr "شخصي للسائق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__driver_responsibility
+msgid "Driver Responsibility"
+msgstr "مسؤولية السائق"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_driver_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_driver
+msgid "Drivers"
+msgstr "السائقون"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/dashboard.py:0
+msgid "Drivers with expired papers"
+msgstr "سائقون بأوراق منتهية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__vehicle_class__dyna
+msgid "Dyna"
+msgstr "دينا"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "EXPIRED: %(type)s for %(ref)s"
+msgstr "منتهي: %(type)s الخاص بـ %(ref)s"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__destination_region__eastern
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__origin_region__eastern
+msgid "Eastern"
+msgstr "الشرقية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__effective_from
+msgid "Effective From"
+msgstr "ساري من"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__effective_to
+msgid "Effective To"
+msgstr "ساري حتى"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__km_per_liter
+msgid "Efficiency (km/L)"
+msgstr "الكفاءة (كم/لتر)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__empty_return_km
+msgid "Empty Return Km"
+msgstr "مسافة العودة فارغاً (كم)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__end_date
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "End date must be after start date."
+msgstr "يجب أن يكون تاريخ النهاية بعد تاريخ البداية."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__estimated_hours
+msgid "Estimated Hours"
+msgstr "الساعات المقدّرة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__estimated_weight_tons
+msgid "Estimated Weight Tons"
+msgstr "الوزن التقديري (طن)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__expected_life_km
+msgid "Expected Life Km"
+msgstr "العمر المتوقع (كم)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__expense_ids
+msgid "Expense"
+msgstr "مصروف"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__expense_count
+msgid "Expense Count"
+msgstr "عدد المصروفات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__expense_date
+msgid "Expense Date"
+msgstr "تاريخ المصروف"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__expense_type
+msgid "Expense Type"
+msgstr "نوع المصروف"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Expenses"
+msgstr "المصروفات"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__state__expired
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__status__expired
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver__documentation_status__expired
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_document_view_search
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/dashboard.py:0
+msgid "Expired documents"
+msgstr "مستندات منتهية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__status__expiring
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver__documentation_status__expiring
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_document_view_search
+msgid "Expiring Soon"
+msgstr "ينتهي قريباً"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__expiry_date
+msgid "Expiry Date"
+msgstr "تاريخ انتهاء الصلاحية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__fahas
+msgid "Fahas (Inspection)"
+msgstr "فحص"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__fahas_expiry
+msgid "Fahas Expiry"
+msgstr "انتهاء الفحص"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__ownership_type__financial_lease
+msgid "Financial Lease"
+msgstr "إيجار تمويلي"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__fine
+msgid "Fine"
+msgstr "مخالفة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__flatbed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__flatbed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__flatbed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__flatbed
+msgid "Flatbed"
+msgstr "مسطح"
+
+#. module: trucki
+#: model:ir.ui.menu,name:trucki.menu_trucki_fleet
+msgid "Fleet"
+msgstr "الأسطول"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Fleet Utilisation (truck heads)"
+msgstr "استخدام الأسطول (رؤوس الشاحنات)"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__flip_bed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__flip_bed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__flip_bed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__flip_bed
+msgid "Flip Bed"
+msgstr "قلاب"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_follower_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_partner_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__activity_type_icon
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__activity_type_icon
+#: model:ir.model.fields,help:trucki.field_trucki_contract__activity_type_icon
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__activity_type_icon
+#: model:ir.model.fields,help:trucki.field_trucki_driver__activity_type_icon
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__activity_type_icon
+#: model:ir.model.fields,help:trucki.field_trucki_trip__activity_type_icon
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثل fa-tasks"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__status__free
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__pricing_method__free
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__pricing_method__free
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__return_pricing_method__free
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_search
+msgid "Free"
+msgstr "حر / متاح"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Free waiting hours per trip and the default hourly rate."
+msgstr "ساعات الانتظار المجانية لكل رحلة والمعدل الافتراضي للساعة."
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "From"
+msgstr "من"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__fuel
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Fuel"
+msgstr "الوقود"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+msgid "Fuel & Bonus"
+msgstr "الوقود والمكافآت"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Fuel & Expenses"
+msgstr "الوقود والمصروفات"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+msgid "Fuel (L)"
+msgstr "الوقود (لتر)"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__payment_method__card
+msgid "Fuel Card"
+msgstr "بطاقة الوقود"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__fuel_card_number
+msgid "Fuel Card Number"
+msgstr "رقم بطاقة الوقود"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__fuel_cost
+msgid "Fuel Cost"
+msgstr "تكلفة الوقود"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__fuel_efficiency_lp100km
+msgid "Fuel Efficiency Lp100Km"
+msgstr "كفاءة الوقود (لتر/100 كم)"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_fuel_log
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__fuel_log_ids
+msgid "Fuel Log"
+msgstr "سجل الوقود"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__fuel_log_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__fuel_log_count
+msgid "Fuel Log Count"
+msgstr "عدد سجلات الوقود"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+#: model:ir.actions.act_window,name:trucki.trucki_fuel_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_fuel
+#: model_terms:ir.ui.view,arch_db:trucki.fleet_vehicle_view_form_trucki
+msgid "Fuel Logs"
+msgstr "سجلات الوقود"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__fuel_price_per_liter
+msgid "Fuel Price Per Liter"
+msgstr "سعر الوقود للتر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__fuel_surcharge_base_price
+msgid "Fuel Surcharge Base Price"
+msgstr "السعر الأساسي لرسوم الوقود الإضافية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__fuel_surcharge_enabled
+msgid "Fuel Surcharge Enabled"
+msgstr "تفعيل الرسوم الإضافية للوقود"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__fuel_type
+msgid "Fuel Type"
+msgstr "نوع الوقود"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__fueling_date
+msgid "Fueling Date"
+msgstr "تاريخ التزود بالوقود"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__driver_responsibility__full
+msgid "Full"
+msgstr "كاملة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__name
+msgid "Full Name"
+msgstr "الاسم الكامل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__gvw
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__gvw
+msgid "GVW (tons)"
+msgstr "الوزن الإجمالي (طن)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__gross_weight
+msgid "Gross Weight"
+msgstr "الوزن الإجمالي"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Gross and tare weights must be greater than zero."
+msgstr "يجب أن يكون الوزن الإجمالي والوزن الفارغ أكبر من صفر."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Gross weight must be greater than tare weight."
+msgstr "يجب أن يكون الوزن الإجمالي أكبر من الوزن الفارغ."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__has_message
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__hazmat
+msgid "Hazmat Certificate"
+msgstr "شهادة المواد الخطرة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__hazmat_certified
+msgid "Hazmat Certified"
+msgstr "معتمد للمواد الخطرة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__hazmat_restricted
+msgid "Hazmat Restricted"
+msgstr "ممنوع المواد الخطرة"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_attach_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_attach
+msgid "Head / Trailer Attach"
+msgstr "ربط الرأس / المقطورة"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_head_trailer_attach
+msgid "Head / Trailer Attach Transaction"
+msgstr "معاملة ربط الرأس / المقطورة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__is_head_vehicle
+msgid "Head Vehicle"
+msgstr "مركبة الرأس"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__road_type__highway
+msgid "Highway"
+msgstr "طريق سريع"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_tire_view_form
+msgid "History"
+msgstr "السجل"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__hopper
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__hopper
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__hopper
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__hopper
+msgid "Hopper"
+msgstr "قلاب هوبر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__id
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_dashboard__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_demo__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_sequenced_mixin__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__id
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_exception_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_exception_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_exception_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_exception_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_exception_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_exception_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_exception_icon
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__activity_exception_icon
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__activity_exception_icon
+#: model:ir.model.fields,help:trucki.field_trucki_contract__activity_exception_icon
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__activity_exception_icon
+#: model:ir.model.fields,help:trucki.field_trucki_driver__activity_exception_icon
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__activity_exception_icon
+#: model:ir.model.fields,help:trucki.field_trucki_trip__activity_exception_icon
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Identity"
+msgstr "الهوية"
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_contract__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_driver__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_driver_advance__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_fuel_log__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_head_trailer_attach__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_price_list__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_tire__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_trip__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_trip_expense__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__message_needaction
+#: model:ir.model.fields,help:trucki.field_trucki_weighbridge_log__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديده، فهناك رسائل جديدة تتطلب انتباهك."
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_contract__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_contract__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_driver__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_driver__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_driver_advance__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_driver_advance__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_fuel_log__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_fuel_log__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_head_trailer_attach__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_head_trailer_attach__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_price_list__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_price_list__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_tire__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_tire__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_trip__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_trip__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_trip_expense__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_trip_expense__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__message_has_sms_error
+#: model:ir.model.fields,help:trucki.field_trucki_weighbridge_log__message_has_error
+#: model:ir.model.fields,help:trucki.field_trucki_weighbridge_log__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديده، فبعض الرسائل بها خطأ في التسليم."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__image
+msgid "Image"
+msgstr "صورة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__status__in_inspection
+msgid "In Inspection"
+msgstr "في الفحص"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__availability_status__in_maintenance
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__status__in_maintenance
+msgid "In Maintenance"
+msgstr "في الصيانة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+msgid "In Progress Now"
+msgstr "قيد التنفيذ الآن"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__status__in_stock
+msgid "In Stock"
+msgstr "في المخزون"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__in_transit
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "In Transit"
+msgstr "في النقل"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__action__install
+msgid "Install"
+msgstr "تركيب"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__status__installed
+msgid "Installed"
+msgstr "مُركّب"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+msgid "Instructions"
+msgstr "التعليمات"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__insurance
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Insurance"
+msgstr "تأمين"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__insurance_company
+msgid "Insurance Company"
+msgstr "شركة التأمين"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__insurance_end_date
+msgid "Insurance End Date"
+msgstr "تاريخ انتهاء التأمين"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__insurance_start_date
+msgid "Insurance Start Date"
+msgstr "تاريخ بداية التأمين"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_claim_view_form
+msgid "Investigate"
+msgstr "بدء التحقيق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__invoice_id
+msgid "Invoice"
+msgstr "الفاتورة"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__billing_status__invoiced
+msgid "Invoiced"
+msgstr "مُفوتر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__invoicing_cycle
+msgid "Invoicing Cycle"
+msgstr "دورة الفوترة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__iqama
+msgid "Iqama"
+msgstr "إقامة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__iqama_no
+msgid "Iqama / ID Number"
+msgstr "رقم الإقامة / الهوية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__iqama_expiry
+msgid "Iqama Expiry"
+msgstr "انتهاء الإقامة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_is_follower
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__is_hazmat
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__is_hazmat
+msgid "Is Hazmat"
+msgstr "مواد خطرة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__is_round_trip
+msgid "Is Round Trip"
+msgstr "رحلة مزدوجة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__is_subcontracted
+msgid "Is Subcontracted"
+msgstr "مُسند لمقاول من الباطن"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__issue_date
+msgid "Issue Date"
+msgstr "تاريخ الإصدار"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__istimara
+msgid "Istimara (Registration)"
+msgstr "استمارة (تسجيل)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__istimara_expiry
+msgid "Istimara Expiry"
+msgstr "انتهاء الاستمارة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__istimara_no
+msgid "Istimara No"
+msgstr "رقم الاستمارة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__move_id
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "KM"
+msgstr "كم"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__km_at_installation
+msgid "Km At Installation"
+msgstr "الكم عند التركيب"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__km_on_tire
+msgid "Km On Tire"
+msgstr "الكيلومترات على الإطار"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__km_since_last_fill
+msgid "Km Since Last Fill"
+msgstr "كم منذ آخر تعبئة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__write_uid
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__write_date
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__latitude
+msgid "Latitude"
+msgstr "خط العرض"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__license_expiry
+msgid "License Expiry"
+msgstr "انتهاء الرخصة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__license_no
+msgid "License Number"
+msgstr "رقم الرخصة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__license_plate
+msgid "License Plate"
+msgstr "لوحة الترخيص"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__liters
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_fuel_view_list
+msgid "Liters"
+msgstr "لتر"
+
+#. module: trucki
+#: model:ir.actions.server,name:trucki.trucki_load_demo_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_load_demo
+msgid "Load Demo Data"
+msgstr "تحميل بيانات تجريبية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__loaded_return
+msgid "Loaded Return"
+msgstr "عودة محملة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__loading
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_weighbridge_log__log_type__loading
+msgid "Loading"
+msgstr "التحميل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__loading_end
+msgid "Loading End"
+msgstr "نهاية التحميل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__loading_net_weight
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__loading_net_weight
+msgid "Loading Net Weight"
+msgstr "صافي وزن التحميل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__loading_number
+msgid "Loading Number"
+msgstr "رقم وثيقة التحميل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__loading_start
+msgid "Loading Start"
+msgstr "بداية التحميل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__loading_wait_hours
+msgid "Loading Wait Hours"
+msgstr "ساعات انتظار التحميل"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__payable_weight_basis__loading
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__payable_weight_basis__loading
+msgid "Loading Weight"
+msgstr "وزن التحميل"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__location
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__location
+msgid "Location"
+msgstr "الموقع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__log_ids
+msgid "Log"
+msgstr "سجل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__log_type
+msgid "Log Type"
+msgstr "نوع السجل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__is_logistic
+msgid "Logistic Driver"
+msgstr "سائق لوجستي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__longitude
+msgid "Longitude"
+msgstr "خط الطول"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_claim_view_form
+msgid "Loss Calculation"
+msgstr "حساب الفاقد"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__loss_quantity_tons
+msgid "Loss Quantity Tons"
+msgstr "كمية الفاقد (طن)"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Loss quantity cannot exceed the loading net weight."
+msgstr "لا يمكن أن تتجاوز كمية الفاقد صافي وزن التحميل."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Loss quantity must be greater than zero."
+msgstr "يجب أن تكون كمية الفاقد أكبر من صفر."
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__lowbed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__lowbed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__lowbed
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__lowbed
+msgid "Lowbed"
+msgstr "مسطح منخفض"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__severity__major
+msgid "Major"
+msgstr "كبير"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__make
+msgid "Make"
+msgstr "الصانع"
+
+#. module: trucki
+#: model:res.groups,name:trucki.group_trucki_manager
+msgid "Manager"
+msgstr "مدير"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__location_url
+msgid "Map URL"
+msgstr "رابط الخريطة"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_list
+msgid "Margin"
+msgstr "الهامش"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+msgid "Margin %"
+msgstr "الهامش %"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__margin_percent
+msgid "Margin Percent"
+msgstr "نسبة الهامش"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_advance_view_form
+msgid "Mark Paid"
+msgstr "تحديد كمدفوع"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Match contract rates on route only, ignoring trailer type."
+msgstr "مطابقة أسعار العقد حسب المسار فقط دون اعتبار نوع المقطورة."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__max_load_tons
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__max_load_tons
+msgid "Max Load Tons"
+msgstr "أقصى حمولة (طن)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__max_volume_cbm
+msgid "Max Volume Cbm"
+msgstr "أقصى حجم (م³)"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__meal
+msgid "Meal"
+msgstr "وجبة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__medical
+msgid "Medical Fitness"
+msgstr "اللياقة الطبية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_has_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__minimum_charge
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__minimum_charge
+msgid "Minimum Charge"
+msgstr "الحد الأدنى للرسوم"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__minimum_monthly_revenue
+msgid "Minimum Monthly Revenue"
+msgstr "الحد الأدنى للإيراد الشهري"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__minimum_monthly_trips
+msgid "Minimum Monthly Trips"
+msgstr "الحد الأدنى للرحلات الشهرية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__minimum_tons
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__minimum_tons
+msgid "Minimum Tons"
+msgstr "الحد الأدنى للأطنان"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__payable_weight_basis__min_both
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__payable_weight_basis__min_both
+msgid "Minimum of Both"
+msgstr "الأدنى منهما"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__severity__minor
+msgid "Minor"
+msgstr "بسيط"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__road_type__mixed
+msgid "Mixed"
+msgstr "مختلط"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__mobile
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__driver_mobile
+msgid "Mobile"
+msgstr "الجوال"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__model_name
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__model_name
+msgid "Model"
+msgstr "الموديل"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "Month"
+msgstr "شهر"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__contract_type__monthly
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__invoicing_cycle__monthly
+msgid "Monthly"
+msgstr "شهري"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__my_activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__my_activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__my_activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__my_activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__my_activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__my_activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__my_activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__fuel_type__gas
+msgid "Natural Gas"
+msgstr "غاز طبيعي"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+msgid "Net Profit"
+msgstr "صافي الربح"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__net_weight
+msgid "Net Weight"
+msgstr "صافي الوزن"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__tire_type__new
+msgid "New"
+msgstr "جديد"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__reason__new
+msgid "New Install"
+msgstr "تركيب جديد"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "New trailer %s is not Free."
+msgstr "المقطورة الجديدة %s غير متاحة."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_date_deadline
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_summary
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_summary
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_summary
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_summary
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_summary
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_summary
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_summary
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_type_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_type_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_type_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_type_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_type_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_type_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_type_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__next_service_km
+msgid "Next Service (KM)"
+msgstr "الصيانة التالية (كم)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__next_service_date
+msgid "Next Service Date"
+msgstr "تاريخ الصيانة التالية"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "No rate found"
+msgstr "لم يتم العثور على سعر"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid ""
+"No rate set. Fetch a rate from the contract/price list or switch to Free "
+"pricing."
+msgstr "لم يتم تحديد سعر. اجلب السعر من العقد/قائمة الأسعار أو بدّل إلى التسعير الحر."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "No rate was found for this route. Enter the rate manually."
+msgstr "لم يتم العثور على سعر لهذا المسار. أدخل السعر يدوياً."
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "No trips in this period."
+msgstr "لا توجد رحلات في هذه الفترة."
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__driver_responsibility__none
+msgid "None"
+msgstr "لا شيء"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__destination_region__northern
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__origin_region__northern
+msgid "Northern"
+msgstr "الشمالية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__notes
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__notes
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__notes
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__notes
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__notes
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__notes
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_tire_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_claim_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_driver_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_price_list_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_route_view_form
+msgid "Notes..."
+msgstr "ملاحظات..."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__number_of_trips
+msgid "Number Of Trips"
+msgstr "عدد الرحلات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_needaction_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_has_error_counter
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_contract__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_driver__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_driver_advance__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_fuel_log__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_head_trailer_attach__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_price_list__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_tire__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_trip__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_trip_expense__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__message_needaction_counter
+#: model:ir.model.fields,help:trucki.field_trucki_weighbridge_log__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_contract__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_driver__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_driver_advance__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_fuel_log__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_head_trailer_attach__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_price_list__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_tire__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_trip__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_trip_expense__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__message_has_error_counter
+#: model:ir.model.fields,help:trucki.field_trucki_weighbridge_log__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "OVERDUE: %(v)s is %(km)s KM past service due!"
+msgstr "متأخر: %(v)s تجاوزت موعد الصيانة بـ %(km)s كم!"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__odometer_at_action
+msgid "Odometer At Action"
+msgstr "العداد عند الإجراء"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__odometer_end
+msgid "Odometer End"
+msgstr "نهاية العداد"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__odometer_reading
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__odometer_reading
+msgid "Odometer Reading"
+msgstr "قراءة العداد"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__odometer_start
+msgid "Odometer Start"
+msgstr "بداية العداد"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver__availability_status__on_leave
+msgid "On Leave"
+msgstr "في إجازة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver__availability_status__on_trip
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_driver_view_search
+msgid "On Trip"
+msgstr "في رحلة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__bonus_distance_basis__one_way
+msgid "One Way"
+msgstr "اتجاه واحد"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Only vehicle breakdowns can be converted to a Fleet service log."
+msgstr "يمكن تحويل أعطال المركبات فقط إلى سجل خدمة للأسطول."
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__state__open
+msgid "Open"
+msgstr "مفتوحة"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Open Trips"
+msgstr "فتح الرحلات"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/dashboard.py:0
+msgid "Open breakdowns"
+msgstr "أعطال مفتوحة"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/dashboard.py:0
+msgid "Open cargo claims"
+msgstr "مطالبات بضائع مفتوحة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Operating Card"
+msgstr "كرت التشغيل"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__operating_card
+msgid "Operating Card (TGA)"
+msgstr "بطاقة التشغيل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__operating_card_expiry
+msgid "Operating Card Expiry"
+msgstr "انتهاء بطاقة التشغيل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__operating_card_no
+msgid "Operating Card No"
+msgstr "رقم بطاقة التشغيل"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__ownership_type__operating_lease
+msgid "Operating Lease"
+msgstr "إيجار تشغيلي"
+
+#. module: trucki
+#: model:ir.ui.menu,name:trucki.menu_trucki_ops
+#: model_terms:ir.ui.view,arch_db:trucki.fleet_vehicle_view_form_trucki
+msgid "Operations"
+msgstr "العمليات"
+
+#. module: trucki
+#: model:res.groups,name:trucki.group_trucki_user
+msgid "Operator"
+msgstr "مشغّل"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Order"
+msgstr "الطلب"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__order_date
+msgid "Order Date"
+msgstr "تاريخ الأمر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__origin
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_route_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Origin"
+msgstr "المصدر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__origin_address
+msgid "Origin Address"
+msgstr "عنوان الانطلاق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__origin_location_url
+msgid "Origin Map URL"
+msgstr "رابط خريطة الانطلاق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__origin_region
+msgid "Origin Region"
+msgstr "منطقة الانطلاق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__origin_weight_tons
+msgid "Origin Weight (tons)"
+msgstr "وزن المصدر (طن)"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__claim_type__other
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__document_type__other
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__other_expenses
+msgid "Other Expenses"
+msgstr "مصروفات أخرى"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__status__out_of_service
+msgid "Out of Service"
+msgstr "خارج الخدمة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__outstanding
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_advance_view_list
+msgid "Outstanding"
+msgstr "متبقي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__ownership_type
+msgid "Ownership Type"
+msgstr "نوع الملكية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__pod_attachment_ids
+msgid "POD Attachments"
+msgstr "مرفقات إثبات التسليم"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__pod_received
+msgid "POD Received"
+msgstr "تم استلام إثبات التسليم"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver_advance__state__paid
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__billing_status__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__paid_by
+msgid "Paid By"
+msgstr "المسدد"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__parking
+msgid "Parking"
+msgstr "موقف"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__driver_responsibility__partial
+msgid "Partial"
+msgstr "جزئية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver_advance__settlement_status__partial
+msgid "Partially Settled"
+msgstr "مُسوّى جزئياً"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+msgid "Payable Tons"
+msgstr "الأطنان المستحقة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__payable_weight
+msgid "Payable Weight"
+msgstr "الوزن المستحق الدفع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__payable_weight_basis
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__payable_weight_basis
+msgid "Payable Weight Basis"
+msgstr "أساس الوزن المستحق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__payment_method
+msgid "Payment Method"
+msgstr "طريقة الدفع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__payment_term_id
+msgid "Payment Term"
+msgstr "شروط الدفع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__penalty_rate_per_ton
+msgid "Penalty Rate Per Ton"
+msgstr "معدل الغرامة للطن"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Penalty rate cannot be negative."
+msgstr "لا يمكن أن يكون معدل الغرامة سالباً."
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__pending_pricing
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Pending Pricing"
+msgstr "بانتظار التسعير"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__rate_basis__per_cbm
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__rate_basis__per_cbm
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__rate_basis__per_cbm
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__rate_basis__per_cbm
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__return_rate_basis__per_cbm
+msgid "Per CBM"
+msgstr "لكل م³"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__rate_basis__per_km
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__rate_basis__per_km
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__rate_basis__per_km
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__rate_basis__per_km
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__return_rate_basis__per_km
+msgid "Per KM"
+msgstr "لكل كم"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__rate_basis__per_ton
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__rate_basis__per_ton
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__rate_basis__per_ton
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__rate_basis__per_ton
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__return_rate_basis__per_ton
+msgid "Per Ton"
+msgstr "لكل طن"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__invoicing_cycle__per_trip
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__rate_basis__per_trip
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__rate_basis__per_trip
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__rate_basis__per_trip
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__rate_basis__per_trip
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__return_rate_basis__per_trip
+msgid "Per Trip"
+msgstr "لكل رحلة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__permit
+msgid "Permit"
+msgstr "تصريح"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_fuel_log__fuel_type__petrol
+msgid "Petrol"
+msgstr "بنزين"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__photo_ids
+msgid "Photos"
+msgstr "الصور"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Plate number"
+msgstr "رقم اللوحة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__pod_date
+msgid "Pod Date"
+msgstr "تاريخ إثبات التسليم"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__policy_no
+msgid "Policy No"
+msgstr "رقم الوثيقة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__position
+msgid "Position"
+msgstr "الموضع"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Position %(pos)s on %(veh)s is occupied by tire %(t)s."
+msgstr "الموضع %(pos)s في %(veh)s مشغول بالإطار %(t)s."
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__billing_status__prepared
+msgid "Prepared"
+msgstr "مُعدّ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__previous_trailer_id
+msgid "Previous Trailer"
+msgstr "المقطورة السابقة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__previous_truck_head_id
+msgid "Previous Truck Head"
+msgstr "رأس الشاحنة السابق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__trucki_price_by_route_only
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Price Contracts By Route Only"
+msgstr "تسعير العقود حسب المسار فقط"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__price_list_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__price_list_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__price_list_id
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__pricing_method__price_list
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__pricing_method__price_list
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__return_pricing_method__price_list
+msgid "Price List"
+msgstr "قائمة الأسعار"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__price_list_name
+msgid "Price List Name"
+msgstr "اسم قائمة الأسعار"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_price_list_line
+msgid "Price List Route"
+msgstr "مسار قائمة الأسعار"
+
+#. module: trucki
+#: model:ir.ui.menu,name:trucki.menu_trucki_price_list
+msgid "Price Lists"
+msgstr "قوائم الأسعار"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__price_per_liter
+msgid "Price Per Liter"
+msgstr "السعر للتر"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+msgid "Pricing"
+msgstr "التسعير"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Pricing & Revenue"
+msgstr "التسعير والإيرادات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__pricing_method
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__pricing_method
+msgid "Pricing Method"
+msgstr "طريقة التسعير"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__primary_vehicle_id
+msgid "Primary Vehicle"
+msgstr "المركبة الأساسية"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Profit"
+msgstr "الربح"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__contract_type__project
+msgid "Project-Based"
+msgstr "حسب المشروع"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Proof of Delivery"
+msgstr "إثبات التسليم"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__purchase_cost
+msgid "Purchase Cost"
+msgstr "تكلفة الشراء"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__purchase_date
+msgid "Purchase Date"
+msgstr "تاريخ الشراء"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__purpose
+msgid "Purpose"
+msgstr "الغرض"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__quantity
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__contract_type__quarterly
+msgid "Quarterly"
+msgstr "ربع سنوي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__rate
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__rate
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__rate
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Rate"
+msgstr "السعر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__rate_basis
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__rate_basis
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__rate_basis
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__rate_basis
+msgid "Rate Basis"
+msgstr "أساس السعر"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__receipt_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__receipt_ids
+msgid "Receipts"
+msgstr "الإيصالات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__receiver_name
+msgid "Receiver Name"
+msgstr "اسم المُستلم"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__reefer
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__reefer
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__reefer
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__reefer
+msgid "Reefer"
+msgstr "مبرد"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_sequenced_mixin__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__name
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__name
+msgid "Reference"
+msgstr "مرجع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__reference_display
+msgid "Reference Display"
+msgstr "عرض المرجع"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__reference_type
+msgid "Reference Type"
+msgstr "نوع المرجع"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Registration"
+msgstr "التسجيل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__remarks
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__remarks
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__remarks
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__remarks
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__remarks
+msgid "Remarks"
+msgstr "ملاحظات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_attach_view_form
+msgid "Remarks..."
+msgstr "ملاحظات..."
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__action__remove
+msgid "Remove"
+msgstr "إزالة"
+
+#. module: trucki
+#: model:ir.actions.server,name:trucki.trucki_remove_demo_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_remove_demo
+msgid "Remove Demo Data"
+msgstr "حذف البيانات التجريبية"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/demo.py:0
+msgid "Removed %s demo records."
+msgstr "تم حذف %s سجلاً تجريبياً."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Renew expired document"
+msgstr "تجديد مستند منتهي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__renewal_notes
+msgid "Renewal Notes"
+msgstr "ملاحظات التجديد"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_document_view_form
+msgid "Renewal notes..."
+msgstr "ملاحظات التجديد..."
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__repair
+msgid "Repair"
+msgstr "إصلاح"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__driver_id
+msgid "Reported by Driver"
+msgstr "أبلغ عنه السائق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__trucki_require_pod_for_invoice
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Require POD Before Invoicing"
+msgstr "اشتراط إثبات التسليم قبل الفوترة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__required_date
+msgid "Required Date"
+msgstr "التاريخ المطلوب"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__requires_escort
+msgid "Requires Escort"
+msgstr "يتطلب مرافقة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_breakdown_view_form
+msgid "Resolve"
+msgstr "حل"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__state__resolved
+msgid "Resolved"
+msgstr "تم الحل"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_claim_view_form
+msgid "Responsibility"
+msgstr "المسؤولية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__activity_user_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__activity_user_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__activity_user_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__activity_user_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__activity_user_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__activity_user_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__activity_user_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_route_view_form
+msgid "Restrictions & Costs"
+msgstr "القيود والتكاليف"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Result"
+msgstr "النتيجة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__tire_type__retread
+msgid "Retread"
+msgstr "إعادة سَنّ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__retread_count
+msgid "Retread Count"
+msgstr "عدد إعادات السَنّ"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__reason__retread_return
+msgid "Retread Return"
+msgstr "إعادة الإطار من السَنّ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__return_agreed_rate
+msgid "Return Agreed Rate"
+msgstr "السعر المتفق عليه للعودة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__return_partner_id
+msgid "Return Customer"
+msgstr "عميل العودة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__return_distance_km
+msgid "Return Distance (KM)"
+msgstr "مسافة العودة (كم)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__return_estimated_hours
+msgid "Return Estimated Hours"
+msgstr "ساعات العودة المقدّرة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__return_pricing_method
+msgid "Return Pricing Method"
+msgstr "طريقة تسعير العودة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__return_rate_basis
+msgid "Return Rate Basis"
+msgstr "أساس سعر العودة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__return_route_id
+msgid "Return Route"
+msgstr "مسار العودة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__returned_amount
+msgid "Returned Amount"
+msgstr "المبلغ المُرجع"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_list
+msgid "Revenue"
+msgstr "الإيراد"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Revenue vs Cost — last 12 months"
+msgstr "الإيرادات مقابل التكلفة — آخر 12 شهراً"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Risk & Compliance"
+msgstr "المخاطر والامتثال"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__road_type
+msgid "Road Type"
+msgstr "نوع الطريق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__root_cause
+msgid "Root Cause"
+msgstr "السبب الجذري"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__action__rotate
+msgid "Rotate"
+msgstr "تدوير"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__reason__rotation
+msgid "Rotation"
+msgstr "التدوير"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__bonus_distance_basis__round_trip
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+msgid "Round Trip"
+msgstr "ذهاب وعودة"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_route
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__route_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__route_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_discharge_customer__route_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__route_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__route_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__route_id
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "Route"
+msgstr "المسار"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__route_name
+msgid "Route Name"
+msgstr "اسم المسار"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_route_view_form
+msgid "Route name"
+msgstr "اسم المسار"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_route_action
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__line_ids
+#: model:ir.ui.menu,name:trucki.menu_trucki_route
+msgid "Routes"
+msgstr "المسارات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+msgid "Routes & Rates"
+msgstr "المسارات والأسعار"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__message_has_sms_error
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسالة النصية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__reason__scheduled
+msgid "Scheduled Replacement"
+msgstr "استبدال مجدول"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__action__scrap
+msgid "Scrap"
+msgstr "تكهين"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__status__scrapped
+msgid "Scrapped"
+msgstr "مُكهّن"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__seasonal_restriction
+msgid "Seasonal Restriction"
+msgstr "قيد موسمي"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "Select a subcontractor for a subcontracted trip."
+msgstr "اختر مقاولاً من الباطن للرحلة المُسندة."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "Select a truck head before dispatching."
+msgstr "اختر رأس شاحنة قبل الإرسال."
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__action__retread
+msgid "Send to Retread"
+msgstr "إرسال للسَنّ"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__status__retread
+msgid "Sent for Retread"
+msgstr "أُرسل للسَنّ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__serial_number
+msgid "Serial Number"
+msgstr "الرقم التسلسلي"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_tire_view_form
+msgid "Serial number"
+msgstr "الرقم التسلسلي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_res_config_settings__trucki_pm_alert_km
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Service Alert Threshold (KM)"
+msgstr "حد تنبيه الصيانة (كم)"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Service due"
+msgstr "موعد الصيانة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_advance_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_attach_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_claim_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_expense_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_fuel_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_wb_view_form
+msgid "Set to Draft"
+msgstr "إعادة إلى مسودة"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_config_settings_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_settings
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_claim_view_form
+msgid "Settle"
+msgstr "تسوية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__state__settled
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver_advance__settlement_status__settled
+msgid "Settled"
+msgstr "تمت التسوية"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Settled + returned amounts cannot exceed the advance."
+msgstr "لا يمكن أن يتجاوز مجموع المبلغ المسوّى والمُرجع قيمة السلفة."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__settled_amount
+msgid "Settled Amount"
+msgstr "المبلغ المسوّى"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__settlement_date
+msgid "Settlement Date"
+msgstr "تاريخ التسوية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__settlement_status
+msgid "Settlement Status"
+msgstr "حالة التسوية"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__severity
+msgid "Severity"
+msgstr "الخطورة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__claim_type__shortage
+msgid "Shortage"
+msgstr "نقص"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__size
+msgid "Size"
+msgstr "المقاس"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__destination_region__southern
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__origin_region__southern
+msgid "Southern"
+msgstr "الجنوبية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__spare
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__spare
+msgid "Spare"
+msgstr "احتياطي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__special_instructions
+msgid "Special Instructions"
+msgstr "تعليمات خاصة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__claim_type__spillage
+msgid "Spillage"
+msgstr "انسكاب"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__start_date
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Start Loading"
+msgstr "بدء التحميل"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Start Unloading"
+msgstr "بدء التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__state
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__station_name
+msgid "Station Name"
+msgstr "اسم المحطة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+msgid "Statistics"
+msgstr "الإحصاءات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__status
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__status
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__status
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_document_view_search
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_search
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__activity_state
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__activity_state
+#: model:ir.model.fields,help:trucki.field_trucki_contract__activity_state
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__activity_state
+#: model:ir.model.fields,help:trucki.field_trucki_driver__activity_state
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__activity_state
+#: model:ir.model.fields,help:trucki.field_trucki_trip__activity_state
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr "الحالة بناءً على الأنشطة\nمتأخر: تاريخ الاستحقاق مضى\nاليوم: تاريخ النشاط هو اليوم\nمخطط: أنشطة مستقبلية."
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__steer-l
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__steer-l
+msgid "Steer-L"
+msgstr "توجيه - يسار"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__steer-r
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__steer-r
+msgid "Steer-R"
+msgstr "توجيه - يمين"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__ownership_type__subcontracted
+msgid "Subcontracted"
+msgstr "مقاول من الباطن"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__subcontractor_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__subcontractor_id
+msgid "Subcontractor"
+msgstr "المقاول من الباطن"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__subcontractor_cost
+msgid "Subcontractor Cost"
+msgstr "تكلفة المقاول من الباطن"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__subcontractor_rate
+msgid "Subcontractor Rate"
+msgstr "سعر المقاول من الباطن"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__availability_status__suspended
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver__availability_status__suspended
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__status__suspended
+msgid "Suspended"
+msgstr "موقوف"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_head_trailer_attach__action__swap
+msgid "Swap"
+msgstr "استبدال"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract_route__trailer_type__tanker
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_price_list_line__trailer_type__tanker
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trailer__trailer_type__tanker
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_order__trailer_type_required__tanker
+msgid "Tanker"
+msgstr "صهريج"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__tare_weight
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__tare_weight
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__tare_weight
+msgid "Tare Weight"
+msgstr "الوزن الفارغ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__temperature_required
+msgid "Temperature Required"
+msgstr "درجة الحرارة المطلوبة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+msgid "Terminate"
+msgstr "إنهاء"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+msgid "Terminate this contract?"
+msgstr "هل تريد إنهاء هذا العقد؟"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__state__terminated
+msgid "Terminated"
+msgstr "منتهي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__terms
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+msgid "Terms"
+msgstr "الشروط"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__claim_type__theft
+msgid "Theft"
+msgstr "سرقة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_attach_view_form
+msgid "This reverses the attach operation. Continue?"
+msgstr "سيؤدي هذا إلى عكس عملية الربط. هل تريد المتابعة؟"
+
+#. module: trucki
+#: model:ir.model.constraint,message:trucki.constraint_trucki_trailer_license_plate_unique
+msgid "This trailer plate already exists."
+msgstr "لوحة هذه المقطورة موجودة بالفعل."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__ticket_ids
+msgid "Ticket"
+msgstr "تذكرة الوزن"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__ticket_number
+msgid "Ticket Number"
+msgstr "رقم التذكرة"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Timeline"
+msgstr "الجدول الزمني"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_tire
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__tire_id
+msgid "Tire"
+msgstr "إطار"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Tire %s is already installed. Remove it first."
+msgstr "الإطار %s مركّب بالفعل. قم بإزالته أولاً."
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_tire_log_action
+#: model:ir.model,name:trucki.model_trucki_tire_log
+#: model:ir.ui.menu,name:trucki.menu_trucki_tire_log
+msgid "Tire Assignment Log"
+msgstr "سجل تعيين الإطارات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__tire_count
+msgid "Tire Count"
+msgstr "عدد الإطارات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__tire_type
+msgid "Tire Type"
+msgstr "نوع الإطار"
+
+#. module: trucki
+#: model:ir.model.constraint,message:trucki.constraint_trucki_tire_serial_unique
+msgid "Tire serial number must be unique."
+msgstr "يجب أن يكون الرقم التسلسلي للإطار فريداً."
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_tire_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_tire
+msgid "Tires"
+msgstr "الإطارات"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "To"
+msgstr "إلى"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__tolerance_percent
+msgid "Tolerance Percent"
+msgstr "نسبة السماحية"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip_expense__expense_type__toll
+msgid "Toll"
+msgstr "رسوم طريق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__toll_charges
+msgid "Toll Charges"
+msgstr "رسوم الطرق"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__toll_cost
+msgid "Toll Cost"
+msgstr "تكلفة رسوم الطريق"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Tons"
+msgstr "طن"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Top Customers"
+msgstr "أفضل العملاء"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_advance_view_list
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_claim_view_list
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_expense_view_list
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__total_claim_amount
+msgid "Total Claim Amount"
+msgstr "إجمالي مبلغ المطالبات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__total_cost
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__total_cost
+msgid "Total Cost"
+msgstr "إجمالي التكلفة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__total_km
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__total_km
+msgid "Total Km"
+msgstr "إجمالي الكم"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__total_loss_amount
+msgid "Total Loss Amount"
+msgstr "إجمالي مبلغ الخسارة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__total_revenue
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__total_revenue
+msgid "Total Revenue"
+msgstr "إجمالي الإيراد"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__total_transit_hours
+msgid "Total Transit Hours"
+msgstr "إجمالي ساعات النقل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__total_trip_hours
+msgid "Total Trip Hours"
+msgstr "إجمالي ساعات الرحلة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__total_trips
+msgid "Total Trips"
+msgstr "إجمالي الرحلات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Totals"
+msgstr "الإجماليات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__towing_required
+msgid "Towing Required"
+msgstr "يتطلب سحب"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_trailer
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__trailer_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__trailer_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__trailer_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__trailer_id
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__asset_type__trailer
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__reference_type__trailer
+msgid "Trailer"
+msgstr "المقطورة"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "Trailer %(t)s is attached to %(h)s, not to this truck head."
+msgstr "المقطورة %(t)s مرتبطة بـ %(h)s وليس برأس الشاحنة هذا."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "Trailer %s is not Free. Detach it first or pick a free trailer."
+msgstr "المقطورة %s غير متاحة. افصلها أولاً أو اختر مقطورة متاحة."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "Trailer %s is not currently attached."
+msgstr "المقطورة %s غير مرتبطة حالياً."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract_route__trailer_type
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__trailer_type
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list_line__trailer_type
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__trailer_type
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__trailer_type
+msgid "Trailer Type"
+msgstr "نوع المقطورة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__trailer_type_required
+msgid "Trailer Type Required"
+msgstr "نوع المقطورة المطلوبة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-l1
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-l1
+msgid "Trailer-L1"
+msgstr "مقطورة - يسار 1"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-l2
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-l2
+msgid "Trailer-L2"
+msgstr "مقطورة - يسار 2"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-l3
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-l3
+msgid "Trailer-L3"
+msgstr "مقطورة - يسار 3"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-l4
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-l4
+msgid "Trailer-L4"
+msgstr "مقطورة - يسار 4"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-l5
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-l5
+msgid "Trailer-L5"
+msgstr "مقطورة - يسار 5"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-l6
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-l6
+msgid "Trailer-L6"
+msgstr "مقطورة - يسار 6"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-r1
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-r1
+msgid "Trailer-R1"
+msgstr "مقطورة - يمين 1"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-r2
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-r2
+msgid "Trailer-R2"
+msgstr "مقطورة - يمين 2"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-r3
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-r3
+msgid "Trailer-R3"
+msgstr "مقطورة - يمين 3"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-r4
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-r4
+msgid "Trailer-R4"
+msgstr "مقطورة - يمين 4"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-r5
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-r5
+msgid "Trailer-R5"
+msgstr "مقطورة - يمين 5"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire__current_position__trailer-r6
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__position__trailer-r6
+msgid "Trailer-R6"
+msgstr "مقطورة - يمين 6"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_trailer_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_trailer
+msgid "Trailers"
+msgstr "المقطورات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__transaction_datetime
+msgid "Transaction Datetime"
+msgstr "تاريخ ووقت المعاملة"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_price_list
+msgid "Transport Price List"
+msgstr "قائمة أسعار النقل"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_price_list_action
+msgid "Transport Price Lists"
+msgstr "قوائم أسعار النقل"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_trip
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__trip_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__trip_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__trip_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__trip_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__trip_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__trip_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__trip_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__trip_id
+msgid "Trip"
+msgstr "رحلة"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Trip Billing (completed trips)"
+msgstr "فوترة الرحلات (الرحلات المكتملة)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__trip_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__trip_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__trip_count
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__trip_count
+msgid "Trip Count"
+msgstr "عدد الرحلات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__trip_date
+msgid "Trip Date"
+msgstr "تاريخ الرحلة"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_trip_expense
+msgid "Trip Expense"
+msgstr "مصروف الرحلة"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+#: model:ir.actions.act_window,name:trucki.trucki_expense_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_expense
+msgid "Trip Expenses"
+msgstr "مصروفات الرحلات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__trip_margin
+msgid "Trip Margin"
+msgstr "هامش الرحلة"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_trip_order
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__trip_order_id
+msgid "Trip Order"
+msgstr "أمر رحلة"
+
+#. module: trucki
+#: model:ir.actions.act_window,name:trucki.trucki_trip_order_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_trip_order
+msgid "Trip Orders"
+msgstr "أوامر الرحلات"
+
+#. module: trucki
+#. odoo-javascript
+#. odoo-python
+#: code:addons/trucki/models/master.py:0 code:addons/trucki/models/trip.py:0
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.js:0
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.actions.act_window,name:trucki.trucki_trip_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_trip
+#: model_terms:ir.ui.view,arch_db:trucki.fleet_vehicle_view_form_trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_driver_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_form
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_order_view_form
+msgid "Trips"
+msgstr "الرحلات"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "Truck"
+msgstr "شاحنة"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "Truck %(truck)s is already on trip %(trip)s."
+msgstr "الشاحنة %(truck)s في الرحلة %(trip)s بالفعل."
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__truck_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__truck_head_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__truck_id
+#: model:ir.model.fields.selection,name:trucki.selection__fleet_vehicle__vehicle_class__head
+msgid "Truck Head"
+msgstr "رأس الشاحنة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__truck_head_odometer
+msgid "Truck Head Odometer"
+msgstr "عداد رأس الشاحنة"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "Truck Head Performance"
+msgstr "أداء الرؤوس القاطرة"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid ""
+"Truck head %(h)s already has trailer %(t)s attached. Use Swap or detach "
+"first."
+msgstr "رأس الشاحنة %(h)s مرتبط بالمقطورة %(t)s بالفعل. استخدم التبديل أو افصلها أولاً."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid ""
+"Truck head %s has no trailer attached. Create a Head/Trailer Attach "
+"transaction first."
+msgstr "رأس الشاحنة %s ليس به مقطورة مرتبطة. أنشئ معاملة ربط الرأس/المقطورة أولاً."
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "Truck head %s has no trailer to swap. Use Attach instead."
+msgstr "رأس الشاحنة %s ليس به مقطورة للتبديل. استخدم الربط بدلاً من ذلك."
+
+#. module: trucki
+#: model:ir.ui.menu,name:trucki.menu_trucki_root
+#: model_terms:ir.ui.view,arch_db:trucki.fleet_vehicle_view_form_trucki
+#: model_terms:ir.ui.view,arch_db:trucki.res_config_settings_view_form_trucki
+msgid "Trucki"
+msgstr "نقليات"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.actions.client,name:trucki.trucki_dashboard_action
+msgid "Trucki Dashboard"
+msgstr "لوحة القيادة لنشاط النقل الثقيل"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_dashboard
+msgid "Trucki Dashboard data provider"
+msgstr "مزوّد بيانات لوحة معلومات نقليات"
+
+#. module: trucki
+#: model:res.groups.privilege,name:trucki.privilege_trucki
+msgid "Trucki Transport"
+msgstr "نقليات للنقل"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_sequenced_mixin
+msgid "Trucki auto-numbered document"
+msgstr "مستند نقليات بترقيم تلقائي"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_demo
+msgid "Trucki demo data loader"
+msgstr "محمّل البيانات التجريبية لنقليات"
+
+#. module: trucki
+#: model:ir.actions.server,name:trucki.cron_trucki_maintenance_km_ir_actions_server
+msgid "Trucki: service-due KM alerts"
+msgstr "نقليات: تنبيهات كيلومترات الصيانة المستحقة"
+
+#. module: trucki
+#: model:ir.actions.server,name:trucki.cron_trucki_document_expiry_ir_actions_server
+msgid "Trucki: update document expiry status"
+msgstr "نقليات: تحديث حالة انتهاء المستندات"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trailer_view_search
+msgid "Type"
+msgstr "النوع"
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__activity_exception_decoration
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__activity_exception_decoration
+#: model:ir.model.fields,help:trucki.field_trucki_contract__activity_exception_decoration
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__activity_exception_decoration
+#: model:ir.model.fields,help:trucki.field_trucki_driver__activity_exception_decoration
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__activity_exception_decoration
+#: model:ir.model.fields,help:trucki.field_trucki_trip__activity_exception_decoration
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي في السجل."
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__billing_status__unbilled
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_search
+msgid "Unbilled"
+msgstr "غير مفوتر"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_cargo_claim__state__investigation
+msgid "Under Investigation"
+msgstr "قيد التحقيق"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_trip__state__unloading
+msgid "Unloading"
+msgstr "التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__unloading_end
+msgid "Unloading End"
+msgstr "نهاية التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__unloading_number
+msgid "Unloading Number"
+msgstr "رقم وثيقة التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__unloading_start
+msgid "Unloading Start"
+msgstr "بداية التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__unloading_wait_hours
+msgid "Unloading Wait Hours"
+msgstr "ساعات انتظار التفريغ"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver_advance__settlement_status__unsettled
+msgid "Unsettled"
+msgstr "غير مُسوّى"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/dashboard.py:0
+msgid "Unsettled driver advances"
+msgstr "سلف سائقين غير مسوّاة"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__road_type__urban
+msgid "Urban"
+msgstr "حضري"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__status__valid
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_driver__documentation_status__valid
+msgid "Valid"
+msgstr "ساري"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_fleet_vehicle
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__vehicle_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__vehicle_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__vehicle_id
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire_log__vehicle_id
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_breakdown_report__asset_type__vehicle
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_document_tracker__reference_type__vehicle
+msgid "Vehicle"
+msgstr "المركبة"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_fleet_vehicle__vehicle_class
+msgid "Vehicle Class"
+msgstr "فئة المركبة"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/operations.py:0
+msgid "Vehicle and position are required to install or rotate a tire."
+msgstr "المركبة والموضع مطلوبان لتركيب الإطار أو تدويره."
+
+#. module: trucki
+#: model:ir.ui.menu,name:trucki.menu_trucki_vehicle
+msgid "Vehicles"
+msgstr "المركبات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__cargo_volume_cbm
+msgid "Volume (CBM)"
+msgstr "الحجم (م³)"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_tire_log__reason__wear
+msgid "Wear"
+msgstr "تآكل"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_breakdown_report__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_document_tracker__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_driver_advance__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_fuel_log__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_head_trailer_attach__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_price_list__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_tire__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_expense__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip_order__website_message_ids
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: trucki
+#: model:ir.model.fields,help:trucki.field_trucki_breakdown_report__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_cargo_claim__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_contract__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_document_tracker__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_driver__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_driver_advance__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_fuel_log__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_head_trailer_attach__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_price_list__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_tire__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_trailer__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_trip__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_trip_expense__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_trip_order__website_message_ids
+#: model:ir.model.fields,help:trucki.field_trucki_weighbridge_log__website_message_ids
+msgid "Website communication history"
+msgstr "سجل تواصل الموقع"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_contract__invoicing_cycle__weekly
+msgid "Weekly"
+msgstr "أسبوعي"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_trip_view_form
+msgid "Weighbridge"
+msgstr "الميزان"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.trucki_contract_view_form
+msgid "Weighbridge & Demurrage"
+msgstr "الميزان والأرضيات"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__weighbridge_count
+msgid "Weighbridge Count"
+msgstr "عدد سجلات الميزان"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__weighbridge_datetime
+msgid "Weighbridge Datetime"
+msgstr "تاريخ ووقت الميزان"
+
+#. module: trucki
+#: model:ir.model,name:trucki.model_trucki_weighbridge_log
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__weighbridge_log_ids
+msgid "Weighbridge Log"
+msgstr "سجل الميزان"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+#: model:ir.actions.act_window,name:trucki.trucki_wb_action
+#: model:ir.ui.menu,name:trucki.menu_trucki_weighbridge
+msgid "Weighbridge Logs"
+msgstr "سجلات الميزان"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_weighbridge_log__weighbridge_name
+msgid "Weighbridge Name"
+msgstr "اسم الميزان"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__weighbridge_required
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__weighbridge_required
+msgid "Weighbridge Required"
+msgstr "الميزان مطلوب"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_cargo_claim__weight_difference
+#: model:ir.model.fields,field_description:trucki.field_trucki_trip__weight_difference
+msgid "Weight Difference"
+msgstr "فرق الوزن"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_route__weight_limit_tons
+msgid "Weight Limit Tons"
+msgstr "حد الوزن (طن)"
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_contract__weight_tolerance_percent
+msgid "Weight Tolerance Percent"
+msgstr "نسبة سماحية الوزن"
+
+#. module: trucki
+#: model_terms:ir.ui.view,arch_db:trucki.fleet_vehicle_view_form_trucki
+msgid "Weights (tons)"
+msgstr "الأوزان (طن)"
+
+#. module: trucki
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__destination_region__western
+#: model:ir.model.fields.selection,name:trucki.selection__trucki_route__origin_region__western
+msgid "Western"
+msgstr "الغربية"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid ""
+"With \"Price Contracts By Route Only\" enabled, each route may appear only "
+"once per contract."
+msgstr "عند تفعيل \"تسعير العقود حسب المسار فقط\"، يمكن أن يظهر كل مسار مرة واحدة فقط في العقد."
+
+#. module: trucki
+#: model:ir.model.fields,field_description:trucki.field_trucki_trailer__year_of_manufacture
+msgid "Year Of Manufacture"
+msgstr "سنة الصنع"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "contract_id"
+msgstr "العقد"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/master.py:0
+msgid "driver_id"
+msgstr "السائق"
+
+#. module: trucki
+#. odoo-javascript
+#: code:addons/trucki/static/src/dashboard/trucki_dashboard.xml:0
+msgid "km/L"
+msgstr "كم/لتر"
+
+#. module: trucki
+#. odoo-python
+#: code:addons/trucki/models/trip.py:0
+msgid "trip_order_id"
+msgstr "أمر الرحلة"

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <record id="validate_cases_date_based" model="ir.cron">
+            <field name="name">Hospital Management: Validate Patient Cases Status date based</field>
+            <field name="model_id" ref="tk_hospital_management.model_patient_case"/>
+            <field name="state" eval="'code'"/>
+            <field name="code" eval="'model.validate_appointment_status()'"/>
+            <field name="interval_number">1</field>
+            <field name="interval_type">days</field>
+            <field name="active" eval="False"/>
+        </record>
+        <record id="validate_appointment_date_based" model="ir.cron">
+            <field name="name">Hospital Management: Validate Appointment Status based on Cancellation Days</field>
+            <field name="model_id" ref="tk_hospital_management.model_hospital_appointment"/>
+            <field name="state" eval="'code'"/>
+            <field name="code" eval="'model.cancel_appointment_schedular()'"/>
+            <field name="interval_number">1</field>
+            <field name="interval_type">days</field>
+            <field name="active" eval="False"/>
+        </record>
+    </data>
+</odoo>

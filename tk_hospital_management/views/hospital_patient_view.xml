@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="hospital_patient_form_view" model="ir.ui.view">
+            <field name="name">hospital.patient.form.view</field>
+            <field name="model">hospital.patient</field>
+            <field name="arch" type="xml">
+                <form string="Patient Card">
+                    <header>
+                        <field name="contact_state" invisible="1"/>
+                        <button name="%(appointment_wizard_action)d" type='action' string="Create Appointment"
+                                class="btn-primary"
+                                invisible="state != 'draft'"/>
+                        <field name="state" widget="statusbar" nolabel="1"
+                               statusbar_visible="in_consultation,draft" invisible="1"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button class="oe_stat_button" type="object" name="action_patient_case"
+                                    icon="fa-user">
+                                <field name="cases_count" string="Cases" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_view_surgery"
+                                    icon="fa-user-md">
+                                <field name="surgery_count" string="Surgeries" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_prescription_appointment"
+                                    icon="fa-thumb-tack">
+                                <field name="prescription_count" string="Prescriptions" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_patient_report_count"
+                                    icon="fa-file">
+                                <field name="patient_report_count" string="Reports" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_invoices"
+                                    icon="fa-copy">
+                                <field name="invoice_count" string="Invoices" widget="statinfo"/>
+                            </button>
+                        </div>
+                        <h1>
+                            <field name="patient_name" placeholder="Enter Name" nolabel="1"/>
+                        </h1>
+                        <h4>
+                            <field name="seq_no"/>
+                        </h4>
+                        <group string="Patient Information">
+                            <group>
+                                <field name="contact_id" readonly="1" force_save="1" invisible="not contact_state"
+                                       string="Related Partner"/>
+                                <field name="gender" widget="radio" options="{'horizontal': true}"/>
+                                <field name="primary_doctor_id"/>
+                            </group>
+                            <group>
+                                <field name="birthdate"/>
+                                <field name="age" readonly="1"/>
+                                <field name="company_id" invisible="1"/>
+                                <field name="currency_id" invisible="1"/>
+                            </group>
+                        </group>
+                        <group>
+                            <group>
+                                <span class="o_form_label o_td_label" name="address_name">
+                                    <b>Address</b>
+                                </span>
+                                <div class="o_address_format">
+                                    <field name="street" placeholder="Street..." class="o_address_street"/>
+                                    <field name="street2" placeholder="Street 2..." class="o_address_street"/>
+                                    <field name="city" placeholder="City" class="o_address_city"/>
+                                    <field name="state_id" class="o_address_state" placeholder="State"
+                                           options="{'no_open': True, 'no_quick_create': True}"/>
+                                    <field name="zip" placeholder="ZIP" class="o_address_zip"/>
+                                    <field name="country_id" placeholder="Country" class="o_address_country"
+                                           options="{'no_open': True, 'no_quick_create': True}"/>
+                                </div>
+                            </group>
+                            <group>
+                                <field name="email" widget="email"/>
+                                <field name="phone_no" placeholder="(921)-9589634875" widget="phone"/>
+
+                            </group>
+                        </group>
+                        <notebook>
+                            <page name="general_info" string="General Information">
+                                <group>
+                                    <group>
+                                        <field name="blood_group"/>
+                                        <field name="marital_status" widget="radio" options="{'horizontal': True}"/>
+                                        <field name="nationality"/>
+                                        <field name="passport_number"/>
+                                    </group>
+                                    <group>
+                                        <field name="height"/>
+                                        <field name="weight"/>
+                                        <field name="government_identity"/>
+                                        <field name="occupation"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page name="disease" string="Medical History">
+                                <field name="medical_history" widget="html"/>
+                            </page>
+                            <page string="Followups">
+                                <group>
+                                    <field name="followups"/>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="hospital_patient_tree_view" model="ir.ui.view">
+            <field name="name">.hospital.patient.tree.view</field>
+            <field name="model">hospital.patient</field>
+            <field name="arch" type="xml">
+                <list string="Patient Details">
+                    <field name="seq_no" string="Patient No."/>
+                    <field name="patient_name"/>
+                    <field name="gender"/>
+                    <field name="phone_no"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="hospital_patient_search_view" model="ir.ui.view">
+            <field name="name">hospital.patient.search.view</field>
+            <field name="model">hospital.patient</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="patient_name"/>
+                    <field name="seq_no"/>
+                    <field name="contact_id"/>
+                    <field name="phone_no"/>
+                    <field name="birthdate"/>
+                    <field name="age"/>
+                    <separator/>
+                    <filter string="Male" name="male" domain="[('gender','=','m')]"/>
+                    <filter string="Female" name="female" domain="[('gender','=','f')]"/>
+                    <group>
+                        <filter string="Gender" name="gender" context="{'group_by':'gender'}"/>
+                    </group>
+                    <searchpanel>
+                        <field name="gender" select="multi" enable_counters="1" icon="fa-users"/>
+                    </searchpanel>
+                </search>
+            </field>
+        </record>
+
+        <record id="hospital_patient_action" model="ir.actions.act_window">
+            <field name="name">Patients</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">hospital.patient</field>
+            <field name="view_mode">list,form,search,activity</field>
+        </record>
+
+    </data>
+</odoo>

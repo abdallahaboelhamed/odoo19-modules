@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <record model="intake.medicine" id="intake_1">
+            <field name="name">Morning</field>
+        </record>
+        <record model="intake.medicine" id="intake_2">
+            <field name="name">Morning after breakfast</field>
+        </record>
+        <record model="intake.medicine" id="intake_3">
+            <field name="name">Morning before breakfast</field>
+        </record>
+        <record model="intake.medicine" id="intake_4">
+            <field name="name">Noon</field>
+        </record>
+        <record model="intake.medicine" id="intake_5">
+            <field name="name">Noon after lunch</field>
+        </record>
+        <record model="intake.medicine" id="intake_6">
+            <field name="name">Noon before lunch</field>
+        </record>
+        <record model="intake.medicine" id="intake_7">
+            <field name="name">Night</field>
+        </record>
+        <record model="intake.medicine" id="intake_8">
+            <field name="name">Night after dinner</field>
+        </record>
+        <record model="intake.medicine" id="intake_9">
+            <field name="name">Night before dinner</field>
+        </record>
+        <record model="intake.medicine" id="intake_10">
+            <field name="name">Night before sleep</field>
+        </record>
+    </data>
+</odoo>

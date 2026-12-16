@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="hospital_prescription_form_view" model="ir.ui.view">
+            <field name="name">hospital.prescription.form.view</field>
+            <field name="model">hospital.prescription</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+                        <field name="stage" widget="statusbar" string="Status" nolabel="1" statusbar_visible="draft,done"/>
+                        <button name="action_create_sale_order" type="object"
+                                string="Create Sale Order" class="oe_highlight" invisible="sale_order_id"/>
+                        <button class="btn-outline-danger" string="Cancel" type="object" name="action_cancel"
+                                invisible="stage != 'draft'"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button class="oe_stat_button" type="object" name="action_view_sale_order"
+                                    icon="fa-pencil-square-o" string="Sale Order" invisible="not sale_order_id">
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_view_invoice"
+                                    icon="fa-pencil-square-o" string="Invoice" invisible="not invoice_id">
+                            </button>
+                        </div>
+                        <h2 style="color:#714B67;">
+                            <field name="prescription_no"/>
+                        </h2>
+                        <br/>
+                        <group>
+                            <group>
+                                <field name="pharmacist_id" required="1" readonly="stage in ['done', 'cancel']"/>
+                                <field name="prescription_date" readonly="stage in ['done', 'cancel']"/>
+                            </group>
+                            <group>
+                                <field name="doctor_id" readonly="1"/>
+                            </group>
+                        </group>
+                        <group string="Patient Details">
+                            <group>
+                                <field name="case_id" options="{'no_open': True, 'no_create': True}"
+                                       readonly="stage in ['done', 'cancel']"/>
+                                <field name="patient_id" options="{'no_create': True}"
+                                       readonly="1"/>
+                            </group>
+                            <group>
+                                <field name="phone" widget="phone" readonly="stage in ['done', 'cancel']"/>
+                                <field name="email" widget="email" readonly="stage in ['done', 'cancel']"/>
+                            </group>
+                        </group>
+                        <group string="Medicine Details">
+                            <group>
+                                <field name="medicament_group_ids" readonly="stage in ['done', 'cancel']"
+                                       widget="many2many_tags"/>
+                            </group>
+                            <group>
+                                <field name="sale_order_id" invisible="1"/>
+                                <field name="invoice_id" invisible="1"/>
+                            </group>
+                        </group>
+                        <br/>
+                        <h2 style="color:#714B67;">Prescription Details</h2>
+                        <br/>
+                        <field name="prescription_line_ids" required="1" readonly="stage in ['done', 'cancel']">
+                            <list editable="top">
+                                <field name="product_id" required="1"/>
+                                <field name="intake_ids" widget="many2many_tags"/>
+                                <field name="quantity"/>
+                                <field name="form"/>
+                                <field name="duration"/>
+                                <field name="frequency"/>
+                                <field name="price"/>
+                                <field name="tax_ids" widget="many2many_tags"/>
+                                <field name="t_price" string="Subtotal"/>
+                                <field name="taxed_price" string="Total"/>
+                                <field name="currency_id" column_invisible="1"/>
+                            </list>
+                        </field>
+                        <group class="oe_subtotal_footer oe_right" style="text-align: right">
+                            <field name="total_amount"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="hospital_prescription_tree_view" model="ir.ui.view">
+            <field name="name">hospital.prescription.tree.view</field>
+            <field name="model">hospital.prescription</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="prescription_no"/>
+                    <field name="case_id" string="Case No."/>
+                    <field name="doctor_id"/>
+                    <field name="prescription_date"/>
+                    <field name="stage" widget="badge" string="Status"
+                           decoration-success="stage=='done'"
+                           decoration-danger="stage=='draft'"/>
+                </list>
+            </field>
+        </record>
+        <record id="hospital_prescription_search_view" model="ir.ui.view">
+            <field name="name">hospital.prescription.search.view</field>
+            <field name="model">hospital.prescription</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="prescription_no"/>
+                    <field name="case_id"/>
+                    <field name="doctor_id"/>
+                    <field name="prescription_date"/>
+                    <filter string="Draft" name="draft" domain="[('stage', '=', 'draft')]"/>
+                    <filter string="Done" name="done" domain="[('stage', '=', 'done')]"/>
+                    <group>
+                        <filter string="Status"  name="stage" context="{'group_by': 'stage'}"/>
+                        <filter string="Case" name="case" context="{'group_by': 'case_id'}"/>
+                        <filter string="Date" name="date" context="{'group_by': 'prescription_date'}"/>
+                    </group>
+                    <searchpanel>
+                        <field name="stage" string="Status" select="multi" enable_counters="1" icon="fa-filter"/>
+                    </searchpanel>
+                </search>
+            </field>
+        </record>
+        <record id="hospital_prescription_action" model="ir.actions.act_window">
+            <field name="name">Prescriptions Orders</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">hospital.prescription</field>
+            <field name="view_mode">list,form,activity,search</field>
+        </record>
+    </data>
+</odoo>

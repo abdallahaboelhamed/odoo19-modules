@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="patient_case_form_view" model="ir.ui.view">
+            <field name="name">patient.case.form.view</field>
+            <field name="model">patient.case</field>
+            <field name="arch" type="xml">
+                <form string="Patient Case">
+                    <header>
+                        <field name="state" widget="statusbar" nolabel="1" string="Status"
+                               statusbar_visible="draft,confirm,in_consultation,done"/>
+                        <field name="invoice_state" invisible="1"/>
+                        <button name="action_close" type="object" string="Close"
+                                invisible="state != 'in_consultation'" class="btn-success"/>
+                        <button name="action_confirm" type="object" string="Confirm Appointment"
+                                invisible="state != 'draft'" class="btn btn-outline-success"/>
+                        <button name="action_in_consultation" type="object" string="In Consultation"
+                                invisible="state != 'confirm'"/>
+                        <button name="action_cancel" type="object" string="Cancel" class="btn btn-outline-danger"
+                                invisible="state not in ['draft', 'confirm']"/>
+                        <button name="%(admit_wizard_action)d" type="action" class="btn-primary" string="Admit"
+                                invisible="state not in ['in_consultation'] "/>
+                        <button name="action_create_prescription" type="object"
+                                string="Create Prescription"
+                                invisible="state != 'in_consultation'"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button class="oe_stat_button" type="object" name="action_admit_details"
+                                    invisible="state != 'done'"
+                                    icon="fa-solid fa-bed">
+                                <field name="admit_count" string="Admit" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_prescription"
+                                    icon="fa-thumb-tack">
+                                <field name="prescription_count" string="Prescriptions" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_patient_report_count"
+                                    icon="fa-file">
+                                <field name="patient_report_count" string="Reports" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object" name="action_surgeries"
+                                    icon="fa-user-md">
+                                <field name="surgery_count" string="Surgeries" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object"
+                                    name="action_view_medical_bill"
+                                    icon="fa-check-square-o">
+                                <field name="medical_bill_count" string="Pending Bills"
+                                       widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="object"
+                                    name="action_view_medical_invoice"
+                                    icon="fa-credit-card-alt">
+                                <field name="invoice_count" string="Invoices" widget="statinfo"/>
+                            </button>
+                        </div>
+                        <div class="oe_title">
+                            <label for="case_seq"/>
+                            <h1>
+                                <field name="case_seq"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <group>
+                                <field name="company_id" invisible="1"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="appointment_date" required="1" readonly="state != 'draft'"/>
+                                <field name="doctor_id" required="1" readonly="state not in ['draft', 'confirm']"/>
+                                <field name="nurse_ids" widget="many2many_tags" string="Nurses"
+                                       readonly="state in ['done', 'cancel']"/>
+                            </group>
+                            <group>
+                                <field name="patient_id" required="1" readonly="state != 'draft'"/>
+                                <field name="therapist_ids" string="Therapists" widget="many2many_tags"
+                                       readonly="state in ['done', 'cancel']"/>
+                                <field name="doctor_ids" invisible="1"/>
+                                <field name="available_nurse_ids" invisible="1"/>
+                                <field name="available_therapist_ids" invisible="1"/>
+                                <field name="case_invoice_id" readonly="1" invisible="1"/>
+                                <field name="room_ids" invisible="1"/>
+                            </group>
+                        </group>
+                        <span class="d-flex mt16" invisible="state not in ['done', 'in_consultation']">
+                            <field name="is_any_treatment" readonly="state in ['done', 'cancel']"/>
+                            <label for="is_any_treatment" string="Treatment"/>
+                            <field name="is_vaccination" readonly="state in ['done', 'cancel']"/>
+                            <label for="is_vaccination" string="Vaccination"/>
+                            <field name="is_medical_report" readonly="state in ['done', 'cancel']"/>
+                            <label for="is_medical_report" string="Medical Report"/>
+                            <field name="is_surgery" readonly="state in ['done', 'cancel']"/>
+                            <label for="is_surgery" string="Surgery"/>
+                            <field name="is_admit" invisible="1"/>
+                            <field name="is_discharge" invisible="1"/>
+                        </span>
+                        <notebook>
+                            <page string="Medical History" invisible="state in ['draft', 'confirm', 'cancel']">
+                                <field name="medical_history" widget="html" readonly="state in ['done', 'cancel']"/>
+                            </page>
+                            <page string="Disease Details" invisible="state in ['draft', 'confirm', 'cancel']">
+                                <group>
+                                    <group>
+                                        <field name="disease_ids" widget="many2many_tags"
+                                               readonly="state in ['done', 'cancel']"/>
+                                    </group>
+                                    <group>
+                                        <field name="disease_description" readonly="state in ['done', 'cancel']"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Treatment" invisible="not is_any_treatment">
+                                <field name="treatment_ids" readonly="state in ['done', 'cancel']">
+                                    <list editable="bottom">
+                                        <field name="type_id" decoration-success="charges_added"/>
+                                        <field name="description" decoration-success="charges_added"/>
+                                        <field name="precautions" decoration-success="charges_added"/>
+                                        <field name="company_id" column_invisible="1"/>
+                                        <field name="currency_id" column_invisible="1"/>
+                                        <field name="charges_added" column_invisible="True"/>
+                                        <field name="charges" decoration-success="charges_added"/>
+                                        <button name="action_add_to_bill" type="object"
+                                                string="Add to Bill"
+                                                class="btn btn-primary" invisible="charges_added"/>
+                                    </list>
+                                </field>
+                                <group class="oe_subtotal_footer oe_right" style="text-align: right">
+                                    <field name="total_treatment_charge"/>
+                                </group>
+                            </page>
+                            <page string="Vaccination" invisible="not is_vaccination">
+                                <field name="vaccination_ids" readonly="state in ['done', 'cancel']">
+                                    <list editable="bottom">
+                                        <field name="vaccination_name" required="1" decoration-success="charges_added"/>
+                                        <field name="vaccine_data" required="1" decoration-success="charges_added"/>
+                                        <field name="vaccine_end" string="Effective Up to."
+                                               decoration-success="charges_added"/>
+                                        <field name="description" decoration-success="charges_added"/>
+                                        <field name="charges" decoration-success="charges_added"/>
+                                        <field name="company_id" column_invisible="True"/>
+                                        <field name="currency_id" column_invisible="True"/>
+                                        <field name="charges_added" column_invisible="True"/>
+                                        <button name="action_add_to_bill" type="object"
+                                                string="Add to Bill"
+                                                class="btn btn-primary" invisible="charges_added"/>
+                                    </list>
+                                </field>
+                                <group class="oe_subtotal_footer oe_right" style="text-align: right">
+                                    <field name="total_vaccination_charge"/>
+                                </group>
+                            </page>
+                            <page string="Medical Reports" invisible="not is_medical_report">
+                                <field name="patient_report_ids" readonly="state in ['done', 'cancel']">
+                                    <list>
+                                        <field name="report_id"/>
+                                        <field name="date"/>
+                                        <field name="lab_technician_id"/>
+                                        <field name="file_name" column_invisible="True"/>
+                                        <field name="document" filename="file_name" widget="binary"/>
+                                        <field name="stages" widget="badge" string="Status"
+                                               decoration-info="stages == 'draft'"
+                                               decoration-warning="stages == 'in_progress'"
+                                               decoration-success="stages == 'complete'"
+                                               decoration-danger="stages == 'cancel'"/>
+                                        <field name="company_id" column_invisible="True"/>
+                                        <field name="currency_id" column_invisible="True"/>
+                                        <field name="price"/>
+                                    </list>
+                                    <form>
+                                        <group>
+                                            <group>
+                                                <field name="report_id"
+                                                       options="{'no_create': True, 'no_open': True}"/>
+                                                <field name="file_name" invisible="1"/>
+                                                <field name="document" filename="file_name"
+                                                       force_save="1"
+                                                       widget="binary"
+                                                       readonly="1"
+                                                       invisible="document == False"/>
+                                            </group>
+                                            <group>
+                                                <field name="lab_technician_id" options="{'no_open': True}"/>
+                                                <field name="date"/>
+                                            </group>
+                                        </group>
+                                    </form>
+                                </field>
+                            </page>
+                            <page string="Surgery" invisible="not is_surgery">
+                                <field name="surgery_ids" readonly="state in ['done', 'cancel']">
+                                    <list>
+                                        <field name="surgery_id" decoration-success="is_invoiced"/>
+                                        <field name="surgery_type" decoration-success="is_invoiced"/>
+                                        <field name="schedule_date" decoration-success="is_invoiced"/>
+                                        <field name="doctor_id" decoration-success="is_invoiced"/>
+                                        <field name="supportive_doctor_ids" widget="many2many_tags"/>
+                                        <field name="nurse_ids" widget="many2many_tags"/>
+                                        <field name="is_invoiced" column_invisible="True"/>
+                                        <field name="stage" decoration-success="stage == 'done'" string="Status"
+                                               decoration-danger="stage == 'cancel'"
+                                               decoration-info="stage == 'draft'"
+                                               decoration-warning="stage == 'in_progress'" widget="badge"/>
+                                    </list>
+                                    <form>
+                                        <header>
+                                            <field name="stage" widget="statusbar"/>
+                                            <button name="action_in_progress" type="object" string="In Progress"
+                                                    invisible="stage in ['in_progress','cancel','done']"/>
+                                            <button name="action_complete" type="object" string="Complete"
+                                                    invisible="stage in ['done','cancel','draft']"/>
+                                            <button name="action_cancel" type="object" string="cancel"
+                                                    invisible="stage in ['cancel','done','in_progress']"/>
+                                        </header>
+                                        <sheet>
+                                            <div class="oe_title">
+                                                <label for="case_id"/>
+                                                <h2>
+                                                    <field name="case_id" placeholder="Patient Name"
+                                                           options="{'no_create': True}"/>
+                                                </h2>
+                                                <h2>
+                                                    <field name="surgery_code"/>
+                                                </h2>
+                                            </div>
+                                            <group>
+                                                <group string="Surgery Details">
+                                                    <field name="company_id" invisible="1"/>
+                                                    <field name="currency_id" invisible="1"/>
+                                                    <field name="surgery_id" required="1"/>
+                                                    <field name="surgery_type"/>
+                                                    <field name="surgery_charge"/>
+                                                    <field name="description"/>
+                                                    <field name="agreement" filename="agreement_name"/>
+                                                    <field name="agreement_name" invisible="True"/>
+                                                </group>
+                                                <group string="Schedule">
+                                                    <field name="schedule_date" required="1"/>
+                                                    <field name="start_date"/>
+                                                    <field name="end_date"/>
+                                                    <field name="tag_ids" options="{'color_field': 'color'}"
+                                                           widget="many2many_tags"/>
+                                                    <field name="invoice_id" readonly="1" invisible="not is_invoiced"/>
+                                                    <field name="is_invoiced" invisible="1"/>
+                                                </group>
+                                            </group>
+                                            <group string="Doctors/Nurses">
+                                                <group>
+                                                    <field name="doctor_id"
+                                                           options="{'no_open': True, 'no_create': True}" required="1"/>
+                                                    <field name="supportive_doctor_ids" widget="many2many_tags"
+                                                           options="{'no_open': True, 'no_create': True}"/>
+                                                </group>
+                                                <group>
+                                                    <field name="nurse_ids" widget="many2many_tags"
+                                                           options="{'no_open': True, 'no_create': True}"/>
+                                                </group>
+                                            </group>
+                                        </sheet>
+                                    </form>
+                                </field>
+                            </page>
+                            <page name="patient_admit" string="Admit Details"
+                                  invisible="not room_ids or state in ['draft', 'cancel']">
+                                <field name="room_ids" readonly="state in ['done', 'cancel']">
+                                    <list editable="bottom" create="false">
+                                        <field name="room_id" decoration-success="is_discharge"/>
+                                        <field name="admit_date" decoration-success="is_discharge"/>
+                                        <field name="today_date" decoration-success="is_discharge"/>
+                                        <field name="company_id" column_invisible="1"/>
+                                        <field name="currency_id" column_invisible="1"/>
+                                        <field name="charge" decoration-success="is_discharge"/>
+                                        <field name="hours" decoration-success="is_discharge"/>
+                                        <field name="amount" decoration-success="is_discharge"/>
+                                        <field name="is_discharge" column_invisible="1"/>
+                                        <button name="discharge_action" type="object" class="btn-primary"
+                                                string="Discharge &amp; Create Invoice" invisible="is_discharge"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <page string="Remarks" invisible="state in ['draft', 'confirm',  'cancel']">
+                                <field name="followup" placeholder="Remarks.." readonly="state in ['done', 'cancel']"/>
+                            </page>
+                            <page string="Medical Bills" invisible="state in ['draft', 'confirm', 'cancel']">
+                                <field name="case_invoice_ids" readonly="state in ['done', 'cancel']">
+                                    <list editable="bottom">
+                                        <field name="product_id" required="1"/>
+                                        <field name="name" required="1" readonly="from_case == True"/>
+                                        <field name="date" required="1"/>
+                                        <field name="company_id" column_invisible="True"/>
+                                        <field name="currency_id" column_invisible="True"/>
+                                        <field name="desc" readonly="from_case == True"/>
+                                        <field name="amount" readonly="from_case == True"/>
+                                        <field name="from_case" column_invisible="True"/>
+                                        <field name="invoice_id" widget="many2one"
+                                               readonly="1"
+                                               force_save="1"/>
+                                        <field name="payment_state"
+                                               widget="badge"
+                                               string="Payment Status"
+                                               decoration-danger="payment_state == 'not_paid'"
+                                               decoration-warning="payment_state in ('partial', 'in_payment')"
+                                               decoration-success="payment_state in ('paid', 'reversed')"/>
+                                        <button name="action_create_invoice" type="object"
+                                                string="Create Invoice"
+                                                class="btn btn-primary" invisible="invoice_id != False"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="patient_case_tree_view" model="ir.ui.view">
+            <field name="name">patient.case.tree.view</field>
+            <field name="model">patient.case</field>
+            <field name="arch" type="xml">
+                <list string="Case" create="0">
+                    <field name="case_seq"/>
+                    <field name="patient_id"/>
+                    <field name="appointment_date"/>
+                    <field name="state" widget="badge" string="Status"
+                           decoration-success="state=='done'"
+                           decoration-warning="state=='in_consultation'"
+                           decoration-info="state=='confirm'"
+                           decoration-danger="state=='cancel'"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="patient_case_calendar_view" model="ir.ui.view">
+            <field name="name">patient.case.calendar.view</field>
+            <field name="model">patient.case</field>
+            <field name="priority" eval="2"/>
+            <field name="arch" type="xml">
+                <calendar string="Patient Case" create="0" mode="month" date_start="appointment_date"
+                          color="doctor_id" hide_time="true">
+                    <field name="case_seq"/>
+                    <field name="patient_id" filters="1"/>
+                    <field name="appointment_date"/>
+                    <field name="doctor_id" filters="1"/>
+                </calendar>
+            </field>
+        </record>
+
+        <record id="patient_case_search_view" model="ir.ui.view">
+            <field name="name">patient.case.search.view</field>
+            <field name="model">patient.case</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="patient_id"/>
+                    <field name="case_seq"/>
+                    <field name="appointment_date"/>
+                    <field name="state"/>
+                    <filter string="Draft" name="draft" domain="[('state','=','draft')]"/>
+                    <filter string="Confirm" name="confirm" domain="[('state','=','confirm')]"/>
+                    <filter string="In Consultation" name="in_consultation" domain="[('state','=','in_consultation')]"/>
+                    <filter string="Close" name="done" domain="[('state','=','done')]"/>
+                    <filter string="Cancel" name="cancel" domain="[('state','=','cancel')]"/>
+                    <group>
+                        <filter string="Status" name="state" context="{'group_by':'state'}"/>
+                        <filter string="Doctor" name="doctor" context="{'group_by':'doctor_id'}"/>
+                        <filter string="Patient" name="patient" context="{'group_by':'patient_id'}"/>
+                        <filter string="Appointment Date" name="appointment_date"
+                                context="{'group_by':'appointment_date'}"/>
+                    </group>
+                    <searchpanel>
+                        <field name="state" string="Status" select="multi" enable_counters="1" icon="fa-filter"/>
+                    </searchpanel>
+                </search>
+            </field>
+        </record>
+        <record id="patient_case_action" model="ir.actions.act_window">
+            <field name="name">Patient Cases</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">patient.case</field>
+            <field name="view_mode">list,form,calendar,activity</field>
+        </record>
+
+        <!--        For medical bill view-->
+        <record id="medical_bill_view_form" model="ir.ui.view">
+            <field name="name">medical.bill.view.form</field>
+            <field name="model">case.invoice</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+                        <field name="from_case" invisible="1"/>
+                        <button name="action_create_invoice" type="object" string="Create Invoice"
+                                class="btn btn-primary" invisible="invoice_id != False"/>
+                    </header>
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="product_id" required="1"/>
+                                <field name="name" required="1" readonly="from_case == True"
+                                       force_save="1"/>
+                                <field name="desc" readonly="from_case == True" force_save="1"/>
+                            </group>
+                            <group>
+                                <field name="company_id" invisible="1"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="date" required="1"/>
+                                <field name="amount" required="1" readonly="from_case == True"
+                                       force_save="1"/>
+                                <field name="invoice_id" readonly="1" force_save="1"
+                                       invisible="invoice_id == False"/>
+                                <field name="payment_state" invisible="invoice_id == False"
+                                       widget="badge"
+                                       decoration-danger="payment_state == 'not_paid'"
+                                       decoration-warning="payment_state in ('partial', 'in_payment')"
+                                       decoration-success="payment_state in ('paid', 'reversed')"/>
+                            </group>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="medical_bill_view_tree" model="ir.ui.view">
+            <field name="name">medical.bill.view.tree</field>
+            <field name="model">case.invoice</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="case_id" widget="many2one"/>
+                    <field name="product_id"/>
+                    <field name="name"/>
+                    <field name="date"/>
+                    <field name="company_id" column_invisible="True"/>
+                    <field name="currency_id" column_invisible="True"/>
+                    <field name="desc"/>
+                    <field name="amount"/>
+                    <field name="from_case" column_invisible="1"/>
+                    <field name="invoice_id" widget="many2one" readonly="1"
+                           force_save="1"/>
+                    <field name="payment_state"
+                           widget="badge"
+                           decoration-danger="payment_state == 'not_paid'"
+                           decoration-warning="payment_state in ('partial', 'in_payment')"
+                           decoration-success="payment_state in ('paid', 'reversed')"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="medical_bill_view_search" model="ir.ui.view">
+            <field name="name">medical.bill.view.search</field>
+            <field name="model">case.invoice</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="case_id" string="Case"/>
+                    <field name="product_id" string="Product"/>
+                    <group>
+                        <filter name="group_by_case_id" string="Case" context="{'group_by': 'case_id'}"/>
+                        <filter name="product_id" string="Product" context="{'group_by': 'product_id'}"/>
+                    </group>
+                    <filter string="Invoiced" name="invoice_id" domain="[('invoice_id', '!=', False)]"/>
+                    <filter string="Not Invoiced" name="invoice_id" domain="[('invoice_id', '=', False)]"/>
+                </search>
+            </field>
+        </record>
+    </data>
+</odoo>

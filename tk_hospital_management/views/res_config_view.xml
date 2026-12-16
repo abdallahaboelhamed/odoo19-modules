@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="res_config_settings_view_form_hospital" model="ir.ui.view">
+            <field name="name">res.config.settings.view.form.hospital</field>
+            <field name="model">res.config.settings</field>
+            <field name="priority" eval="40"/>
+            <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//form" position="inside">
+                    <app data-string="Hospital" id="hospital" string="Hospital" name="hospital"
+                         groups="tk_hospital_management.hospital_manager"
+                         logo="tk_hospital_management/static/description/icon.png">
+                        <block title="Hospital Management" id="appointment_cancel_settings">
+                            <setting string="Appointment Cancellation Days">
+                                <span>Cancel Draft Appointment in</span>
+                                <field name="appointment_cancel_days" class="text-center"
+                                       style="width: 10%; min-width: 4rem;"/>
+                                <span>days</span>
+                            </setting>
+                        </block>
+                    </app>
+                </xpath>
+            </field>
+        </record>
+
+
+    </data>
+</odoo>

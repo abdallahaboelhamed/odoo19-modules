@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <function name="write" model="ir.model.data">
+            <function name="search" model="ir.model.data">
+                <value eval="[('module', '=', 'tk_construction_management'), ('name','in',
+                ['construction_security_rule_building_department',
+                'construction_security_rule_building_user',
+                'construction_security_rule_job_sheet_department',
+                'construction_security_rule_job_sheet_user',
+                'construction_security_rule_job_order_department',
+                'construction_security_rule_job_order_user',
+                'construction_security_rule_material_req_department',
+                'construction_security_rule_material_req_user',
+                'construction_security_rule_internal_transfer_department',
+                'construction_security_rule_internal_transfer_user'])] "/>
+            </function>
+            <value eval=" {'noupdate': False} "/>
+        </function>
+        <!--Project Rule Update-->
+        <record id="tk_construction_management.construction_security_rule_building_department" model="ir.rule">
+            <field name="name">Construction : Own Department Project(Updated)</field>
+            <field ref="model_tk_construction_project" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_department'))]"/>
+        </record>
+        <record id="tk_construction_management.construction_security_rule_building_user" model="ir.rule">
+            <field name="name">Construction : Own Record Project(Updated)</field>
+            <field ref="model_tk_construction_project" name="model_id"/>
+            <field name="domain_force">[('responsible_id','=',user.id)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_user'))]"/>
+        </record>
+        <!-- Project Phase Rule Update-->
+        <record id="tk_construction_management.construction_security_rule_job_sheet_department" model="ir.rule">
+            <field name="name">Construction : Own Department Job Sheet(Updated)</field>
+            <field ref="model_job_costing" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_department'))]"/>
+        </record>
+        <record id="tk_construction_management.construction_security_rule_job_sheet_user" model="ir.rule">
+            <field name="name">Construction : Own Record Job Sheet(Updated)</field>
+            <field ref="model_job_costing" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_user'))]"/>
+        </record>
+        <!-- Work Order Rule Update-->
+        <record id="tk_construction_management.construction_security_rule_job_order_department" model="ir.rule">
+            <field name="name">Construction : Own Department Job Order(Updated)</field>
+            <field ref="model_job_order" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_department'))]"/>
+        </record>
+        <record id="tk_construction_management.construction_security_rule_job_order_user" model="ir.rule">
+            <field name="name">Construction : Own Record Job Order(Updated)</field>
+            <field ref="model_job_order" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_user'))]"/>
+        </record>
+        <!-- Material requisition Rules Update -->
+        <record id="tk_construction_management.construction_security_rule_material_req_department" model="ir.rule">
+            <field name="name">Construction : Own Department Material Requisition(Updated)</field>
+            <field ref="model_material_requisition" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_department'))]"/>
+        </record>
+        <record id="tk_construction_management.construction_security_rule_material_req_user" model="ir.rule">
+            <field name="name">Construction : Own Record Material Requisition(Updated)</field>
+            <field ref="model_material_requisition" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_user'))]"/>
+        </record>
+        <!-- Internal Transfer Rules Update-->
+        <record id="tk_construction_management.construction_security_rule_internal_transfer_department" model="ir.rule">
+            <field name="name">Construction : Own Department Internal Transfer(Updated)</field>
+            <field ref="model_internal_transfer" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_department'))]"/>
+        </record>
+        <record id="tk_construction_management.construction_security_rule_internal_transfer_user" model="ir.rule">
+            <field name="name">Construction : Own Record Internal Transfer(Updated)</field>
+            <field ref="model_internal_transfer" name="model_id"/>
+            <field name="domain_force">[(1,'=',1)]</field>
+            <field name="groups" eval="[(4, ref('tk_construction_management.advance_construction_user'))]"/>
+        </record>
+         <function name="write" model="ir.model.data">
+            <function name="search" model="ir.model.data">
+                <value eval="[('module', '=', 'tk_construction_management'), ('name','in',
+                ['construction_security_rule_building_department',
+                'construction_security_rule_building_user',
+                'construction_security_rule_job_sheet_department',
+                'construction_security_rule_job_sheet_user',
+                'construction_security_rule_job_order_department',
+                'construction_security_rule_job_order_user',
+                'construction_security_rule_material_req_department',
+                'construction_security_rule_material_req_user',
+                'construction_security_rule_internal_transfer_department',
+                'construction_security_rule_internal_transfer_user'])] "/>
+            </function>
+            <value eval=" {'noupdate': True} "/>
+        </function>
+    </data>
+</odoo>

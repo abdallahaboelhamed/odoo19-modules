@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <data noupdate="0">
+        <!--Prescription-->
+        <record id="hospital_manager_can_see_all_records" model="ir.rule">
+            <field name="name">HM Manager: see all records</field>
+            <field name="model_id" ref="tk_hospital_management.model_hospital_prescription"/>
+            <field name="domain_force">[(1,'=', 1)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="1"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_manager'))]"/>
+        </record>
+        <record id="hospital_receptionist_can_see_all_records" model="ir.rule">
+            <field name="name">HM Receptionist: see all records</field>
+            <field name="model_id" ref="tk_hospital_management.model_hospital_prescription"/>
+            <field name="domain_force">[(1,'=', 1)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="0"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_receptionist'))]"/>
+        </record>
+        <record id="hospital_pharmacist_can_see_own_records" model="ir.rule">
+            <field name="name">HM Pharmacist: see own records</field>
+            <field name="model_id" ref="tk_hospital_management.model_hospital_prescription"/>
+            <field name="domain_force">[('pharmacist_id','=',user.id)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="0"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_pharmacist'))]"/>
+        </record>
+
+        <!--Medical Reports-->
+        <record id="hospital_manager_can_see_all_records" model="ir.rule">
+            <field name="name">HM Manager: see all records</field>
+            <field name="model_id" ref="tk_hospital_management.model_patient_report"/>
+            <field name="domain_force">[(1,'=', 1)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="1"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_manager'))]"/>
+        </record>
+        <record id="hospital_receptionist_can_see_all_records" model="ir.rule">
+            <field name="name">HM Receptionist: see all records</field>
+            <field name="model_id" ref="tk_hospital_management.model_patient_report"/>
+            <field name="domain_force">[(1,'=', 1)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="0"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_receptionist'))]"/>
+        </record>
+        <record id="hospital_lab_technician_can_see_own_records" model="ir.rule">
+            <field name="name">HM Lab Technician: see own records</field>
+            <field name="model_id" ref="tk_hospital_management.model_patient_report"/>
+            <field name="domain_force">[('lab_technician_id','=',user.id)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="0"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_lab_technician'))]"/>
+        </record>
+
+        <!--Patient Case-->
+        <record id="hospital_manager_can_see_all_records" model="ir.rule">
+            <field name="name">HM Manager: see all records</field>
+            <field name="model_id" ref="tk_hospital_management.model_patient_case"/>
+            <field name="domain_force">[(1,'=', 1)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="1"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_manager'))]"/>
+        </record>
+        <record id="hospital_receptionist_can_see_all_records" model="ir.rule">
+            <field name="name">HM Receptionist: see all records</field>
+            <field name="model_id" ref="tk_hospital_management.model_patient_case"/>
+            <field name="domain_force">[(1,'=', 1)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="0"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_receptionist'))]"/>
+        </record>
+        <record id="hospital_doctor_can_see_own_records" model="ir.rule">
+            <field name="name">HM Doctor: see own records</field>
+            <field name="model_id" ref="tk_hospital_management.model_patient_case"/>
+            <field name="domain_force">[('doctor_id.related_partner_id','=',user.partner_id.id)]</field>
+            <field name="perm_read" eval="1"/>
+            <field name="perm_write" eval="1"/>
+            <field name="perm_create" eval="1"/>
+            <field name="perm_unlink" eval="0"/>
+            <field name="groups" eval="[(4,ref('tk_hospital_management.hospital_doctor'))]"/>
+        </record>
+    </data>
+</odoo>

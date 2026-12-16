@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="patient_information_qweb_report_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <style>
+                            tr.noBorder td {
+                            border: 0;
+                            }
+                            table {
+                            border-collapse: collapse;
+                            width: 100%;
+                            }
+                            th, td {
+                            padding: 8px;
+                            text-align: left;
+                            border-bottom: 1px solid #ddd;
+                            }
+                        </style>
+                        <h1 class="text-center mb-4 display-6">Patient Information</h1>
+                        <h6 style="background-color:#e9ecef;" class="py-1">
+                            <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                          rx="1" transform="rotate(-180 18 13)"
+                                          fill="currentColor"/>
+                                    <path
+                                            d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                            fill="currentColor"/>
+                                </svg>
+                            </span>
+                            Patient Details
+                        </h6>
+                        <br/>
+                        <table class="table table-borderless">
+                            <tr>
+                                <td style="width:50%;padding:0px;">
+                                    <table class="table table-borderless">
+                                        <tr>
+                                            <td style="width:35%;">Name</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.patient_name"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="width:35%;">Gender</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.gender"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="width:35%;">Contact</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.phone_no"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="width:35%;">Address</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <table class="table table-borderless">
+                                                        <tr>
+                                                            <td>
+                                                                <span t-field="doc.street"/>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>
+                                                                <span t-field="doc.street2"/>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="width:30%;">
+                                                                <span t-field="doc.city"/>
+                                                            </td>
+                                                            <td style="width:30%;">
+                                                                <span t-field="doc.state_id.code"/>
+                                                            </td>
+                                                            <td style="width:40%;">
+                                                                <span t-field="doc.zip"/>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>
+                                                                <span t-field="doc.country_id.name"/>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td style="width:50%;padding:0px;">
+                                    <table class="table table-borderless">
+                                        <tr>
+                                            <td style="width:35%;">Ref.</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.seq_no"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="width:35%;">Age</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.age"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="width:35%;">Email</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.email"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <br/>
+                        <h6 style="background-color:#e9ecef;" class="py-1">
+                            <span>
+                                <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                              rx="1" transform="rotate(-180 18 13)"
+                                              fill="currentColor"/>
+                                        <path
+                                                d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                                fill="currentColor"/>
+                                    </svg>
+                                </span>
+                                General Information
+                            </span>
+                        </h6>
+                        <table class="table table-borderless">
+                            <tr>
+                                <td style="width:50%;padding:0px;">
+                                    <table class="table table-borderless">
+                                        <tr>
+                                            <td style="width:35%;">Height</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.height"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="width:35%;">Weight</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.weight"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td style="width:50%;padding:0px;">
+                                    <table class="table table-borderless">
+                                        <tr>
+                                            <td style="width:35%;">Blood Group</td>
+                                            <td style="width:2%;">:</td>
+                                            <td style="width:63%;">
+                                                <strong>
+                                                    <span t-field="doc.blood_group"/>
+                                                </strong>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <t t-if="doc.followups">
+                            <h6 style="background-color:#e9ecef;" class="py-1">
+                                <span>
+                                    <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                             xmlns="http://www.w3.org/2000/svg">
+                                            <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                                  rx="1" transform="rotate(-180 18 13)"
+                                                  fill="currentColor"/>
+                                            <path
+                                                    d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                                    fill="currentColor"/>
+                                        </svg>
+                                    </span>
+                                    Followups
+                                </span>
+                            </h6>
+                            <table class="table table-borderless">
+                                <tr>
+                                    <td style="width:50%;padding:0px;">
+                                        <table class="table table-borderless">
+                                            <tr>
+                                                <td style="width:10%;">Followups</td>
+                                                <td style="width:2%;">:</td>
+                                                <td style="width:88%">
+                                                    <strong>
+                                                        <span t-field="doc.followups"/>
+                                                    </strong>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="width:50%;padding:0px;">
+
+                                    </td>
+                                </tr>
+                            </table>
+                        </t>
+                        <t t-if="doc.medical_history">
+                            <p style="page-break-before:always;"/>
+                            <h6 style="background-color:#e9ecef;" class="py-1">
+                                <span>
+                                    <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                             xmlns="http://www.w3.org/2000/svg">
+                                            <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                                  rx="1" transform="rotate(-180 18 13)"
+                                                  fill="currentColor"/>
+                                            <path
+                                                    d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                                    fill="currentColor"/>
+                                        </svg>
+                                    </span>
+                                    Medical History
+                                </span>
+                            </h6>
+                            <table class="table table-borderless">
+                                <td style="width:50%;padding:0px;">
+                                    <table>
+                                        <tr>
+                                            <td>
+                                                <span t-field="doc.medical_history"/>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td style="width:50%;padding:0px;">
+
+                                </td>
+                            </table>
+                        </t>
+                        <br/>
+                        <p style="page-break-after:always;"/>
+                        <h6 style="background-color:#e9ecef;" class="py-1">
+                            <span>
+                                <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                              rx="1" transform="rotate(-180 18 13)"
+                                              fill="currentColor"/>
+                                        <path
+                                                d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                                fill="currentColor"/>
+                                    </svg>
+                                </span>
+                                Cases Details
+                            </span>
+                        </h6>
+                        <table class="table table-borderless">
+                            <tr>
+                                <th>
+                                    <strong>
+                                        Case No.
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Appointment Date
+                                    </strong>
+                                </th>
+                            </tr>
+                            <t t-foreach="doc.case_ids" t-as="rec">
+                                <tr>
+                                    <td>
+                                        <span t-field="rec.case_seq"/>
+                                    </td>
+                                    <td>
+                                        <span t-field="rec.appointment_date"/>
+                                    </td>
+                                </tr>
+                            </t>
+                        </table>
+                        <br/>
+                        <h6 style="background-color:#e9ecef;" class="py-1">
+                            <span>
+                                <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                              rx="1" transform="rotate(-180 18 13)"
+                                              fill="currentColor"/>
+                                        <path
+                                                d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                                fill="currentColor"/>
+                                    </svg>
+                                </span>
+                                Prescription Details
+                            </span>
+                        </h6>
+                        <table class="table table-borderless">
+                            <tr>
+                                <th>
+                                    <strong>
+                                        Case No.
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Prescription No.
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Prescription Date
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Invoice
+                                    </strong>
+                                </th>
+                            </tr>
+                            <t t-foreach="doc.case_ids" t-as="rec">
+                                <t t-if="rec.prescription_ids">
+                                    <t t-foreach="rec.prescription_ids" t-as="data">
+                                        <tr>
+                                            <td>
+                                                <span t-field="rec.case_seq"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.prescription_no"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.prescription_date"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.invoice_id"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </t>
+                            </t>
+                        </table>
+                        <br/>
+                        <h6 style="background-color:#e9ecef;" class="py-1">
+                            <span>
+                                <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                              rx="1" transform="rotate(-180 18 13)"
+                                              fill="currentColor"/>
+                                        <path
+                                                d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                                fill="currentColor"/>
+                                    </svg>
+                                </span>
+                                Surgery Details
+                            </span>
+                        </h6>
+                        <table class="table table-borderless">
+                            <tr>
+                                <th>
+                                    <strong>
+                                        Case No.
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Surgery Code
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Surgery
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Description
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Surgen
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Date
+                                    </strong>
+                                </th>
+                            </tr>
+                            <t t-foreach="doc.case_ids" t-as="rec">
+                                <t t-if="rec.surgery_ids">
+                                    <t t-foreach="rec.surgery_ids" t-as="data">
+                                        <tr>
+                                            <td>
+                                                <span t-field="rec.case_seq"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.surgery_code"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.surgery_id"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.description"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.doctor_id"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.schedule_date"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </t>
+                            </t>
+                        </table>
+                        <br/>
+                        <h6 style="background-color:#e9ecef;" class="py-1">
+                            <span>
+                                <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                              rx="1" transform="rotate(-180 18 13)"
+                                              fill="currentColor"/>
+                                        <path
+                                                d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                                fill="currentColor"/>
+                                    </svg>
+                                </span>
+                                Admit Details
+                            </span>
+                        </h6>
+                        <table class="table table-borderless">
+                            <tr>
+                                <th>
+                                    <strong>
+                                        Case No.
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Room
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Admit Date
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Discharge Date
+                                    </strong>
+                                </th>
+                                <th>
+                                    <strong>
+                                        Payable Amount
+                                    </strong>
+                                </th>
+                            </tr>
+                            <t t-foreach="doc.case_ids" t-as="rec">
+                                <t t-if="rec.room_ids">
+                                    <t t-foreach="rec.room_ids" t-as="data">
+                                        <tr>
+                                            <td>
+                                                <span t-field="rec.case_seq"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.room_id"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.admit_date"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.today_date"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.amount"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </t>
+                            </t>
+                        </table>
+                        <br/>
+                        <h6 style="background-color:#e9ecef;" class="py-1">
+                            <span>
+                                <span class="svg-icon svg-icon-muted svg-icon-2hx">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <rect opacity="0.5" x="18" y="13" width="13" height="2"
+                                              rx="1" transform="rotate(-180 18 13)"
+                                              fill="currentColor"/>
+                                        <path
+                                                d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                                fill="currentColor"/>
+                                    </svg>
+                                </span>
+                                Bills
+                            </span>
+                        </h6>
+                        <table class="table table-borderless">
+                            <t t-foreach="doc.case_ids" t-as="rec">
+                                <t t-if="rec.case_invoice_ids">
+                                    <tr>
+                                        <th colspan="3" class="text-center table-light border-bottom mt-1">
+                                            Case No. -
+                                            <t t-out="rec.case_seq"/>
+                                        </th>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <strong>
+                                                Invoice
+                                            </strong>
+                                        </td>
+                                        <td>
+                                            <strong>
+                                                Invoice For
+                                            </strong>
+                                        </td>
+                                        <td>
+                                            <strong>
+                                                Invoice Date
+                                            </strong>
+                                        </td>
+                                    </tr>
+                                    <t t-foreach="rec.case_invoice_ids" t-as="data">
+                                        <tr>
+                                            <td>
+                                                <t t-if="data.invoice_id">
+                                                    <t t-if="data.invoice_id.state == 'draft'">
+                                                        Draft Invoice
+                                                    </t>
+                                                    <t t-elif="data.invoice_id.state == 'posted'">
+                                                        <span t-field="data.invoice_id.name"/>
+                                                    </t>
+                                                    <t t-elif="data.invoice_id.state == 'cancel'">
+                                                        Cancelled Invoice
+                                                    </t>
+                                                </t>
+                                                <t t-else="">
+                                                    Pending Invoice
+                                                </t>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.name"/>
+                                            </td>
+                                            <td>
+                                                <span t-field="data.date"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </t>
+                            </t>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+    <record id="patient_information_report_id" model="ir.actions.report">
+        <field name="name">Patient Information</field>
+        <field name="model">hospital.patient</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">tk_hospital_management.patient_information_qweb_report_template</field>
+        <field name="report_file">tk_hospital_management.patient_information_qweb_report_template</field>
+        <field name="binding_model_id" ref="model_hospital_patient"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">'%s Information' %(object.patient_name)</field>
+    </record>
+</odoo>

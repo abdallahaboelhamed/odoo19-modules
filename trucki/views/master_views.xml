@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Driver -->
+    <record id="trucki_driver_view_list" model="ir.ui.view">
+        <field name="name">trucki.driver.list</field><field name="model">trucki.driver</field>
+        <field name="arch" type="xml"><list>
+            <field name="name"/><field name="mobile"/><field name="license_no"/><field name="license_expiry"/>
+            <field name="availability_status" widget="badge"/><field name="documentation_status" widget="badge"/>
+        </list></field>
+    </record>
+    <record id="trucki_driver_view_form" model="ir.ui.view">
+        <field name="name">trucki.driver.form</field><field name="model">trucki.driver</field>
+        <field name="arch" type="xml"><form>
+            <sheet>
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_view_trips" type="object" class="oe_stat_button" icon="fa-truck">
+                        <field name="trip_count" widget="statinfo" string="Trips"/>
+                    </button>
+                </div>
+                <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                <group>
+                    <group><field name="name"/><field name="active" invisible="1"/><field name="partner_id"/><field name="mobile"/><field name="company_id" groups="base.group_multi_company"/></group>
+                    <group><field name="availability_status"/><field name="primary_vehicle_id"/><field name="is_logistic"/><field name="documentation_status" widget="badge"/></group>
+                </group>
+                <group string="Documents">
+                    <group><field name="license_no"/><field name="license_expiry"/></group>
+                    <group><field name="iqama_no"/><field name="iqama_expiry"/></group>
+                </group>
+                <field name="notes" placeholder="Notes..."/>
+            </sheet>
+            <chatter/>
+        </form></field>
+    </record>
+    <record id="trucki_driver_view_search" model="ir.ui.view">
+        <field name="name">trucki.driver.search</field><field name="model">trucki.driver</field>
+        <field name="arch" type="xml"><search>
+            <field name="name"/><field name="mobile"/><field name="license_no"/>
+            <filter name="available" string="Available" domain="[('availability_status','=','available')]"/>
+            <filter name="on_trip" string="On Trip" domain="[('availability_status','=','on_trip')]"/>
+            <filter name="archived" string="Archived" domain="[('active','=',False)]"/>
+        </search></field>
+    </record>
+    <record id="trucki_driver_action" model="ir.actions.act_window">
+        <field name="name">Drivers</field><field name="res_model">trucki.driver</field><field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Route -->
+    <record id="trucki_route_view_list" model="ir.ui.view">
+        <field name="name">trucki.route.list</field><field name="model">trucki.route</field>
+        <field name="arch" type="xml"><list>
+            <field name="name"/><field name="route_name"/><field name="origin"/><field name="destination"/>
+            <field name="distance_km"/><field name="estimated_hours"/><field name="toll_charges"/><field name="currency_id" column_invisible="1"/>
+        </list></field>
+    </record>
+    <record id="trucki_route_view_form" model="ir.ui.view">
+        <field name="name">trucki.route.form</field><field name="model">trucki.route</field>
+        <field name="arch" type="xml"><form>
+            <sheet>
+                <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                <div class="oe_title"><h1><field name="route_name" placeholder="Route name"/></h1><field name="name" class="text-muted"/></div>
+                <group>
+                    <group string="Origin"><field name="origin"/><field name="origin_region"/><field name="origin_address"/><field name="origin_location_url" widget="url"/></group>
+                    <group string="Destination"><field name="destination"/><field name="destination_region"/></group>
+                </group>
+                <group>
+                    <group string="Distance"><field name="distance_km"/><field name="estimated_hours" widget="float_time"/><field name="return_distance_km"/><field name="return_estimated_hours" widget="float_time"/></group>
+                    <group string="Restrictions &amp; Costs">
+                        <field name="road_type"/><field name="toll_charges"/><field name="currency_id" invisible="1"/><field name="active" invisible="1"/>
+                        <field name="hazmat_restricted"/><field name="weight_limit_tons"/><field name="seasonal_restriction"/><field name="company_id" groups="base.group_multi_company"/>
+                    </group>
+                </group>
+                <field name="notes" placeholder="Notes..."/>
+            </sheet>
+        </form></field>
+    </record>
+    <record id="trucki_route_view_search" model="ir.ui.view">
+        <field name="name">trucki.route.search</field><field name="model">trucki.route</field>
+        <field name="arch" type="xml"><search>
+            <field name="route_name"/><field name="origin"/><field name="destination"/>
+            <filter name="archived" string="Archived" domain="[('active','=',False)]"/>
+        </search></field>
+    </record>
+    <record id="trucki_route_action" model="ir.actions.act_window">
+        <field name="name">Routes</field><field name="res_model">trucki.route</field><field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Discharge customer -->
+    <record id="trucki_discharge_view_list" model="ir.ui.view">
+        <field name="name">trucki.discharge.customer.list</field><field name="model">trucki.discharge.customer</field>
+        <field name="arch" type="xml"><list><field name="name"/><field name="discharge_customer_name"/><field name="route_id"/><field name="distance_km"/><field name="contact_name"/><field name="contact_number"/></list></field>
+    </record>
+    <record id="trucki_discharge_view_form" model="ir.ui.view">
+        <field name="name">trucki.discharge.customer.form</field><field name="model">trucki.discharge.customer</field>
+        <field name="arch" type="xml"><form><sheet>
+            <group>
+                <group><field name="discharge_customer_name"/><field name="route_id"/><field name="distance_km"/></group>
+                <group><field name="contact_name"/><field name="contact_number"/><field name="location_url" widget="url"/>
+                    <field name="latitude"/><field name="longitude"/></group>
+            </group>
+            <field name="address" placeholder="Address..."/>
+        </sheet></form></field>
+    </record>
+    <record id="trucki_discharge_action" model="ir.actions.act_window">
+        <field name="name">Discharge Customers</field><field name="res_model">trucki.discharge.customer</field><field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Trailer -->
+    <record id="trucki_trailer_view_list" model="ir.ui.view">
+        <field name="name">trucki.trailer.list</field><field name="model">trucki.trailer</field>
+        <field name="arch" type="xml"><list>
+            <field name="license_plate"/><field name="trailer_type"/><field name="status" widget="badge"/>
+            <field name="current_truck_head_id"/><field name="max_load_tons"/><field name="ownership_type"/>
+            <field name="istimara_expiry"/><field name="insurance_end_date"/>
+        </list></field>
+    </record>
+    <record id="trucki_trailer_view_form" model="ir.ui.view">
+        <field name="name">trucki.trailer.form</field><field name="model">trucki.trailer</field>
+        <field name="arch" type="xml"><form>
+            <header><field name="status" widget="statusbar" options="{'clickable': '1'}"/></header>
+            <sheet>
+                <div class="oe_button_box" name="button_box">
+                    <button class="oe_stat_button" icon="fa-truck" disabled="1"><field name="total_trips" widget="statinfo" string="Trips"/></button>
+                </div>
+                <field name="image" widget="image" class="oe_avatar"/>
+                <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                <div class="oe_title"><label for="license_plate"/><h1><field name="license_plate" placeholder="Plate number"/></h1></div>
+                <group>
+                    <group string="Identity"><field name="active" invisible="1"/><field name="trailer_type"/><field name="make"/><field name="model_name"/><field name="year_of_manufacture"/><field name="tire_count"/></group>
+                    <group string="Attachment"><field name="current_truck_head_id"/><field name="attached_since"/><field name="company_id" groups="base.group_multi_company"/><field name="ownership_type"/><field name="subcontractor_id" invisible="ownership_type != 'subcontracted'"/></group>
+                </group>
+                <notebook>
+                    <page string="Capacity">
+                        <group><group><field name="max_load_tons"/><field name="tare_weight"/><field name="gvw"/></group>
+                        <group><field name="max_volume_cbm"/><field name="hazmat_certified"/></group></group>
+                    </page>
+                    <page string="Documents">
+                        <group>
+                            <group string="Registration"><field name="istimara_no"/><field name="istimara_expiry"/><field name="fahas_expiry"/></group>
+                            <group string="Operating Card"><field name="operating_card_no"/><field name="operating_card_expiry"/></group>
+                            <group string="Insurance"><field name="insurance_company"/><field name="policy_no"/><field name="insurance_start_date"/><field name="insurance_end_date"/></group>
+                        </group>
+                    </page>
+                    <page string="Statistics">
+                        <group><field name="currency_id" invisible="1"/><field name="current_km"/><field name="total_trips"/><field name="total_km"/><field name="total_revenue"/><field name="next_service_date"/></group>
+                    </page>
+                    <page string="Notes"><field name="notes"/></page>
+                </notebook>
+            </sheet>
+            <chatter/>
+        </form></field>
+    </record>
+    <record id="trucki_trailer_view_search" model="ir.ui.view">
+        <field name="name">trucki.trailer.search</field><field name="model">trucki.trailer</field>
+        <field name="arch" type="xml"><search>
+            <field name="license_plate"/>
+            <filter name="free" string="Free" domain="[('status','=','free')]"/>
+            <filter name="attached" string="Attached" domain="[('status','=','attached')]"/>
+            <group><filter name="g_type" string="Type" context="{'group_by':'trailer_type'}"/><filter name="g_status" string="Status" context="{'group_by':'status'}"/></group>
+        </search></field>
+    </record>
+    <record id="trucki_trailer_action" model="ir.actions.act_window">
+        <field name="name">Trailers</field><field name="res_model">trucki.trailer</field><field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Head Trailer Attach -->
+    <record id="trucki_attach_view_list" model="ir.ui.view">
+        <field name="name">trucki.head.trailer.attach.list</field><field name="model">trucki.head.trailer.attach</field>
+        <field name="arch" type="xml"><list><field name="name"/><field name="transaction_datetime"/><field name="action"/><field name="truck_head_id"/><field name="trailer_id"/><field name="state" widget="badge"/></list></field>
+    </record>
+    <record id="trucki_attach_view_form" model="ir.ui.view">
+        <field name="name">trucki.head.trailer.attach.form</field><field name="model">trucki.head.trailer.attach</field>
+        <field name="arch" type="xml"><form>
+            <header>
+                <button name="action_confirm" string="Confirm" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                <button name="action_cancel" string="Cancel / Reverse" type="object" invisible="state != 'done'" confirm="This reverses the attach operation. Continue?"/>
+                <button name="action_draft" string="Set to Draft" type="object" invisible="state != 'cancel'"/>
+                <field name="state" widget="statusbar"/>
+            </header>
+            <sheet>
+                <div class="oe_title"><h1><field name="name"/></h1></div>
+                <group>
+                    <group><field name="action" readonly="state != 'draft'"/><field name="truck_head_id" readonly="state != 'draft'"/><field name="trailer_id" readonly="state != 'draft'"/><field name="trailer_type"/></group>
+                    <group><field name="transaction_datetime" readonly="state != 'draft'"/><field name="location"/><field name="truck_head_odometer"/>
+                        <field name="previous_trailer_id"/><field name="previous_truck_head_id"/></group>
+                </group>
+                <field name="remarks" placeholder="Remarks..."/>
+            </sheet>
+            <chatter/>
+        </form></field>
+    </record>
+    <record id="trucki_attach_action" model="ir.actions.act_window">
+        <field name="name">Head / Trailer Attach</field><field name="res_model">trucki.head.trailer.attach</field><field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Price list -->
+    <record id="trucki_price_list_view_list" model="ir.ui.view">
+        <field name="name">trucki.price.list.list</field><field name="model">trucki.price.list</field>
+        <field name="arch" type="xml"><list><field name="price_list_name"/><field name="partner_id"/><field name="effective_from"/><field name="effective_to"/><field name="currency_id"/></list></field>
+    </record>
+    <record id="trucki_price_list_view_form" model="ir.ui.view">
+        <field name="name">trucki.price.list.form</field><field name="model">trucki.price.list</field>
+        <field name="arch" type="xml"><form><sheet>
+            <group><group><field name="price_list_name"/><field name="partner_id"/><field name="active" invisible="1"/></group>
+                <group><field name="effective_from"/><field name="effective_to"/><field name="currency_id"/></group></group>
+            <field name="line_ids"><list editable="bottom">
+                <field name="route_id"/><field name="trailer_type"/><field name="rate_basis"/><field name="rate"/><field name="minimum_charge"/><field name="minimum_tons"/><field name="currency_id" column_invisible="1"/>
+            </list></field>
+            <field name="notes" placeholder="Notes..."/>
+        </sheet><chatter/></form></field>
+    </record>
+    <record id="trucki_price_list_action" model="ir.actions.act_window">
+        <field name="name">Transport Price Lists</field><field name="res_model">trucki.price.list</field><field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Contract -->
+    <record id="trucki_contract_view_list" model="ir.ui.view">
+        <field name="name">trucki.contract.list</field><field name="model">trucki.contract</field>
+        <field name="arch" type="xml"><list decoration-success="state == 'active'" decoration-muted="state in ('expired','terminated')">
+            <field name="name"/><field name="partner_id"/><field name="contract_type"/><field name="start_date"/><field name="end_date"/><field name="invoicing_cycle"/><field name="state" widget="badge"/>
+        </list></field>
+    </record>
+    <record id="trucki_contract_view_form" model="ir.ui.view">
+        <field name="name">trucki.contract.form</field><field name="model">trucki.contract</field>
+        <field name="arch" type="xml"><form>
+            <header>
+                <button name="action_activate" string="Activate" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                <button name="action_terminate" string="Terminate" type="object" invisible="state != 'active'" confirm="Terminate this contract?"/>
+                <button name="action_draft" string="Set to Draft" type="object" invisible="state not in ('expired','terminated')"/>
+                <field name="state" widget="statusbar" statusbar_visible="draft,active,expired"/>
+            </header>
+            <sheet>
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_view_trips" type="object" class="oe_stat_button" icon="fa-truck"><field name="trip_count" widget="statinfo" string="Trips"/></button>
+                </div>
+                <div class="oe_title"><h1><field name="name"/></h1></div>
+                <group>
+                    <group><field name="partner_id"/><field name="contract_type"/><field name="company_id" groups="base.group_multi_company"/><field name="currency_id" invisible="1"/></group>
+                    <group><field name="start_date"/><field name="end_date"/><field name="invoicing_cycle"/><field name="payment_term_id"/><field name="auto_renewal"/></group>
+                </group>
+                <notebook>
+                    <page string="Routes &amp; Rates">
+                        <field name="route_ids"><list editable="bottom">
+                            <field name="route_id"/><field name="distance_km"/><field name="trailer_type"/><field name="rate_basis"/><field name="rate"/><field name="minimum_charge"/><field name="minimum_tons"/><field name="currency_id" column_invisible="1"/>
+                        </list></field>
+                    </page>
+                    <page string="Weighbridge &amp; Demurrage">
+                        <group>
+                            <group><field name="weighbridge_required"/><field name="payable_weight_basis" invisible="not weighbridge_required"/><field name="weight_tolerance_percent"/></group>
+                            <group><field name="demurrage_free_hours"/><field name="demurrage_rate_per_hour"/></group>
+                        </group>
+                    </page>
+                    <page string="Fuel &amp; Bonus">
+                        <group>
+                            <group><field name="fuel_price_per_liter"/><field name="fuel_efficiency_lp100km"/><field name="bonus_rate_per_1000km"/><field name="bonus_distance_basis"/></group>
+                            <group><field name="fuel_surcharge_enabled"/><field name="fuel_surcharge_base_price" invisible="not fuel_surcharge_enabled"/>
+                                <field name="minimum_monthly_trips"/><field name="minimum_monthly_revenue"/></group>
+                        </group>
+                    </page>
+                    <page string="Terms"><field name="terms"/></page>
+                </notebook>
+            </sheet>
+            <chatter/>
+        </form></field>
+    </record>
+    <record id="trucki_contract_action" model="ir.actions.act_window">
+        <field name="name">Customer Contracts</field><field name="res_model">trucki.contract</field><field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Fleet vehicle inherit -->
+    <record id="fleet_vehicle_view_form_trucki" model="ir.ui.view">
+        <field name="name">fleet.vehicle.form.trucki</field><field name="model">fleet.vehicle</field>
+        <field name="inherit_id" ref="fleet.fleet_vehicle_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_view_trucki_trips" type="object" class="oe_stat_button" icon="fa-truck" invisible="not is_head_vehicle">
+                    <field name="trip_count" widget="statinfo" string="Trips"/>
+                </button>
+                <button name="action_view_trucki_fuel" type="object" class="oe_stat_button" icon="fa-tint" invisible="not is_head_vehicle">
+                    <field name="fuel_log_count" widget="statinfo" string="Fuel Logs"/>
+                </button>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="Trucki" name="trucki">
+                    <group>
+                        <group string="Classification"><field name="is_head_vehicle"/><field name="vehicle_class"/><field name="axle_config"/></group>
+                        <group string="Operations"><field name="availability_status"/><field name="current_trailer_id" invisible="not is_head_vehicle"/><field name="next_service_km"/></group>
+                        <group string="Weights (tons)"><field name="max_load_tons"/><field name="tare_weight"/><field name="gvw"/></group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Tire -->
+    <record id="trucki_tire_view_list" model="ir.ui.view">
+        <field name="name">trucki.tire.list</field><field name="model">trucki.tire</field>
+        <field name="arch" type="xml"><list><field name="serial_number"/><field name="brand"/><field name="size"/><field name="status" widget="badge"/><field name="current_vehicle_id"/><field name="current_position"/><field name="total_km"/><field name="cost_per_km"/><field name="currency_id" column_invisible="1"/></list></field>
+    </record>
+    <record id="trucki_tire_view_form" model="ir.ui.view">
+        <field name="name">trucki.tire.form</field><field name="model">trucki.tire</field>
+        <field name="arch" type="xml"><form>
+            <header><field name="status" widget="statusbar"/></header>
+            <sheet>
+                <div class="oe_title"><h1><field name="serial_number" placeholder="Serial number"/></h1></div>
+                <group>
+                    <group><field name="brand"/><field name="model_name"/><field name="size"/><field name="tire_type"/><field name="retread_count"/></group>
+                    <group><field name="purchase_date"/><field name="purchase_cost"/><field name="currency_id" invisible="1"/><field name="expected_life_km"/><field name="total_km"/><field name="cost_per_km"/></group>
+                </group>
+                <group string="Current Assignment"><field name="current_vehicle_id"/><field name="current_position"/><field name="km_at_installation"/></group>
+                <notebook><page string="History"><field name="log_ids" readonly="1"><list><field name="action_date"/><field name="action"/><field name="vehicle_id"/><field name="position"/><field name="odometer_at_action"/><field name="km_on_tire"/><field name="reason"/></list></field></page>
+                <page string="Notes"><field name="notes"/></page></notebook>
+            </sheet>
+            <chatter/>
+        </form></field>
+    </record>
+    <record id="trucki_tire_action" model="ir.actions.act_window">
+        <field name="name">Tires</field><field name="res_model">trucki.tire</field><field name="view_mode">list,form</field>
+    </record>
+    <record id="trucki_tire_log_view_list" model="ir.ui.view">
+        <field name="name">trucki.tire.log.list</field><field name="model">trucki.tire.log</field>
+        <field name="arch" type="xml"><list editable="top"><field name="tire_id"/><field name="action"/><field name="vehicle_id"/><field name="position"/><field name="action_date"/><field name="odometer_at_action"/><field name="reason"/><field name="km_on_tire"/><field name="remarks"/></list></field>
+    </record>
+    <record id="trucki_tire_log_action" model="ir.actions.act_window">
+        <field name="name">Tire Assignment Log</field><field name="res_model">trucki.tire.log</field><field name="view_mode">list,form</field>
+    </record>
+</odoo>

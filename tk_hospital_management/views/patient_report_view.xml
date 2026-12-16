@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="patient_report_form_view" model="ir.ui.view">
+        <field name="name">patient.report.form.view</field>
+        <field name="model">patient.report</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <field name="stages" widget="statusbar" string="Status"
+                           statusbar_visible="draft,in_progress,complete"/>
+                    <button string="In Progress" name="action_progress" type="object"
+                            class="oe_highlight" invisible="stages not in ['draft']"/>
+                    <button string="Create Invoice" name="action_create_invoice" type="object"
+                            class="oe_highlight" invisible="stages not in ['in_progress']"/>
+                    <button string="Cancel" name="action_cancel" type="object" class="btn btn-danger"
+                            invisible="stages not in ['draft']"/>
+                </header>
+                <sheet>
+                    <group name="report_details" string="Report Details">
+                        <group>
+                            <field name="case_id" options="{'no_open': True, 'no_create': True}"
+                                   readonly="stages == 'complete'"/>
+                            <field name="report_id" options="{'no_create': True}" readonly="stages == 'complete'"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="price" widge="monetary"/>
+                        </group>
+                        <group>
+                            <field name="date" readonly="stages == 'complete'"/>
+                            <field name="lab_technician_id" widget="many2one_avatar_user"
+                                   readonly="stages == 'complete'"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group>
+                            <field name="file_name" invisible="1"/>
+                            <field name="document" filename="file_name" widget="binary"
+                                   required="stages not in ['draft','cancel']" invisible="stages == 'draft'"
+                                   readonly="stages == 'complete'"/>
+                        </group>
+                        <group>
+                            <field name="invoice_id" readonly="1" force_save="1" invisible="invoice_id == False"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="patient_report_tree_view" model="ir.ui.view">
+        <field name="name">patient.report.tree.view</field>
+        <field name="model">patient.report</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="case_id"/>
+                <field name="report_id"/>
+                <field name="date"/>
+                <field name="lab_technician_id" widget="many2one_avatar_user"/>
+                <field name="stages" widget="badge" string="Status"
+                       decoration-info="stages == 'draft'"
+                       decoration-warning="stages == 'in_progress'"
+                       decoration-success="stages == 'complete'"
+                       decoration-danger="stages == 'cancel'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="patient_report_search_view" model="ir.ui.view">
+        <field name="name">patient.report.search.view</field>
+        <field name="model">patient.report</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="case_id"/>
+                <field name="report_id"/>
+                <field name="date"/>
+                <field name="lab_technician_id"/>
+                <field name="stages"/>
+                <filter string="Draft" name="draft" domain="[('stages','=','draft')]"/>
+                <filter string="In Progress" name="in_progress" domain="[('stages','=','in_progress')]"/>
+                <filter string="Complete" name="complete" domain="[('stages','=','complete')]"/>
+                <filter string="Cancel" name="cancel" domain="[('stages','=','cancel')]"/>
+                <group>
+                    <filter string="Status" name="stages" context="{'group_by':'stages'}"/>
+                    <filter string="Date" name="date" context="{'group_by':'date'}"/>
+                    <filter string="Report" name="report" context="{'group_by':'report_id'}"/>
+                </group>
+                <searchpanel>
+                    <field name="stages" string="Status" select="multi" enable_counters="1" icon="fa-filter"/>
+                </searchpanel>
+            </search>
+        </field>
+    </record>
+
+    <record id="patient_report_action" model="ir.actions.act_window">
+        <field name="name">Patient Reports</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">patient.report</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

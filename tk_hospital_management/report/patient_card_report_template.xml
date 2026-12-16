@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="patient_card_qweb_report_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <style>
+                            ul {
+                            list-style-type: none;
+                            padding: 0;
+                            border: 1px solid #ddd;
+                            }
+
+                            ul li {
+                            padding: 8px 16px;
+                            border-bottom: 1px solid #ddd;
+                            }
+
+                            ul li:last-child {
+                            border-bottom: none
+                            }
+                        </style>
+                        <div>
+                            <div style="height:360px;width:600px; " class="p-3 rounded border">
+                                <img t-att-src="image_data_uri(o.company_id.logo)" style="width:50px;height:50px;"
+                                     class="float-left"/>
+                                <span t-field="o.company_id.name" class="mx-1 float-left lead"
+                                      style="font-size: 1rem;"/>
+                                <hr/>
+                                <div class="text-center my-2 mx-auto" style="font-size:1.5rem;">
+                                    Patient Card
+                                </div>
+                                <table class="table table-borderless">
+                                    <td style="width:50%;padding:1px;">
+                                        <table class="table table-borderless">
+                                            <tr>
+                                                <td>
+                                                    Id
+                                                </td>
+                                                <td>:</td>
+                                                <td>
+                                                    <span t-field="o.seq_no" class="text-muted"/>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Gender
+                                                </td>
+                                                <td>:</td>
+                                                <td>
+                                                    <span t-field="o.gender" class="text-muted"/>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Phone
+                                                </td>
+                                                <td>:</td>
+                                                <td>
+                                                    <span t-field="o.phone_no" class="text-muted"/>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="width:50%;padding:1px;">
+                                        <table class="table table-borderless">
+                                            <tr>
+                                                <td>
+                                                    Name
+                                                </td>
+                                                <td>:</td>
+                                                <td>
+                                                    <span t-field="o.patient_name" class="text-muted"/>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Age
+                                                </td>
+                                                <td>:</td>
+                                                <td>
+                                                    <span t-field="o.age" class="text-muted"/>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Email
+                                                </td>
+                                                <td>:</td>
+                                                <td>
+                                                    <span t-field="o.email" class="text-muted"/>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+
+                                </table>
+                                <hr/>
+                                <div class="text-center">
+                                    <span t-field="o.company_id.phone"/>
+                                    <div class="vr mx-1"/>
+                                    <span t-field="o.company_id.email"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+    <record id="patient_card_report_id" model="ir.actions.report">
+        <field name="name">Patient Card</field>
+        <field name="model">hospital.patient</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">tk_hospital_management.patient_card_qweb_report_template</field>
+        <field name="report_file">tk_hospital_management.patient_card_qweb_report_template</field>
+        <field name="binding_model_id" ref="model_hospital_patient"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">'Patient Card %s ' %(object.patient_name)</field>
+    </record>
+</odoo>

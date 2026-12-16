@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="tk_hospital_management.hospital_dashboard" owl="1">
+        <section class="section hm_dashboard">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 align-items-stretch">
+                        <div class="row">
+                            <div class="col-md-12 mt32">
+                                <h4 class="tk-primary">All Statistics</h4>
+                                <hr class="border-primary"/>
+                            </div>
+                            <div class="col-md-3 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('pending_appointment')">
+                                <div class="card warn-bg p-32">
+                                    <div class="card-body warn-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/pending_appointment.svg"/>
+                                        <h4 class="tk-st-1">Pending Appointments</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['pending_appointment_count']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewPatientAdmit()">
+                                <div class="card all-bg p-32">
+                                    <div class="card-body all-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/admit_patient.svg"/>
+                                        <h4 class="tk-st-1">Admit Patients</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['admit_count']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('active_case')">
+                                <div class="card active-bg p-32">
+                                    <div class="card-body active-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/active_cases.svg"/>
+                                        <h4 class="tk-st-1">Active Cases</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['active_case_count']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewPendingBill()">
+                                <div class="card terminate-bg p-32">
+                                    <div class="card-body terminate-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/payment_pending.svg"/>
+                                        <h4 class="tk-st-1">Pending Bills</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['pending_bill_count']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 align-items-stretch">
+                        <div class="row">
+                            <div class="col-md-12 mt32">
+                                <h4 class="tk-primary">Statistics</h4>
+                                <hr class="border-primary"/>
+                            </div>
+                        </div>
+                        <div class="row">
+                             <div class="col-md-4 mb-4 mt8 mb16"
+                                  t-on-click="() => this.viewStatistic('doctor')">
+                                <div class="card success-bg p-32">
+                                    <div class="card-body success-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/medical-team.svg"/>
+                                        <h4 class="tk-st-1">Doctors</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['doctor']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('nurses')">
+                                <div class="card pink-bg p-32">
+                                    <div class="card-body pink-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/nurse1.svg"/>
+                                        <h4 class="tk-st-1">Nurses</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['nurse']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('therapists')">
+                                <div class="card purple-bg p-32">
+                                    <div class="card-body purple-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/therapist.svg"/>
+                                        <h4 class="tk-st-1">Therapists</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['therapist']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('a_appointment')">
+                                <div class="card info-bg p-32">
+                                    <div class="card-body info-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/case.svg"/>
+                                        <h4 class="tk-st-1">Cases</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['active_appointment']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('surgery')">
+                                <div class="card danger-bg p-32">
+                                    <div class="card-body danger-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/surgery-room.svg"/>
+                                        <h4 class="tk-st-1">Surgeries</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['surgery']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('maintain')">
+                                <div class="card warn-bg p-32">
+                                    <div class="card-body warn-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/maintenance.svg"/>
+                                        <h4 class="tk-st-1">Maintenances</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['maintain_count']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 align-items-stretch">
+                        <div class="row">
+                            <div class="col-md-12 mt32">
+                                <h4 class="tk-primary">Today's Statistics</h4>
+                                <hr class="border-primary"/>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('t_doctor')">
+                                <div class="card success-bg p-32">
+                                    <div class="card-body success-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/medical-team.svg"/>
+                                        <h4 class="tk-st-1">Doctors</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['doctor_day']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('t_nurses')">
+                                <div class="card pink-bg p-32">
+                                    <div class="card-body pink-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/nurse1.svg"/>
+                                        <h4 class="tk-st-1">Nurses</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['nurse_day']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('t_therapist')">
+                                <div class="card purple-bg p-32">
+                                    <div class="card-body purple-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/therapist.svg"/>
+                                        <h4 class="tk-st-1">Therapists</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['therapist_day']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('t_appoint')">
+                                <div class="card info-bg p-32">
+                                    <div class="card-body info-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/case.svg"/>
+                                        <h4 class="tk-st-1">Cases</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['today_appointment']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('t_surgeries')">
+                                <div class="card danger-bg p-32">
+                                    <div class="card-body danger-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/surgery-room.svg"/>
+                                        <h4 class="tk-st-1">Surgeries</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['surgery_today_count']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mt8 mb16"
+                                 t-on-click="() => this.viewStatistic('t_maintain')">
+                                <div class="card warn-bg p-32">
+                                    <div class="card-body warn-bg tk-card-body">
+                                        <img alt="users" width="40"
+                                             src="tk_hospital_management/static/src/img/maintenance.svg"/>
+                                        <h4 class="tk-st-1">Maintenances</h4>
+                                        <h6 class="tk-st-2">
+                                            <t t-esc="state.hospitalStats['maintain_today_count']"/>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container vt_dashboard">
+                <div class="row mt32">
+                    <div class="col-md-8 align-items-stretch">
+                        <h4 class="mb16">Cases By Months</h4>
+                        <hr class="border-primary"/>
+                        <div class="tk-os-chart" t-ref='appointmentMonth'>
+                        </div>
+                    </div>
+                    <div class="col-md-4 align-items-stretch">
+                        <h4 class="mb16">Patient By Gender</h4>
+                        <hr class="border-primary"/>
+                        <div class="tk-os-chart" t-ref='patientMaleFemale'>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt32">
+                     <div class="col-md-8 align-items-stretch">
+                        <h4 class="mb16">Cases By Days</h4>
+                         <hr class="border-primary"/>
+                         <div class="tk-os-chart-edited" t-ref="appointmentDay">
+                         </div>
+                    </div>
+                    <div class="col-md-4 align-items-stretch">
+                        <h4 class="mb16">Top 5 Medicines</h4>
+                        <hr class="border-primary"/>
+                        <div class="tk-os-chart" t-ref='topMedicine'>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </t>
+</templates>
