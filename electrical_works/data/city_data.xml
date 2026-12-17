@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="region_1" model="ew.region"><field name="name">الرياض</field></record>
+    <record id="city_1_1" model="ew.city"><field name="name">الرياض</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_2" model="ew.city"><field name="name">الدرعية</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_3" model="ew.city"><field name="name">الخرج</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_4" model="ew.city"><field name="name">الدوادمي</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_5" model="ew.city"><field name="name">المجمعة</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_6" model="ew.city"><field name="name">القويعية</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_7" model="ew.city"><field name="name">وادي الدواسر</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_8" model="ew.city"><field name="name">الأفلاج</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_9" model="ew.city"><field name="name">الزلفي</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_10" model="ew.city"><field name="name">شقراء</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_11" model="ew.city"><field name="name">حوطة بني تميم</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_12" model="ew.city"><field name="name">عفيف</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_13" model="ew.city"><field name="name">السليل</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_14" model="ew.city"><field name="name">ضرما</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_15" model="ew.city"><field name="name">المزاحمية</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_16" model="ew.city"><field name="name">رماح</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_17" model="ew.city"><field name="name">ثادق</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_18" model="ew.city"><field name="name">حريملاء</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_19" model="ew.city"><field name="name">الحريق</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_20" model="ew.city"><field name="name">الغاط</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_21" model="ew.city"><field name="name">مرات</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_22" model="ew.city"><field name="name">الدلم</field><field name="region_id" ref="region_1"/></record>
+    <record id="city_1_23" model="ew.city"><field name="name">الرين</field><field name="region_id" ref="region_1"/></record>
+    <record id="region_2" model="ew.region"><field name="name">مكة المكرمة</field></record>
+    <record id="city_2_1" model="ew.city"><field name="name">مكة المكرمة</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_2" model="ew.city"><field name="name">جدة</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_3" model="ew.city"><field name="name">الطائف</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_4" model="ew.city"><field name="name">القنفذة</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_5" model="ew.city"><field name="name">الليث</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_6" model="ew.city"><field name="name">رابغ</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_7" model="ew.city"><field name="name">خليص</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_8" model="ew.city"><field name="name">الخرمة</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_9" model="ew.city"><field name="name">رنية</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_10" model="ew.city"><field name="name">تربة</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_11" model="ew.city"><field name="name">الجموم</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_12" model="ew.city"><field name="name">الكامل</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_13" model="ew.city"><field name="name">المويه</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_14" model="ew.city"><field name="name">ميسان</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_15" model="ew.city"><field name="name">أضم</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_16" model="ew.city"><field name="name">العرضيات</field><field name="region_id" ref="region_2"/></record>
+    <record id="city_2_17" model="ew.city"><field name="name">بحرة</field><field name="region_id" ref="region_2"/></record>
+    <record id="region_3" model="ew.region"><field name="name">المدينة المنورة</field></record>
+    <record id="city_3_1" model="ew.city"><field name="name">المدينة المنورة</field><field name="region_id" ref="region_3"/></record>
+    <record id="city_3_2" model="ew.city"><field name="name">ينبع</field><field name="region_id" ref="region_3"/></record>
+    <record id="city_3_3" model="ew.city"><field name="name">العلا</field><field name="region_id" ref="region_3"/></record>
+    <record id="city_3_4" model="ew.city"><field name="name">المهد</field><field name="region_id" ref="region_3"/></record>
+    <record id="city_3_5" model="ew.city"><field name="name">الحناكية</field><field name="region_id" ref="region_3"/></record>
+    <record id="city_3_6" model="ew.city"><field name="name">بدر</field><field name="region_id" ref="region_3"/></record>
+    <record id="city_3_7" model="ew.city"><field name="name">خيبر</field><field name="region_id" ref="region_3"/></record>
+    <record id="city_3_8" model="ew.city"><field name="name">العيص</field><field name="region_id" ref="region_3"/></record>
+    <record id="city_3_9" model="ew.city"><field name="name">وادي الفرع</field><field name="region_id" ref="region_3"/></record>
+    <record id="region_4" model="ew.region"><field name="name">القصيم</field></record>
+    <record id="city_4_1" model="ew.city"><field name="name">بريدة</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_2" model="ew.city"><field name="name">عنيزة</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_3" model="ew.city"><field name="name">الرس</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_4" model="ew.city"><field name="name">المذنب</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_5" model="ew.city"><field name="name">البكيرية</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_6" model="ew.city"><field name="name">البدائع</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_7" model="ew.city"><field name="name">الأسياح</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_8" model="ew.city"><field name="name">النبهانية</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_9" model="ew.city"><field name="name">الشماسية</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_10" model="ew.city"><field name="name">عيون الجواء</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_11" model="ew.city"><field name="name">رياض الخبراء</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_12" model="ew.city"><field name="name">عقلة الصقور</field><field name="region_id" ref="region_4"/></record>
+    <record id="city_4_13" model="ew.city"><field name="name">ضرية</field><field name="region_id" ref="region_4"/></record>
+    <record id="region_5" model="ew.region"><field name="name">المنطقة الشرقية</field></record>
+    <record id="city_5_1" model="ew.city"><field name="name">الدمام</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_2" model="ew.city"><field name="name">الأحساء</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_3" model="ew.city"><field name="name">حفر الباطن</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_4" model="ew.city"><field name="name">الجبيل</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_5" model="ew.city"><field name="name">القطيف</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_6" model="ew.city"><field name="name">الخبر</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_7" model="ew.city"><field name="name">الخفجي</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_8" model="ew.city"><field name="name">رأس تنورة</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_9" model="ew.city"><field name="name">بقيق</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_10" model="ew.city"><field name="name">النعيرية</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_11" model="ew.city"><field name="name">قرية العليا</field><field name="region_id" ref="region_5"/></record>
+    <record id="city_5_12" model="ew.city"><field name="name">العديد</field><field name="region_id" ref="region_5"/></record>
+    <record id="region_6" model="ew.region"><field name="name">عسير</field></record>
+    <record id="city_6_1" model="ew.city"><field name="name">أبها</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_2" model="ew.city"><field name="name">خميس مشيط</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_3" model="ew.city"><field name="name">بيشة</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_4" model="ew.city"><field name="name">النماص</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_5" model="ew.city"><field name="name">محايل عسير</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_6" model="ew.city"><field name="name">ظهران الجنوب</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_7" model="ew.city"><field name="name">تثليث</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_8" model="ew.city"><field name="name">سراة عبيدة</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_9" model="ew.city"><field name="name">رجال ألمع</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_10" model="ew.city"><field name="name">بلقرن</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_11" model="ew.city"><field name="name">أحد رفيدة</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_12" model="ew.city"><field name="name">المجاردة</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_13" model="ew.city"><field name="name">البرك</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_14" model="ew.city"><field name="name">بارق</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_15" model="ew.city"><field name="name">تنومة</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_16" model="ew.city"><field name="name">طريب</field><field name="region_id" ref="region_6"/></record>
+    <record id="city_6_17" model="ew.city"><field name="name">الحرجة</field><field name="region_id" ref="region_6"/></record>
+    <record id="region_7" model="ew.region"><field name="name">تبوك</field></record>
+    <record id="city_7_1" model="ew.city"><field name="name">تبوك</field><field name="region_id" ref="region_7"/></record>
+    <record id="city_7_2" model="ew.city"><field name="name">الوجه</field><field name="region_id" ref="region_7"/></record>
+    <record id="city_7_3" model="ew.city"><field name="name">ضباء</field><field name="region_id" ref="region_7"/></record>
+    <record id="city_7_4" model="ew.city"><field name="name">تيماء</field><field name="region_id" ref="region_7"/></record>
+    <record id="city_7_5" model="ew.city"><field name="name">أملج</field><field name="region_id" ref="region_7"/></record>
+    <record id="city_7_6" model="ew.city"><field name="name">حقل</field><field name="region_id" ref="region_7"/></record>
+    <record id="city_7_7" model="ew.city"><field name="name">البدع</field><field name="region_id" ref="region_7"/></record>
+    <record id="region_8" model="ew.region"><field name="name">حائل</field></record>
+    <record id="city_8_1" model="ew.city"><field name="name">حائل</field><field name="region_id" ref="region_8"/></record>
+    <record id="city_8_2" model="ew.city"><field name="name">بقعاء</field><field name="region_id" ref="region_8"/></record>
+    <record id="city_8_3" model="ew.city"><field name="name">الغزالة</field><field name="region_id" ref="region_8"/></record>
+    <record id="city_8_4" model="ew.city"><field name="name">الشنان</field><field name="region_id" ref="region_8"/></record>
+    <record id="city_8_5" model="ew.city"><field name="name">الحائط</field><field name="region_id" ref="region_8"/></record>
+    <record id="city_8_6" model="ew.city"><field name="name">السليمي</field><field name="region_id" ref="region_8"/></record>
+    <record id="city_8_7" model="ew.city"><field name="name">الشملي</field><field name="region_id" ref="region_8"/></record>
+    <record id="city_8_8" model="ew.city"><field name="name">موقق</field><field name="region_id" ref="region_8"/></record>
+    <record id="city_8_9" model="ew.city"><field name="name">سميراء</field><field name="region_id" ref="region_8"/></record>
+    <record id="region_9" model="ew.region"><field name="name">الحدود الشمالية</field></record>
+    <record id="city_9_1" model="ew.city"><field name="name">عرعر</field><field name="region_id" ref="region_9"/></record>
+    <record id="city_9_2" model="ew.city"><field name="name">رفحاء</field><field name="region_id" ref="region_9"/></record>
+    <record id="city_9_3" model="ew.city"><field name="name">طريف</field><field name="region_id" ref="region_9"/></record>
+    <record id="city_9_4" model="ew.city"><field name="name">العويقيلة</field><field name="region_id" ref="region_9"/></record>
+    <record id="region_10" model="ew.region"><field name="name">جازان</field></record>
+    <record id="city_10_1" model="ew.city"><field name="name">جازان</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_2" model="ew.city"><field name="name">صبيا</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_3" model="ew.city"><field name="name">أبو عريش</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_4" model="ew.city"><field name="name">صامطة</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_5" model="ew.city"><field name="name">الحرث</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_6" model="ew.city"><field name="name">ضمد</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_7" model="ew.city"><field name="name">الريث</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_8" model="ew.city"><field name="name">بيش</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_9" model="ew.city"><field name="name">فرسان</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_10" model="ew.city"><field name="name">الدائر</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_11" model="ew.city"><field name="name">أحد المسارحة</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_12" model="ew.city"><field name="name">العيدابي</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_13" model="ew.city"><field name="name">العارضة</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_14" model="ew.city"><field name="name">الدرب</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_15" model="ew.city"><field name="name">هروب</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_16" model="ew.city"><field name="name">فيفاء</field><field name="region_id" ref="region_10"/></record>
+    <record id="city_10_17" model="ew.city"><field name="name">الطوال</field><field name="region_id" ref="region_10"/></record>
+    <record id="region_11" model="ew.region"><field name="name">نجران</field></record>
+    <record id="city_11_1" model="ew.city"><field name="name">نجران</field><field name="region_id" ref="region_11"/></record>
+    <record id="city_11_2" model="ew.city"><field name="name">شرورة</field><field name="region_id" ref="region_11"/></record>
+    <record id="city_11_3" model="ew.city"><field name="name">حبونا</field><field name="region_id" ref="region_11"/></record>
+    <record id="city_11_4" model="ew.city"><field name="name">بدر الجنوب</field><field name="region_id" ref="region_11"/></record>
+    <record id="city_11_5" model="ew.city"><field name="name">يدمة</field><field name="region_id" ref="region_11"/></record>
+    <record id="city_11_6" model="ew.city"><field name="name">ثار</field><field name="region_id" ref="region_11"/></record>
+    <record id="city_11_7" model="ew.city"><field name="name">خباش</field><field name="region_id" ref="region_11"/></record>
+    <record id="city_11_8" model="ew.city"><field name="name">الخرخير</field><field name="region_id" ref="region_11"/></record>
+    <record id="region_12" model="ew.region"><field name="name">الباحة</field></record>
+    <record id="city_12_1" model="ew.city"><field name="name">الباحة</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_2" model="ew.city"><field name="name">بلجرشي</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_3" model="ew.city"><field name="name">المندق</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_4" model="ew.city"><field name="name">المخواة</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_5" model="ew.city"><field name="name">قلوة</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_6" model="ew.city"><field name="name">العقيق</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_7" model="ew.city"><field name="name">القرى</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_8" model="ew.city"><field name="name">غامد الزناد</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_9" model="ew.city"><field name="name">الحجرة</field><field name="region_id" ref="region_12"/></record>
+    <record id="city_12_10" model="ew.city"><field name="name">بني حسن</field><field name="region_id" ref="region_12"/></record>
+    <record id="region_13" model="ew.region"><field name="name">الجوف</field></record>
+    <record id="city_13_1" model="ew.city"><field name="name">سكاكا</field><field name="region_id" ref="region_13"/></record>
+    <record id="city_13_2" model="ew.city"><field name="name">القريات</field><field name="region_id" ref="region_13"/></record>
+    <record id="city_13_3" model="ew.city"><field name="name">دومة الجندل</field><field name="region_id" ref="region_13"/></record>
+    <record id="city_13_4" model="ew.city"><field name="name">طبرجل</field><field name="region_id" ref="region_13"/></record>
+</odoo>

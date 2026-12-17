@@ -1,0 +1,28 @@
+{
+    'name': 'Electrical Works',
+    'version': '19.0.1.0.0',
+    'category': 'Services',
+    'summary': 'Electrical and street-light pole works: contracts, tasks, work orders, statements, tools, hire',
+    'description': 'Port of the Frappe/ERPNext app "electrical_works" to Odoo (phase 1).',
+    'author': 'Zawya Group',
+    'license': 'Other OSI approved licence',  # MIT, as the source app
+    'depends': ['mail', 'hr', 'fleet', 'product', 'account'],
+    'data': [
+        'security/security.xml',
+        'security/ir.model.access.csv',
+        'data/sequence_data.xml',
+        'data/master_data.xml',
+        'data/city_data.xml',
+        'data/cron_data.xml',
+        'views/master_views.xml',
+        'views/work_views.xml',
+        'views/statement_views.xml',
+        'views/tool_views.xml',
+        'views/hire_views.xml',
+        'views/report_views.xml',
+        'report/print_reports.xml',
+        'views/menus.xml',
+    ],
+    'application': True,
+    'installable': True,
+}

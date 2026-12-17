@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ew_store_list" model="ir.ui.view">
+        <field name="name">ew.store.list</field>
+        <field name="model">ew.tool.store</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="region"/><field name="keeper_id" widget="many2one_avatar_employee"/><field name="company_id" optional="hide"/></list>
+        </field>
+    </record>
+    <record id="ew_store_form" model="ir.ui.view">
+        <field name="name">ew.store.form</field>
+        <field name="model">ew.tool.store</field>
+        <field name="arch" type="xml">
+<form ><sheet><div class="oe_title"><h1><field name="name"/></h1></div><group><group><field name="region"/><field name="keeper_id" widget="many2one_avatar_employee"/></group><group><field name="company_id"/><field name="active"/></group></group></sheet></form>
+        </field>
+    </record>
+    <record id="action_tool_store" model="ir.actions.act_window">
+        <field name="name">Tool Stores</field>
+        <field name="res_model">ew.tool.store</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_kit_list" model="ir.ui.view">
+        <field name="name">ew.kit.list</field>
+        <field name="model">ew.tool.kit</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="description"/></list>
+        </field>
+    </record>
+    <record id="ew_kit_form" model="ir.ui.view">
+        <field name="name">ew.kit.form</field>
+        <field name="model">ew.tool.kit</field>
+        <field name="arch" type="xml">
+<form ><sheet><div class="oe_title"><h1><field name="name"/></h1></div><group><field name="description"/></group><field name="line_ids"><list editable="bottom"><field name="product_id"/><field name="qty"/></list></field></sheet></form>
+        </field>
+    </record>
+    <record id="action_tool_kit" model="ir.actions.act_window">
+        <field name="name">Tool Kits</field>
+        <field name="res_model">ew.tool.kit</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_movement_list" model="ir.ui.view">
+        <field name="name">ew.movement.list</field>
+        <field name="model">ew.tool.movement</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="posting_date"/><field name="movement_type"/><field name="store_id"/><field name="worker_id" widget="many2one_avatar_employee"/><field name="total_qty"/><field name="total_amount" sum="Total"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_movement_form" model="ir.ui.view">
+        <field name="name">ew.movement.form</field>
+        <field name="model">ew.tool.movement</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_confirm" type="object" string="Confirm" invisible="state != 'draft'" class="btn-primary" groups="electrical_works.group_supervisor"/><button name="action_fill_worker_tools" type="object" string="Return Everything" invisible="state != 'draft' or movement_type != 'return' or not worker_id" groups="electrical_works.group_supervisor"/><button name="action_create_bill" type="object" string="Create Vendor Bill" invisible="state != 'done' or movement_type != 'purchase' or bill_name" class="btn-primary" groups="electrical_works.group_manager"/><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_manager"/><button name="action_draft" type="object" string="Reset to Draft" invisible="state != 'cancelled'" groups="electrical_works.group_manager"/><field name="state" widget="statusbar" statusbar_visible="draft,done"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="movement_type"/><field name="posting_date"/><field name="store_id"/><field name="keeper_id" widget="many2one_avatar_employee"/><field name="company_id"/></group><group><field name="lost_from" invisible="movement_type != 'lost'"/><field name="worker_id" widget="many2one_avatar_employee" invisible="movement_type not in ('return','lost') or (movement_type == 'lost' and lost_from != 'worker')"/><field name="worker_ids" widget="many2many_tags" invisible="movement_type != 'handover'"/><field name="kit_id" invisible="state != 'draft'"/><field name="supplier_id" invisible="movement_type != 'purchase'"/><field name="supplier_invoice_no" invisible="movement_type != 'purchase'"/><field name="supplier_invoice_date" invisible="movement_type != 'purchase'"/><field name="bill_id" invisible="not bill_id" groups="account.group_account_invoice"/><field name="reason" invisible="movement_type != 'lost'"/><field name="deduct_from_worker" invisible="movement_type != 'lost' or lost_from != 'worker'"/><field name="deduction_amount" invisible="not deduct_from_worker"/></group></group><field name="line_ids" readonly="state != 'draft'"><list editable="bottom"><field name="product_id"/><field name="qty"/><field name="rate"/><field name="amount" sum="Total"/><field name="currency_id" optional="hide"/></list></field><group><field name="total_qty"/><field name="total_amount"/><field name="currency_id" readonly="1"/><field name="remarks"/><field name="bill_name" invisible="1"/></group></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_movement_search" model="ir.ui.view">
+        <field name="name">ew.movement.search</field>
+        <field name="model">ew.tool.movement</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="worker_id"/><field name="store_id"/><separator/><filter string="Movement Type" name="group_movement_type" context="{'group_by': 'movement_type'}"/><filter string="Store" name="group_store_id" context="{'group_by': 'store_id'}"/><filter string="Status" name="group_state" context="{'group_by': 'state'}"/></search>
+        </field>
+    </record>
+    <record id="action_tool_movement" model="ir.actions.act_window">
+        <field name="name">Tool Movements</field>
+        <field name="res_model">ew.tool.movement</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_ledger_list" model="ir.ui.view">
+        <field name="name">ew.ledger.list</field>
+        <field name="model">ew.tool.ledger</field>
+        <field name="arch" type="xml">
+<list create="0" edit="0" delete="0"><field name="posting_date"/><field name="movement_id"/><field name="movement_type"/><field name="store_id"/><field name="holder_type"/><field name="worker_id"/><field name="product_id"/><field name="qty"/><field name="value"/><field name="currency_id" optional="hide"/></list>
+        </field>
+    </record>
+    <record id="action_tool_ledger" model="ir.actions.act_window">
+        <field name="name">Tool Ledger</field>
+        <field name="res_model">ew.tool.ledger</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

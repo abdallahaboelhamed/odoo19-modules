@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="settings_default" model="ew.settings"/>
+    <record id="task_type_1" model="ew.task.type">
+        <field name="name">فحص عمود إنارة</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">24</field>
+        <field name="required_evidence">صورة العمود، حالة الإنارة</field>
+    </record>
+    <record id="task_type_2" model="ew.task.type">
+        <field name="name">استبدال لمبة</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">24</field>
+        <field name="required_evidence">صورة قبل وبعد</field>
+    </record>
+    <record id="task_type_3" model="ew.task.type">
+        <field name="name">استبدال كشاف</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">24</field>
+        <field name="required_evidence">صورة قبل وبعد، رقم الكشاف الجديد</field>
+    </record>
+    <record id="task_type_4" model="ew.task.type">
+        <field name="name">استبدال درايفر</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">24</field>
+        <field name="required_evidence">صورة قبل وبعد</field>
+    </record>
+    <record id="task_type_5" model="ew.task.type">
+        <field name="name">إصلاح كيبل</field>
+        <field name="unit">meter</field>
+        <field name="standard_duration_hours">48</field>
+        <field name="required_evidence">صورة موقع الإصلاح، الطول المستبدل</field>
+    </record>
+    <record id="task_type_6" model="ew.task.type">
+        <field name="name">صيانة لوحة مغذي</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">48</field>
+        <field name="required_evidence">صورة اللوحة قبل وبعد</field>
+    </record>
+    <record id="task_type_7" model="ew.task.type">
+        <field name="name">استبدال قاطع</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">24</field>
+        <field name="required_evidence">صورة القاطع القديم والجديد</field>
+    </record>
+    <record id="task_type_8" model="ew.task.type">
+        <field name="name">تركيب عمود إنارة</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">72</field>
+        <field name="required_evidence">صورة العمود بعد التركيب، الإحداثيات</field>
+    </record>
+    <record id="task_type_9" model="ew.task.type">
+        <field name="name">معالجة عمود مائل أو مصدوم</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">48</field>
+        <field name="required_evidence">صورة قبل وبعد</field>
+    </record>
+    <record id="task_type_10" model="ew.task.type">
+        <field name="name">بلاغ سرقة</field>
+        <field name="unit">nos</field>
+        <field name="standard_duration_hours">24</field>
+        <field name="required_evidence">صورة الموقع، محضر البلاغ</field>
+    </record>
+    <record id="product_category_tools" model="product.category"><field name="name">Electrical Tools</field></record>
+    <record id="product_et_001" model="product.product">
+        <field name="default_code">ET-001</field>
+        <field name="name">طقم مفكات معزولة</field>
+        <field name="description">Insulated screwdriver set (flat + Phillips, 1000V)</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_002" model="product.product">
+        <field name="default_code">ET-002</field>
+        <field name="name">مفك فحص جهد</field>
+        <field name="description">Voltage tester screwdriver</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_003" model="product.product">
+        <field name="default_code">ET-003</field>
+        <field name="name">زرادية معزولة</field>
+        <field name="description">Insulated combination pliers</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_004" model="product.product">
+        <field name="default_code">ET-004</field>
+        <field name="name">زرادية بوز طويل</field>
+        <field name="description">Long-nose pliers</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_005" model="product.product">
+        <field name="default_code">ET-005</field>
+        <field name="name">قطاعة أسلاك</field>
+        <field name="description">Diagonal cutter</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_006" model="product.product">
+        <field name="default_code">ET-006</field>
+        <field name="name">مقشرة أسلاك</field>
+        <field name="description">Wire stripper</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_007" model="product.product">
+        <field name="default_code">ET-007</field>
+        <field name="name">مفتاح إنجليزي</field>
+        <field name="description">Adjustable wrench</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_008" model="product.product">
+        <field name="default_code">ET-008</field>
+        <field name="name">شاكوش</field>
+        <field name="description">Hammer</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_009" model="product.product">
+        <field name="default_code">ET-009</field>
+        <field name="name">كتر</field>
+        <field name="description">Utility knife</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_010" model="product.product">
+        <field name="default_code">ET-010</field>
+        <field name="name">متر قياس</field>
+        <field name="description">Measuring tape</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_011" model="product.product">
+        <field name="default_code">ET-011</field>
+        <field name="name">شنطة عِدد</field>
+        <field name="description">Tool bag</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_012" model="product.product">
+        <field name="default_code">ET-012</field>
+        <field name="name">جهاز قياس رقمي (ملتيميتر)</field>
+        <field name="description">Digital multimeter</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_013" model="product.product">
+        <field name="default_code">ET-013</field>
+        <field name="name">أميتر كلابة</field>
+        <field name="description">Clamp meter</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_014" model="product.product">
+        <field name="default_code">ET-014</field>
+        <field name="name">مكبس أطراف كوابل</field>
+        <field name="description">Cable lug crimper</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_015" model="product.product">
+        <field name="default_code">ET-015</field>
+        <field name="name">منشار حديد</field>
+        <field name="description">Hacksaw</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_016" model="product.product">
+        <field name="default_code">ET-016</field>
+        <field name="name">مثقاب كهربائي</field>
+        <field name="description">Power drill</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_017" model="product.product">
+        <field name="default_code">ET-017</field>
+        <field name="name">قفازات عازلة</field>
+        <field name="description">Insulated gloves</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_018" model="product.product">
+        <field name="default_code">ET-018</field>
+        <field name="name">خوذة سلامة</field>
+        <field name="description">Safety helmet</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_019" model="product.product">
+        <field name="default_code">ET-019</field>
+        <field name="name">سترة عاكسة</field>
+        <field name="description">Reflective vest</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_020" model="product.product">
+        <field name="default_code">ET-020</field>
+        <field name="name">حذاء سلامة</field>
+        <field name="description">Safety shoes</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_021" model="product.product">
+        <field name="default_code">ET-021</field>
+        <field name="name">نظارة واقية</field>
+        <field name="description">Safety glasses</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_022" model="product.product">
+        <field name="default_code">ET-022</field>
+        <field name="name">كشاف رأس</field>
+        <field name="description">Head torch</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_023" model="product.product">
+        <field name="default_code">ET-023</field>
+        <field name="name">حزام أمان للعمل على الارتفاع</field>
+        <field name="description">Fall-arrest harness</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_et_024" model="product.product">
+        <field name="default_code">ET-024</field>
+        <field name="name">سلم ألمنيوم</field>
+        <field name="description">Aluminium ladder</field>
+        <field name="categ_id" ref="product_category_tools"/>
+        <field name="type">consu</field>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="tool_kit_1" model="ew.tool.kit">
+        <field name="name">طقم الفني الأساسي</field>
+        <field name="description">Basic technician kit — one per technician</field>
+        <field name="line_ids" eval="[Command.create({'product_id': ref('product_et_001'), 'qty': 1}), Command.create({'product_id': ref('product_et_002'), 'qty': 1}), Command.create({'product_id': ref('product_et_003'), 'qty': 1}), Command.create({'product_id': ref('product_et_004'), 'qty': 1}), Command.create({'product_id': ref('product_et_005'), 'qty': 1}), Command.create({'product_id': ref('product_et_006'), 'qty': 1}), Command.create({'product_id': ref('product_et_007'), 'qty': 1}), Command.create({'product_id': ref('product_et_008'), 'qty': 1}), Command.create({'product_id': ref('product_et_009'), 'qty': 1}), Command.create({'product_id': ref('product_et_010'), 'qty': 1}), Command.create({'product_id': ref('product_et_011'), 'qty': 1})]"/>
+    </record>
+    <record id="tool_kit_2" model="ew.tool.kit">
+        <field name="name">طقم السلامة الشخصية</field>
+        <field name="description">Personal safety kit — one per worker</field>
+        <field name="line_ids" eval="[Command.create({'product_id': ref('product_et_017'), 'qty': 1}), Command.create({'product_id': ref('product_et_018'), 'qty': 1}), Command.create({'product_id': ref('product_et_019'), 'qty': 1}), Command.create({'product_id': ref('product_et_020'), 'qty': 1}), Command.create({'product_id': ref('product_et_021'), 'qty': 1}), Command.create({'product_id': ref('product_et_022'), 'qty': 1})]"/>
+    </record>
+    <record id="tool_kit_3" model="ew.tool.kit">
+        <field name="name">طقم الفرقة</field>
+        <field name="description">Crew kit — one per team, handed to the team leader</field>
+        <field name="line_ids" eval="[Command.create({'product_id': ref('product_et_012'), 'qty': 1}), Command.create({'product_id': ref('product_et_013'), 'qty': 1}), Command.create({'product_id': ref('product_et_014'), 'qty': 1}), Command.create({'product_id': ref('product_et_015'), 'qty': 1}), Command.create({'product_id': ref('product_et_016'), 'qty': 1}), Command.create({'product_id': ref('product_et_023'), 'qty': 1}), Command.create({'product_id': ref('product_et_024'), 'qty': 1})]"/>
+    </record>
+</odoo>

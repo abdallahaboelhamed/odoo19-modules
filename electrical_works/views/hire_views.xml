@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ew_agreement_list" model="ir.ui.view">
+        <field name="name">ew.agreement.list</field>
+        <field name="model">ew.hire.agreement</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="supplier_id"/><field name="start_date"/><field name="end_date"/><field name="ajeer_expiry"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_agreement_form" model="ir.ui.view">
+        <field name="name">ew.agreement.form</field>
+        <field name="model">ew.hire.agreement</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_activate" type="object" string="Activate" invisible="state != 'draft'" class="btn-primary" groups="electrical_works.group_manager"/><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_manager"/><button name="action_draft" type="object" string="Reset to Draft" invisible="state == 'draft'" groups="electrical_works.group_manager"/><field name="state" widget="statusbar" statusbar_visible="draft,active,expired"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><div class="alert alert-warning" role="alert" invisible="not cover_warning"><field name="cover_warning"/></div><group><group><field name="supplier_id"/><field name="start_date"/><field name="end_date"/><field name="company_id"/></group><group><field name="contract_type"/><field name="ajeer_contract_no"/><field name="ajeer_expiry"/><field name="license_expiry"/></group></group><group><field name="contract_attachment" filename="contract_attachment_name"/><field name="contract_attachment_name" invisible="1"/></group><notebook><page string="Rates" name="rates"><field name="rate_ids"><list editable="bottom"><field name="resource_type"/><field name="description"/><field name="uom"/><field name="rate"/><field name="min_hours"/><field name="overtime_rate"/><field name="operator_included"/><field name="fuel_by"/><field name="transport_charge"/><field name="valid_from"/><field name="valid_to"/><field name="currency_id" optional="hide"/></list></field></page><page string="Terms" name="terms"><field name="terms"/></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="action_hire_agreement" model="ir.actions.act_window">
+        <field name="name">Hire Rate Agreements</field>
+        <field name="res_model">ew.hire.agreement</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_request_list" model="ir.ui.view">
+        <field name="name">ew.request.list</field>
+        <field name="model">ew.hire.request</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="request_date"/><field name="supplier_id"/><field name="needed_from"/><field name="estimated_cost" sum="Total"/><field name="approval_required_from"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_request_form" model="ir.ui.view">
+        <field name="name">ew.request.form</field>
+        <field name="model">ew.hire.request</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_submit" type="object" string="Send for Approval" invisible="state not in ('draft','rejected')" class="btn-primary" groups="electrical_works.group_supervisor"/><button name="action_approve" type="object" string="Approve" invisible="state != 'pending'" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_executive"/><button name="action_reject_wizard" type="object" string="Reject" invisible="state != 'pending'" groups="electrical_works.group_manager,electrical_works.group_executive"/><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_supervisor"/><field name="state" widget="statusbar" statusbar_visible="draft,pending,approved"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="request_date"/><field name="supplier_id"/><field name="agreement_id"/><field name="needed_from"/><field name="needed_to"/><field name="requested_by_id" widget="many2one_avatar_employee"/><field name="company_id"/></group><group><field name="estimated_cost"/><field name="approval_required_from"/><field name="approved_by_id"/><field name="approved_on"/><field name="currency_id" readonly="1"/></group></group><group><field name="reason"/><field name="rejection_reason" invisible="not rejection_reason"/></group><field name="line_ids" readonly="state not in ('draft','rejected')"><list editable="bottom"><field name="resource_type"/><field name="description"/><field name="uom"/><field name="qty"/><field name="expected_units"/><field name="rate"/><field name="amount" sum="Total"/><field name="currency_id" optional="hide"/></list></field></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_request_search" model="ir.ui.view">
+        <field name="name">ew.request.search</field>
+        <field name="model">ew.hire.request</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="supplier_id"/><filter string="Pending Approval" name="pending" domain="[('state','=','pending')]"/><separator/><filter string="Supplier" name="group_supplier_id" context="{'group_by': 'supplier_id'}"/><filter string="Status" name="group_state" context="{'group_by': 'state'}"/></search>
+        </field>
+    </record>
+    <record id="action_hire_request" model="ir.actions.act_window">
+        <field name="name">Hire Requests</field>
+        <field name="res_model">ew.hire.request</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_sheet_list" model="ir.ui.view">
+        <field name="name">ew.sheet.list</field>
+        <field name="model">ew.hire.day.sheet</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="sheet_date"/><field name="supplier_id"/><field name="total_amount" sum="Total"/><field name="unallocated_amount" sum="Total"/><field name="client_approved"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_sheet_form" model="ir.ui.view">
+        <field name="name">ew.sheet.form</field>
+        <field name="model">ew.hire.day.sheet</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_send" type="object" string="Send to Client" invisible="state != 'draft'" class="btn-primary" groups="electrical_works.group_supervisor"/><button name="action_approve" type="object" string="Approve" invisible="state not in ('draft','pending','disputed')" class="btn-primary" groups="electrical_works.group_supervisor"/><button name="action_dispute" type="object" string="Dispute" invisible="state not in ('pending','approved')" groups="electrical_works.group_supervisor"/><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_supervisor"/><button name="action_draft" type="object" string="Reset to Draft" invisible="state == 'draft'" groups="electrical_works.group_supervisor"/><field name="state" widget="statusbar" statusbar_visible="draft,pending,approved"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="sheet_date"/><field name="supplier_id"/><field name="agreement_id"/><field name="request_id"/><field name="supervisor_id" widget="many2one_avatar_employee"/><field name="company_id"/></group><group><field name="client_rep_name"/><field name="client_approved"/><field name="total_amount"/><field name="unallocated_amount"/><field name="currency_id" readonly="1"/></group></group><group><field name="approval_attachment" filename="approval_attachment_name"/><field name="approval_attachment_name" invisible="1"/></group><notebook><page string="Resources" name="resources"><field name="line_ids"><list editable="bottom"><field name="resource_type"/><field name="description"/><field name="person_name"/><field name="id_number"/><field name="uom"/><field name="qty"/><field name="hours"/><field name="rate"/><field name="overtime_hours"/><field name="overtime_rate"/><field name="downtime_hours"/><field name="amount" sum="Total"/><field name="remarks"/><field name="currency_id" optional="hide"/></list></field></page><page string="Tasks" name="tasks"><field name="task_ids"><list editable="bottom"><field name="work_order_id"/><field name="task_type_id" readonly="1"/><field name="hours"/><field name="allocated_amount" readonly="1"/><field name="currency_id" optional="hide"/></list></field></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_sheet_search" model="ir.ui.view">
+        <field name="name">ew.sheet.search</field>
+        <field name="model">ew.hire.day.sheet</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="supplier_id"/><filter string="Disputed" name="disputed" domain="[('state','=','disputed')]"/><separator/><filter string="Supplier" name="group_supplier_id" context="{'group_by': 'supplier_id'}"/><filter string="Month" name="group_sheet_date_month" context="{'group_by': 'sheet_date:month'}"/></search>
+        </field>
+    </record>
+    <record id="action_hire_sheet" model="ir.actions.act_window">
+        <field name="name">Hire Day Sheets</field>
+        <field name="res_model">ew.hire.day.sheet</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_recon_list" model="ir.ui.view">
+        <field name="name">ew.recon.list</field>
+        <field name="model">ew.hire.reconciliation</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="supplier_id"/><field name="from_date"/><field name="to_date"/><field name="invoice_amount"/><field name="our_amount"/><field name="matched_amount"/><field name="difference"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_recon_form" model="ir.ui.view">
+        <field name="name">ew.recon.form</field>
+        <field name="model">ew.hire.reconciliation</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_load_sheets" type="object" string="Load Day Sheets" invisible="state in ('invoiced','cancelled')" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_create_bill" type="object" string="Create Vendor Bill" invisible="state not in ('matched','disputed')" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><field name="state" widget="statusbar" statusbar_visible="draft,matched,disputed,invoiced"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="supplier_id"/><field name="from_date"/><field name="to_date"/><field name="company_id"/></group><group><field name="invoice_no"/><field name="invoice_date"/><field name="invoice_amount"/><field name="our_amount"/><field name="matched_amount"/><field name="difference"/><field name="currency_id" readonly="1"/></group></group><group><field name="bill_id" invisible="not bill_id" groups="account.group_account_invoice"/><field name="bill_name" invisible="1"/></group><field name="line_ids"><list editable="bottom"><field name="sheet_id"/><field name="sheet_date"/><field name="our_amount"/><field name="invoiced_amount"/><field name="difference"/><field name="remarks"/><field name="currency_id" optional="hide"/></list></field><group><field name="notes"/></group></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="action_hire_recon" model="ir.actions.act_window">
+        <field name="name">Supplier Reconciliation</field>
+        <field name="res_model">ew.hire.reconciliation</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

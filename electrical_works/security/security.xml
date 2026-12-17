@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="privilege_electrical" model="res.groups.privilege">
+        <field name="name">Electrical Works</field>
+        <field name="sequence">19</field>
+        <field name="category_id" ref="base.module_category_services"/>
+    </record>
+    <!-- common read base of the four roles; never assigned by itself -->
+    <record id="group_base" model="res.groups">
+        <field name="name">Electrical Works: Common Access</field>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+    <record id="group_supervisor" model="res.groups">
+        <field name="name">Supervisor</field>
+        <field name="sequence">10</field>
+        <field name="privilege_id" ref="privilege_electrical"/>
+        <field name="implied_ids" eval="[(4, ref('group_base'))]"/>
+    </record>
+    <record id="group_executive" model="res.groups">
+        <field name="name">Executive</field>
+        <field name="sequence">20</field>
+        <field name="privilege_id" ref="privilege_electrical"/>
+        <field name="implied_ids" eval="[(4, ref('group_base'))]"/>
+    </record>
+    <record id="group_accountant" model="res.groups">
+        <field name="name">Accountant</field>
+        <field name="sequence">30</field>
+        <field name="privilege_id" ref="privilege_electrical"/>
+        <field name="implied_ids" eval="[(4, ref('group_base'))]"/>
+    </record>
+    <record id="group_manager" model="res.groups">
+        <field name="name">Manager</field>
+        <field name="sequence">40</field>
+        <field name="privilege_id" ref="privilege_electrical"/>
+        <field name="implied_ids" eval="[(4, ref('group_supervisor'))]"/>
+        <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+    </record>
+    <record id="rule_work_order_company" model="ir.rule">
+        <field name="name">ew.work.order: company</field>
+        <field name="model_id" ref="model_ew_work_order"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_task_intake_company" model="ir.rule">
+        <field name="name">ew.task.intake: company</field>
+        <field name="model_id" ref="model_ew_task_intake"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_contract_company" model="ir.rule">
+        <field name="name">ew.contract: company</field>
+        <field name="model_id" ref="model_ew_contract"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_contract_rate_company" model="ir.rule">
+        <field name="name">ew.contract.rate: company</field>
+        <field name="model_id" ref="model_ew_contract_rate"/>
+        <field name="domain_force">[('contract_id.company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_rate_import_company" model="ir.rule">
+        <field name="name">ew.rate.import: company</field>
+        <field name="model_id" ref="model_ew_rate_import"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_platform_account_company" model="ir.rule">
+        <field name="name">ew.platform.account: company</field>
+        <field name="model_id" ref="model_ew_platform_account"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_account_assignment_company" model="ir.rule">
+        <field name="name">ew.account.assignment: company</field>
+        <field name="model_id" ref="model_ew_account_assignment"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_team_company" model="ir.rule">
+        <field name="name">ew.team: company</field>
+        <field name="model_id" ref="model_ew_team"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_team_member_company" model="ir.rule">
+        <field name="name">ew.team.member: company</field>
+        <field name="model_id" ref="model_ew_team_member"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_task_import_company" model="ir.rule">
+        <field name="name">ew.task.import: company</field>
+        <field name="model_id" ref="model_ew_task_import"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_material_issue_company" model="ir.rule">
+        <field name="name">ew.material.issue: company</field>
+        <field name="model_id" ref="model_ew_material_issue"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_material_issue_line_company" model="ir.rule">
+        <field name="name">ew.material.issue.line: company</field>
+        <field name="model_id" ref="model_ew_material_issue_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_statement_company" model="ir.rule">
+        <field name="name">ew.statement: company</field>
+        <field name="model_id" ref="model_ew_statement"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_incentive_company" model="ir.rule">
+        <field name="name">ew.incentive: company</field>
+        <field name="model_id" ref="model_ew_incentive"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_incentive_line_company" model="ir.rule">
+        <field name="name">ew.incentive.line: company</field>
+        <field name="model_id" ref="model_ew_incentive_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_clearance_company" model="ir.rule">
+        <field name="name">ew.clearance: company</field>
+        <field name="model_id" ref="model_ew_clearance"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_tool_store_company" model="ir.rule">
+        <field name="name">ew.tool.store: company</field>
+        <field name="model_id" ref="model_ew_tool_store"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_tool_movement_company" model="ir.rule">
+        <field name="name">ew.tool.movement: company</field>
+        <field name="model_id" ref="model_ew_tool_movement"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_tool_movement_line_company" model="ir.rule">
+        <field name="name">ew.tool.movement.line: company</field>
+        <field name="model_id" ref="model_ew_tool_movement_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_tool_ledger_company" model="ir.rule">
+        <field name="name">ew.tool.ledger: company</field>
+        <field name="model_id" ref="model_ew_tool_ledger"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_agreement_company" model="ir.rule">
+        <field name="name">ew.hire.agreement: company</field>
+        <field name="model_id" ref="model_ew_hire_agreement"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_rate_company" model="ir.rule">
+        <field name="name">ew.hire.rate: company</field>
+        <field name="model_id" ref="model_ew_hire_rate"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_request_company" model="ir.rule">
+        <field name="name">ew.hire.request: company</field>
+        <field name="model_id" ref="model_ew_hire_request"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_request_line_company" model="ir.rule">
+        <field name="name">ew.hire.request.line: company</field>
+        <field name="model_id" ref="model_ew_hire_request_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_day_sheet_company" model="ir.rule">
+        <field name="name">ew.hire.day.sheet: company</field>
+        <field name="model_id" ref="model_ew_hire_day_sheet"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_day_sheet_line_company" model="ir.rule">
+        <field name="name">ew.hire.day.sheet.line: company</field>
+        <field name="model_id" ref="model_ew_hire_day_sheet_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_day_sheet_task_company" model="ir.rule">
+        <field name="name">ew.hire.day.sheet.task: company</field>
+        <field name="model_id" ref="model_ew_hire_day_sheet_task"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_reconciliation_company" model="ir.rule">
+        <field name="name">ew.hire.reconciliation: company</field>
+        <field name="model_id" ref="model_ew_hire_reconciliation"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_hire_reconciliation_line_company" model="ir.rule">
+        <field name="name">ew.hire.reconciliation.line: company</field>
+        <field name="model_id" ref="model_ew_hire_reconciliation_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_report_hire_spend_company" model="ir.rule">
+        <field name="name">ew.report.hire.spend: company</field>
+        <field name="model_id" ref="model_ew_report_hire_spend"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_report_unallocated_company" model="ir.rule">
+        <field name="name">ew.report.unallocated: company</field>
+        <field name="model_id" ref="model_ew_report_unallocated"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_report_sla_company" model="ir.rule">
+        <field name="name">ew.report.sla: company</field>
+        <field name="model_id" ref="model_ew_report_sla"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_report_account_activity_company" model="ir.rule">
+        <field name="name">ew.report.account.activity: company</field>
+        <field name="model_id" ref="model_ew_report_account_activity"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_report_tool_balance_company" model="ir.rule">
+        <field name="name">ew.report.tool.balance: company</field>
+        <field name="model_id" ref="model_ew_report_tool_balance"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+    <record id="rule_report_tool_custody_company" model="ir.rule">
+        <field name="name">ew.report.tool.custody: company</field>
+        <field name="model_id" ref="model_ew_report_tool_custody"/>
+        <field name="domain_force">[('company_id', 'in', company_ids + [False])]</field>
+    </record>
+</odoo>

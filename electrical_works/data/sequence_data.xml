@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_contract" model="ir.sequence">
+        <field name="name">Electrical Works ELC</field>
+        <field name="code">ew.contract</field>
+        <field name="prefix">ELC-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_rate_import" model="ir.sequence">
+        <field name="name">Electrical Works CRI</field>
+        <field name="code">ew.rate.import</field>
+        <field name="prefix">CRI-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_work_order" model="ir.sequence">
+        <field name="name">Electrical Works EWO</field>
+        <field name="code">ew.work.order</field>
+        <field name="prefix">EWO-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_task_intake" model="ir.sequence">
+        <field name="name">Electrical Works ETK</field>
+        <field name="code">ew.task.intake</field>
+        <field name="prefix">ETK-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_task_import" model="ir.sequence">
+        <field name="name">Electrical Works ETI</field>
+        <field name="code">ew.task.import</field>
+        <field name="prefix">ETI-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_material_issue" model="ir.sequence">
+        <field name="name">Electrical Works EMI</field>
+        <field name="code">ew.material.issue</field>
+        <field name="prefix">EMI-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_statement" model="ir.sequence">
+        <field name="name">Electrical Works EST</field>
+        <field name="code">ew.statement</field>
+        <field name="prefix">EST-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_incentive" model="ir.sequence">
+        <field name="name">Electrical Works EPI</field>
+        <field name="code">ew.incentive</field>
+        <field name="prefix">EPI-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_clearance" model="ir.sequence">
+        <field name="name">Electrical Works TMC</field>
+        <field name="code">ew.clearance</field>
+        <field name="prefix">TMC-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_tool_movement" model="ir.sequence">
+        <field name="name">Electrical Works TMV</field>
+        <field name="code">ew.tool.movement</field>
+        <field name="prefix">TMV-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_hire_agreement" model="ir.sequence">
+        <field name="name">Electrical Works HRA</field>
+        <field name="code">ew.hire.agreement</field>
+        <field name="prefix">HRA-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_hire_request" model="ir.sequence">
+        <field name="name">Electrical Works HRQ</field>
+        <field name="code">ew.hire.request</field>
+        <field name="prefix">HRQ-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_hire_day_sheet" model="ir.sequence">
+        <field name="name">Electrical Works HDS</field>
+        <field name="code">ew.hire.day.sheet</field>
+        <field name="prefix">HDS-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_hire_reconciliation" model="ir.sequence">
+        <field name="name">Electrical Works HIR</field>
+        <field name="code">ew.hire.reconciliation</field>
+        <field name="prefix">HIR-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_account_assignment" model="ir.sequence">
+        <field name="name">Electrical Works PAA</field>
+        <field name="code">ew.account.assignment</field>
+        <field name="prefix">PAA-%(year)s-</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+</odoo>

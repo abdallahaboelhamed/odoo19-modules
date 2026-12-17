@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ew_task_type_list" model="ir.ui.view">
+        <field name="name">ew.task.type.list</field>
+        <field name="model">ew.task.type</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="name_en" optional="hide"/><field name="item_no" optional="hide"/><field name="unit"/><field name="standard_duration_hours"/><field name="default_rate" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive"/></list>
+        </field>
+    </record>
+    <record id="ew_task_type_form" model="ir.ui.view">
+        <field name="name">ew.task.type.form</field>
+        <field name="model">ew.task.type</field>
+        <field name="arch" type="xml">
+<form ><sheet><div class="oe_title"><h1><field name="name"/></h1></div><group><group><field name="name_en"/><field name="item_no"/><field name="unit"/><field name="active"/></group><group><field name="standard_duration_hours"/><field name="default_rate"/></group></group><group><group><field name="required_evidence"/><field name="expected_materials"/></group><group><field name="full_description"/></group></group></sheet></form>
+        </field>
+    </record>
+    <record id="ew_task_type_search" model="ir.ui.view">
+        <field name="name">ew.task.type.search</field>
+        <field name="model">ew.task.type</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="name_en"/><field name="item_no"/><filter string="Archived" name="archived" domain="[('active','=',False)]"/></search>
+        </field>
+    </record>
+    <record id="action_task_type" model="ir.actions.act_window">
+        <field name="name">Task Types</field>
+        <field name="res_model">ew.task.type</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_feeder_list" model="ir.ui.view">
+        <field name="name">ew.feeder.list</field>
+        <field name="model">ew.feeder</field>
+        <field name="arch" type="xml">
+<list editable="bottom"><field name="name"/></list>
+        </field>
+    </record>
+    <record id="action_feeder" model="ir.actions.act_window">
+        <field name="name">Feeders</field>
+        <field name="res_model">ew.feeder</field>
+        <field name="view_mode">list</field>
+    </record>
+    <record id="ew_region_list" model="ir.ui.view">
+        <field name="name">ew.region.list</field>
+        <field name="model">ew.region</field>
+        <field name="arch" type="xml">
+<list editable="bottom"><field name="name"/></list>
+        </field>
+    </record>
+    <record id="action_region" model="ir.actions.act_window">
+        <field name="name">Regions</field>
+        <field name="res_model">ew.region</field>
+        <field name="view_mode">list</field>
+    </record>
+    <record id="ew_city_list" model="ir.ui.view">
+        <field name="name">ew.city.list</field>
+        <field name="model">ew.city</field>
+        <field name="arch" type="xml">
+<list editable="bottom"><field name="name"/><field name="region_id"/></list>
+        </field>
+    </record>
+    <record id="action_city" model="ir.actions.act_window">
+        <field name="name">Cities</field>
+        <field name="res_model">ew.city</field>
+        <field name="view_mode">list</field>
+    </record>
+    <record id="ew_city_search" model="ir.ui.view">
+        <field name="name">ew.city.search</field>
+        <field name="model">ew.city</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="region_id"/><separator/><filter string="Region" name="group_region_id" context="{'group_by': 'region_id'}"/></search>
+        </field>
+    </record>
+    <record id="ew_observation_list" model="ir.ui.view">
+        <field name="name">ew.observation.list</field>
+        <field name="model">ew.observation</field>
+        <field name="arch" type="xml">
+<list editable="bottom"><field name="name"/><field name="task_type_id"/></list>
+        </field>
+    </record>
+    <record id="ew_observation_search" model="ir.ui.view">
+        <field name="name">ew.observation.search</field>
+        <field name="model">ew.observation</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><filter string="Not Mapped" name="unmapped" domain="[('task_type_id','=',False)]"/></search>
+        </field>
+    </record>
+    <record id="action_observation" model="ir.actions.act_window">
+        <field name="name">Platform Observations</field>
+        <field name="res_model">ew.observation</field>
+        <field name="view_mode">list</field>
+    </record>
+    <record id="ew_settings_form" model="ir.ui.view">
+        <field name="name">ew.settings.form</field>
+        <field name="model">ew.settings</field>
+        <field name="arch" type="xml">
+<form create="0" delete="0"><sheet><group><group string="Operations"><field name="default_contract_id"/><field name="auto_create_work_orders"/><field name="auto_assign_technician"/><field name="block_close_without_evidence"/></group><group string="Money"><field name="enable_penalties"/><field name="labour_hour_rate"/><field name="overhead_per_task"/><field name="hire_approval_limit"/><field name="require_client_approval_on_day_sheet"/></group></group><group><group string="Accounting"><field name="analytic_account_id" groups="analytic.group_analytic_accounting"/><field name="income_account_id" groups="account.group_account_invoice"/><field name="tool_expense_account_id" groups="account.group_account_invoice"/><field name="purchase_tax_ids" widget="many2many_tags" groups="account.group_account_invoice"/></group><group string="Tools and Readiness"><field name="default_tool_store_id"/><field name="readiness_window_days"/><field name="send_readiness_alert"/></group></group></sheet></form>
+        </field>
+    </record>
+    <record id="action_settings" model="ir.actions.act_window">
+        <field name="name">Electrical Works Settings</field>
+        <field name="res_model">ew.settings</field>
+        <field name="view_mode">form</field>
+        <field name="res_id" ref="settings_default"/>
+    </record>
+    <record id="ew_contract_list" model="ir.ui.view">
+        <field name="name">ew.contract.list</field>
+        <field name="model">ew.contract</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="title"/><field name="partner_id"/><field name="owner_entity" optional="hide"/><field name="start_date"/><field name="end_date"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_contract_form" model="ir.ui.view">
+        <field name="name">ew.contract.form</field>
+        <field name="model">ew.contract</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_activate" type="object" string="Activate" invisible="state != 'draft'" class="btn-primary" groups="electrical_works.group_manager"/><button name="action_end" type="object" string="End" invisible="state != 'active'" groups="electrical_works.group_manager"/><button name="action_cancel" type="object" string="Cancel" invisible="state not in ('draft','active')" groups="electrical_works.group_manager"/><button name="action_draft" type="object" string="Reset to Draft" invisible="state == 'draft'" groups="electrical_works.group_manager"/><field name="state" widget="statusbar" statusbar_visible="draft,active,ended"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="title"/><field name="partner_id"/><field name="owner_entity"/><field name="customer_contract_no"/><field name="consultant"/></group><group><field name="start_date"/><field name="end_date"/><field name="ended_on" readonly="1"/><field name="billing_cycle"/><field name="company_id"/></group></group><group><group><field name="partner_share_percent"/><field name="our_share_percent"/><field name="penalty_per_late_task"/><field name="analytic_account_id" groups="analytic.group_analytic_accounting"/></group><group><field name="regions"/></group></group><notebook><page string="Rates" name="rates"><field name="rate_ids"><list editable="bottom"><field name="task_type_id"/><field name="task_type_en" optional="hide"/><field name="rate"/><field name="sla_hours"/><field name="valid_from"/><field name="valid_to"/><field name="currency_id" optional="hide"/></list></field></page><page string="Import Tasks &amp; Rates" name="import"><group><field name="rates_file" filename="rates_filename"/><field name="rates_filename" invisible="1"/></group><button name="action_import_rates" type="object" string="Import Tasks &amp; Rates" class="btn-primary" groups="electrical_works.group_manager"/></page><page string="Notes" name="notes"><field name="notes"/></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_contract_search" model="ir.ui.view">
+        <field name="name">ew.contract.search</field>
+        <field name="model">ew.contract</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="title"/><field name="partner_id"/><filter string="Active" name="active" domain="[('state','=','active')]"/><separator/><filter string="Customer" name="group_partner_id" context="{'group_by': 'partner_id'}"/><filter string="Status" name="group_state" context="{'group_by': 'state'}"/></search>
+        </field>
+    </record>
+    <record id="action_contract" model="ir.actions.act_window">
+        <field name="name">Contracts</field>
+        <field name="res_model">ew.contract</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_rate_import_list" model="ir.ui.view">
+        <field name="name">ew.rate.import.list</field>
+        <field name="model">ew.rate.import</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="contract_id"/><field name="import_date"/><field name="added_rates"/><field name="changed_rates"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_rate_import_form" model="ir.ui.view">
+        <field name="name">ew.rate.import.form</field>
+        <field name="model">ew.rate.import</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_import" type="object" string="Run Import" invisible="state == 'imported'" class="btn-primary"/><field name="state" widget="statusbar" statusbar_visible="draft,imported"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="contract_id"/><field name="rates_file" filename="rates_filename"/><field name="rates_filename" invisible="1"/><field name="valid_from"/></group><group><field name="import_date"/><field name="created_types"/><field name="added_rates"/><field name="changed_rates"/><field name="skipped"/></group></group><group string="Log"><field name="log" nolabel="1" colspan="2"/></group></sheet></form>
+        </field>
+    </record>
+    <record id="action_rate_import" model="ir.actions.act_window">
+        <field name="name">Contract Rate Import</field>
+        <field name="res_model">ew.rate.import</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_account_list" model="ir.ui.view">
+        <field name="name">ew.account.list</field>
+        <field name="model">ew.platform.account</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="username"/><field name="contract_id"/><field name="current_technician_id" widget="many2one_avatar_employee"/><field name="last_task_date"/><field name="idle_days"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_account_form" model="ir.ui.view">
+        <field name="name">ew.account.form</field>
+        <field name="model">ew.platform.account</field>
+        <field name="arch" type="xml">
+<form ><header> <field name="state" widget="statusbar" options="{'clickable': '1'}"/></header><sheet><div class="oe_title"><h1><field name="name"/></h1></div><group><group><field name="username"/><field name="contract_id"/><field name="region"/><field name="company_id"/></group><group><field name="activation_date"/><field name="current_technician_id" widget="many2one_avatar_employee"/><field name="last_task_date"/><field name="idle_days"/></group></group><notebook><page string="Assignments" name="assignments"><field name="assignment_ids"><list editable="bottom"><field name="name" readonly="1"/><field name="from_date"/><field name="to_date"/><field name="employee_id"/><field name="team_id"/><field name="reason"/></list></field></page><page string="Notes" name="notes"><field name="notes"/></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_account_search" model="ir.ui.view">
+        <field name="name">ew.account.search</field>
+        <field name="model">ew.platform.account</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="username"/><field name="contract_id"/><filter string="Active" name="active" domain="[('state','=','active')]"/><separator/><filter string="Status" name="group_state" context="{'group_by': 'state'}"/></search>
+        </field>
+    </record>
+    <record id="action_account" model="ir.actions.act_window">
+        <field name="name">Platform Accounts</field>
+        <field name="res_model">ew.platform.account</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_assignment_list" model="ir.ui.view">
+        <field name="name">ew.assignment.list</field>
+        <field name="model">ew.account.assignment</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="account_id"/><field name="employee_id" widget="many2one_avatar_employee"/><field name="team_id"/><field name="from_date"/><field name="to_date"/><field name="is_active"/></list>
+        </field>
+    </record>
+    <record id="ew_assignment_form" model="ir.ui.view">
+        <field name="name">ew.assignment.form</field>
+        <field name="model">ew.account.assignment</field>
+        <field name="arch" type="xml">
+<form ><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="account_id"/><field name="employee_id"/><field name="team_id"/></group><group><field name="from_date"/><field name="to_date"/><field name="is_active"/></group></group><group><field name="reason"/></group></sheet></form>
+        </field>
+    </record>
+    <record id="action_assignment" model="ir.actions.act_window">
+        <field name="name">Account Assignments</field>
+        <field name="res_model">ew.account.assignment</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_team_list" model="ir.ui.view">
+        <field name="name">ew.team.list</field>
+        <field name="model">ew.team</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="leader_id" widget="many2one_avatar_employee"/><field name="vehicle_id"/><field name="region"/><field name="member_count"/></list>
+        </field>
+    </record>
+    <record id="ew_team_form" model="ir.ui.view">
+        <field name="name">ew.team.form</field>
+        <field name="model">ew.team</field>
+        <field name="arch" type="xml">
+<form ><sheet><div class="oe_title"><h1><field name="name"/></h1></div><group><group><field name="leader_id"/><field name="vehicle_id"/></group><group><field name="region"/><field name="company_id"/><field name="active"/><field name="member_count"/></group></group><notebook><page string="Members" name="members"><field name="member_ids"><list editable="bottom"><field name="employee_id"/><field name="from_date"/><field name="to_date"/></list></field></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_team_search" model="ir.ui.view">
+        <field name="name">ew.team.search</field>
+        <field name="model">ew.team</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="leader_id"/><field name="region"/><filter string="Archived" name="archived" domain="[('active','=',False)]"/></search>
+        </field>
+    </record>
+    <record id="action_team" model="ir.actions.act_window">
+        <field name="name">Technician Teams</field>
+        <field name="res_model">ew.team</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_partner_form" model="ir.ui.view">
+        <field name="name">ew.res.partner.form</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <notebook position="inside">
+                <page string="Hire Cover" name="ew_hire" groups="electrical_works.group_base">
+                    <group>
+                        <field name="ew_is_hire_supplier"/>
+                        <field name="ew_hire_contract_type" invisible="not ew_is_hire_supplier"/>
+                        <field name="ew_ajeer_contract_no" invisible="not ew_is_hire_supplier"/>
+                        <field name="ew_hire_cover_expiry" invisible="not ew_is_hire_supplier"/>
+                        <field name="ew_license_expiry" invisible="not ew_is_hire_supplier"/>
+                    </group>
+                </page>
+            </notebook>
+        </field>
+    </record>
+    <record id="ew_employee_form" model="ir.ui.view">
+        <field name="name">ew.hr.employee.form</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <page name="personal_information" position="inside">
+                <group string="Electrical Works">
+                    <field name="ew_license_expiry"/>
+                </group>
+            </page>
+        </field>
+    </record>
+    <record id="ew_vehicle_form" model="ir.ui.view">
+        <field name="name">ew.fleet.vehicle.form</field>
+        <field name="model">fleet.vehicle</field>
+        <field name="inherit_id" ref="fleet.fleet_vehicle_view_form"/>
+        <field name="arch" type="xml">
+            <notebook position="inside">
+                <page string="Vehicle Papers" name="ew_papers">
+                    <group>
+                        <field name="ew_istimara_expiry"/>
+                        <field name="ew_fahas_expiry"/>
+                        <field name="ew_operating_card_expiry"/>
+                        <field name="ew_insurance_expiry"/>
+                    </group>
+                </page>
+            </notebook>
+        </field>
+    </record>
+</odoo>

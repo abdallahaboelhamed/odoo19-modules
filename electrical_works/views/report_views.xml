@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ew_report_hire_spend_list" model="ir.ui.view">
+        <field name="name">ew.report.hire.spend.list</field>
+        <field name="model">ew.report.hire.spend</field>
+        <field name="arch" type="xml">
+<list create="0" edit="0" delete="0"><field name="supplier_id"/><field name="month"/><field name="sheet_count" sum="Total"/><field name="hire_cost" sum="Total"/><field name="unallocated" sum="Total"/><field name="unconfirmed" sum="Total"/><field name="disputed" sum="Total"/><field name="currency_id" optional="hide"/></list>
+        </field>
+    </record>
+    <record id="ew_report_hire_spend_pivot" model="ir.ui.view">
+        <field name="name">ew.report.hire.spend.pivot</field>
+        <field name="model">ew.report.hire.spend</field>
+        <field name="arch" type="xml">
+<pivot><field name="supplier_id" type="row"/><field name="hire_cost" type="measure"/><field name="unallocated" type="measure"/></pivot>
+        </field>
+    </record>
+    <record id="action_report_hire_spend" model="ir.actions.act_window">
+        <field name="name">Hire Spend by Supplier</field>
+        <field name="res_model">ew.report.hire.spend</field>
+        <field name="view_mode">list,pivot</field>
+    </record>
+    <record id="ew_report_unallocated_list" model="ir.ui.view">
+        <field name="name">ew.report.unallocated.list</field>
+        <field name="model">ew.report.unallocated</field>
+        <field name="arch" type="xml">
+<list create="0" edit="0" delete="0"><field name="source"/><field name="document"/><field name="date"/><field name="employee_id"/><field name="supplier_id"/><field name="detail"/><field name="amount" sum="Total"/><field name="currency_id" optional="hide"/></list>
+        </field>
+    </record>
+    <record id="ew_report_unallocated_pivot" model="ir.ui.view">
+        <field name="name">ew.report.unallocated.pivot</field>
+        <field name="model">ew.report.unallocated</field>
+        <field name="arch" type="xml">
+<pivot><field name="source" type="row"/><field name="amount" type="measure"/></pivot>
+        </field>
+    </record>
+    <record id="action_report_unallocated" model="ir.actions.act_window">
+        <field name="name">Unallocated Cost</field>
+        <field name="res_model">ew.report.unallocated</field>
+        <field name="view_mode">list,pivot</field>
+    </record>
+    <record id="ew_report_sla_list" model="ir.ui.view">
+        <field name="name">ew.report.sla.list</field>
+        <field name="model">ew.report.sla</field>
+        <field name="arch" type="xml">
+<list create="0" edit="0" delete="0"><field name="district"/><field name="completed_at"/><field name="on_time"/><field name="late"/><field name="compliance"/><field name="late_hours"/></list>
+        </field>
+    </record>
+    <record id="ew_report_sla_pivot" model="ir.ui.view">
+        <field name="name">ew.report.sla.pivot</field>
+        <field name="model">ew.report.sla</field>
+        <field name="arch" type="xml">
+<pivot><field name="district" type="row"/><field name="closed" type="measure"/><field name="on_time" type="measure"/><field name="late" type="measure"/><field name="compliance" type="measure"/><field name="late_hours" type="measure"/></pivot>
+        </field>
+    </record>
+    <record id="ew_report_sla_search" model="ir.ui.view">
+        <field name="name">ew.report.sla.search</field>
+        <field name="model">ew.report.sla</field>
+        <field name="arch" type="xml">
+<search><field name="district"/><separator/><filter string="District" name="group_district" context="{'group_by': 'district'}"/><filter string="Completed Month" name="group_completed_at_month" context="{'group_by': 'completed_at:month'}"/></search>
+        </field>
+    </record>
+    <record id="action_report_sla" model="ir.actions.act_window">
+        <field name="name">SLA Compliance by District</field>
+        <field name="res_model">ew.report.sla</field>
+        <field name="view_mode">pivot,list</field>
+    </record>
+    <record id="ew_report_account_activity_list" model="ir.ui.view">
+        <field name="name">ew.report.account.activity.list</field>
+        <field name="model">ew.report.account.activity</field>
+        <field name="arch" type="xml">
+<list create="0" edit="0" delete="0"><field name="account_id"/><field name="username"/><field name="state"/><field name="technician_id"/><field name="last_task_date"/><field name="idle_days"/><field name="task_count" sum="Total"/><field name="task_value" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive" sum="Total"/><field name="currency_id" optional="hide"/></list>
+        </field>
+    </record>
+    <record id="ew_report_account_activity_pivot" model="ir.ui.view">
+        <field name="name">ew.report.account.activity.pivot</field>
+        <field name="model">ew.report.account.activity</field>
+        <field name="arch" type="xml">
+<pivot><field name="account_id" type="row"/><field name="task_count" type="measure"/></pivot>
+        </field>
+    </record>
+    <record id="action_report_account_activity" model="ir.actions.act_window">
+        <field name="name">Platform Account Activity</field>
+        <field name="res_model">ew.report.account.activity</field>
+        <field name="view_mode">list,pivot</field>
+    </record>
+    <record id="ew_report_tool_balance_list" model="ir.ui.view">
+        <field name="name">ew.report.tool.balance.list</field>
+        <field name="model">ew.report.tool.balance</field>
+        <field name="arch" type="xml">
+<list create="0" edit="0" delete="0"><field name="product_id"/><field name="bought" sum="Total"/><field name="in_store" sum="Total"/><field name="with_workers" sum="Total"/><field name="workers"/><field name="lost" sum="Total"/><field name="rate"/><field name="value" sum="Total"/><field name="currency_id" optional="hide"/></list>
+        </field>
+    </record>
+    <record id="ew_report_tool_balance_pivot" model="ir.ui.view">
+        <field name="name">ew.report.tool.balance.pivot</field>
+        <field name="model">ew.report.tool.balance</field>
+        <field name="arch" type="xml">
+<pivot><field name="product_id" type="row"/><field name="in_store" type="measure"/><field name="with_workers" type="measure"/><field name="lost" type="measure"/><field name="value" type="measure"/></pivot>
+        </field>
+    </record>
+    <record id="action_report_tool_balance" model="ir.actions.act_window">
+        <field name="name">Tool Balance</field>
+        <field name="res_model">ew.report.tool.balance</field>
+        <field name="view_mode">list,pivot</field>
+    </record>
+    <record id="ew_report_tool_custody_list" model="ir.ui.view">
+        <field name="name">ew.report.tool.custody.list</field>
+        <field name="model">ew.report.tool.custody</field>
+        <field name="arch" type="xml">
+<list create="0" edit="0" delete="0"><field name="worker_id"/><field name="product_id"/><field name="qty" sum="Total"/><field name="value" sum="Total"/><field name="since"/><field name="currency_id" optional="hide"/></list>
+        </field>
+    </record>
+    <record id="ew_report_tool_custody_pivot" model="ir.ui.view">
+        <field name="name">ew.report.tool.custody.pivot</field>
+        <field name="model">ew.report.tool.custody</field>
+        <field name="arch" type="xml">
+<pivot><field name="worker_id" type="row"/><field name="product_id" type="row"/><field name="qty" type="measure"/><field name="value" type="measure"/></pivot>
+        </field>
+    </record>
+    <record id="action_report_tool_custody" model="ir.actions.act_window">
+        <field name="name">Worker Tool Custody</field>
+        <field name="res_model">ew.report.tool.custody</field>
+        <field name="view_mode">list,pivot</field>
+    </record>
+    <record id="ew_readiness_list" model="ir.ui.view">
+        <field name="name">ew.readiness.list</field>
+        <field name="model">ew.readiness</field>
+        <field name="arch" type="xml">
+<list create="0" edit="0" delete="0"><field name="kind"/><field name="label"/><field name="what"/><field name="expiry"/><field name="days"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="action_readiness" model="ir.actions.server">
+        <field name="name">Readiness</field>
+        <field name="model_id" ref="model_ew_readiness"/>
+        <field name="group_ids" eval="[(4, ref('electrical_works.group_base'))]"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_open()</field>
+    </record>
+</odoo>

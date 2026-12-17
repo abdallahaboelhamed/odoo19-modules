@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ew_work_order_list" model="ir.ui.view">
+        <field name="name">ew.work.order.list</field>
+        <field name="model">ew.work.order</field>
+        <field name="arch" type="xml">
+<list decoration-danger="state == 'rejected'" decoration-muted="state == 'cancelled'"><field name="name"/><field name="platform_task_no"/><field name="received_date"/><field name="task_type_id"/><field name="district"/><field name="feeder_id" optional="hide"/><field name="team_id"/><field name="technician_id" widget="many2one_avatar_employee"/><field name="due_date"/><field name="within_sla"/><field name="amount" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive" sum="Total"/><field name="total_cost" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive" optional="hide"/><field name="margin" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive" optional="hide"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_work_order_form" model="ir.ui.view">
+        <field name="name">ew.work.order.form</field>
+        <field name="model">ew.work.order</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_assign" type="object" string="Assign" invisible="state != 'new'" class="btn-primary" groups="electrical_works.group_supervisor"/><button name="action_start" type="object" string="Start" invisible="state not in ('new','assigned')" groups="electrical_works.group_supervisor"/><button name="action_execute" type="object" string="Mark Executed" invisible="state not in ('new','assigned','in_progress')" class="btn-primary" groups="electrical_works.group_supervisor"/><button name="action_approve" type="object" string="Approve" invisible="state != 'executed'" class="btn-primary" groups="electrical_works.group_supervisor"/><button name="action_reject_wizard" type="object" string="Reject" invisible="state not in ('executed','approved')" groups="electrical_works.group_supervisor"/><button name="action_rework" type="object" string="Create Rework" invisible="state != 'rejected'" groups="electrical_works.group_supervisor"/><button name="action_cancel" type="object" string="Cancel" invisible="state not in ('new','assigned','in_progress','executed')" groups="electrical_works.group_supervisor"/><button name="action_reset" type="object" string="Reset" invisible="state not in ('cancelled','rejected')" groups="electrical_works.group_supervisor"/><field name="state" widget="statusbar" statusbar_visible="new,assigned,in_progress,executed,approved"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="platform_task_no"/><field name="source"/><field name="task_type_id"/><field name="contract_id"/><field name="platform_account_id"/><field name="company_id"/></group><group><field name="received_date"/><field name="due_date"/><field name="within_sla"/><field name="late_hours"/><field name="priority"/></group></group><notebook><page string="Execution" name="execution"><group><group><field name="team_id"/><field name="technician_id" widget="many2one_avatar_employee"/><field name="vehicle_id"/><field name="assigned_date"/></group><group><field name="started_at"/><field name="completed_at"/><field name="is_rework"/><field name="original_work_order_id"/></group></group><group><field name="team_member_ids" widget="many2many_tags"/></group><group><field name="rejection_reason" invisible="state != 'rejected'"/></group></page><page string="Location" name="location"><group><group><field name="region_id"/><field name="city_id"/><field name="district"/><field name="street"/><field name="station"/><field name="feeder_id"/></group><group><field name="latitude"/><field name="longitude"/><field name="isolation_point"/><field name="pole_number"/><field name="model_number"/></group></group></page><page string="Task" name="task"><group><group><field name="fault_type"/><field name="work_category"/><field name="main_classification"/><field name="notice_no"/></group><group><field name="qty"/><field name="materials"/><field name="description"/></group></group></page><page string="Evidence" name="evidence"><group><group string="Before"><field name="before_photo" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/><field name="before_photo_2" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/><field name="before_photo_3" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/></group><group string="After"><field name="after_photo" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/><field name="after_photo_2" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/><field name="after_photo_3" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/></group></group><group><field name="location_photo" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/></group></page><page string="Billing and Cost" name="billing"><group><group><field name="rate"/><field name="amount"/><field name="rate_source"/><field name="currency_id" readonly="1"/><field name="statement_id" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive"/><field name="reversed_statement_id" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive"/></group><group><field name="labour_cost" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive"/><field name="material_cost" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive"/><field name="hired_cost" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive"/><field name="total_cost" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive"/><field name="margin" groups="electrical_works.group_manager,electrical_works.group_accountant,electrical_works.group_executive"/></group></group></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_work_order_search" model="ir.ui.view">
+        <field name="name">ew.work.order.search</field>
+        <field name="model">ew.work.order</field>
+        <field name="arch" type="xml">
+<search><field name="platform_task_no"/><field name="name"/><field name="district"/><field name="technician_id"/><field name="team_id"/><field name="feeder_id"/><field name="task_type_id"/><field name="contract_id"/><filter string="Open" name="open" domain="[('state','in',('new','assigned','in_progress'))]"/><filter string="Executed" name="executed" domain="[('state','=','executed')]"/><filter string="Approved" name="approved" domain="[('state','=','approved')]"/><filter string="Late" name="late" domain="[('late_hours','>',0)]"/><filter string="Unbilled" name="unbilled" domain="[('state','=','approved'),('statement_id','=',False)]"/><filter string="Rework" name="rework" domain="[('is_rework','=',True)]"/><separator/><filter string="Status" name="group_state" context="{'group_by': 'state'}"/><filter string="Technician" name="group_technician_id" context="{'group_by': 'technician_id'}"/><filter string="Team" name="group_team_id" context="{'group_by': 'team_id'}"/><filter string="District" name="group_district" context="{'group_by': 'district'}"/><filter string="Contract" name="group_contract_id" context="{'group_by': 'contract_id'}"/><filter string="Task Type" name="group_task_type_id" context="{'group_by': 'task_type_id'}"/><filter string="Completed Month" name="group_completed_at_month" context="{'group_by': 'completed_at:month'}"/></search>
+        </field>
+    </record>
+    <record id="ew_work_order_pivot" model="ir.ui.view">
+        <field name="name">ew.work.order.pivot</field>
+        <field name="model">ew.work.order</field>
+        <field name="arch" type="xml">
+<pivot><field name="task_type_id" type="row"/><field name="amount" type="measure"/><field name="total_cost" type="measure"/><field name="margin" type="measure"/></pivot>
+        </field>
+    </record>
+    <record id="action_work_order" model="ir.actions.act_window">
+        <field name="name">Work Orders</field>
+        <field name="res_model">ew.work.order</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="action_profitability" model="ir.actions.act_window">
+        <field name="name">Work Order Profitability</field>
+        <field name="res_model">ew.work.order</field>
+        <field name="view_mode">list,pivot,form</field>
+        <field name="domain">[('state','!=','cancelled')]</field>
+    </record>
+    <record id="ew_reason_form" model="ir.ui.view">
+        <field name="name">ew.reason.form</field>
+        <field name="model">ew.reason.wizard</field>
+        <field name="arch" type="xml">
+<form ><sheet><group><field name="reason"/></group><field name="res_model" invisible="1"/><field name="res_ids" invisible="1"/><footer><button name="action_confirm" type="object" string="Confirm" class="btn-primary"/><button string="Discard" special="cancel"/></footer></sheet></form>
+        </field>
+    </record>
+    <record id="ew_intake_list" model="ir.ui.view">
+        <field name="name">ew.intake.list</field>
+        <field name="model">ew.task.intake</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="platform_task_no"/><field name="received_date"/><field name="task_type_id"/><field name="district"/><field name="team_id"/><field name="assigned_date"/><field name="work_order_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_intake_form" model="ir.ui.view">
+        <field name="name">ew.intake.form</field>
+        <field name="model">ew.task.intake</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_make_work_order" type="object" string="Create Work Order" invisible="state != 'pending'" class="btn-primary" groups="electrical_works.group_supervisor"/><button name="action_cancel" type="object" string="Cancel" invisible="state != 'pending'" groups="electrical_works.group_supervisor"/><button name="action_reopen" type="object" string="Reopen" invisible="state != 'cancelled'" groups="electrical_works.group_supervisor"/><field name="state" widget="statusbar" statusbar_visible="pending,converted"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="platform_task_no"/><field name="source"/><field name="task_type_id"/><field name="contract_id"/><field name="platform_account_id"/><field name="company_id"/></group><group><field name="received_date"/><field name="team_id"/><field name="assigned_date"/><field name="completed_at"/><field name="qty"/><field name="work_order_id"/></group></group><notebook><page string="Details" name="details"><group><group><field name="district"/><field name="station"/><field name="feeder_id"/><field name="work_category"/><field name="main_classification"/><field name="priority"/></group><group><field name="isolation_point"/><field name="latitude"/><field name="longitude"/><field name="notice_no"/><field name="materials"/><field name="description"/></group></group></page><page string="Evidence" name="evidence"><group><group string="Before"><field name="before_photo" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/><field name="before_photo_2" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/><field name="before_photo_3" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/></group><group string="After"><field name="after_photo" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/><field name="after_photo_2" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/><field name="after_photo_3" widget="image" class="oe_avatar" options="{'size': [120, 120]}"/></group></group></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_intake_search" model="ir.ui.view">
+        <field name="name">ew.intake.search</field>
+        <field name="model">ew.task.intake</field>
+        <field name="arch" type="xml">
+<search><field name="platform_task_no"/><field name="name"/><field name="district"/><field name="team_id"/><field name="task_type_id"/><filter string="Pending" name="pending" domain="[('state','=','pending')]"/><filter string="No Task Type" name="notype" domain="[('task_type_id','=',False),('state','=','pending')]"/><separator/><filter string="Status" name="group_state" context="{'group_by': 'state'}"/><filter string="Team" name="group_team_id" context="{'group_by': 'team_id'}"/><filter string="District" name="group_district" context="{'group_by': 'district'}"/></search>
+        </field>
+    </record>
+    <record id="action_intake" model="ir.actions.act_window">
+        <field name="name">Task Intake</field>
+        <field name="res_model">ew.task.intake</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_pending': 1}</field>
+    </record>
+    <record id="action_intake_make_orders" model="ir.actions.server">
+        <field name="name">Create Work Orders</field>
+        <field name="model_id" ref="model_ew_task_intake"/>
+        <field name="binding_model_id" ref="model_ew_task_intake"/>
+        <field name="binding_view_types">list</field>
+        <field name="group_ids" eval="[(4, ref('electrical_works.group_supervisor'))]"/>
+        <field name="state">code</field>
+        <field name="code">action = records.action_make_work_orders()</field>
+    </record>
+    <record id="ew_set_task_type_form" model="ir.ui.view">
+        <field name="name">ew.set.task.type.form</field>
+        <field name="model">ew.set.task.type.wizard</field>
+        <field name="arch" type="xml">
+<form ><sheet><group><field name="task_type_id"/></group><footer><button name="action_apply" type="object" string="Set Task Type" class="btn-primary"/><button string="Discard" special="cancel"/></footer></sheet></form>
+        </field>
+    </record>
+    <record id="action_set_task_type" model="ir.actions.act_window">
+        <field name="name">Set Task Type</field>
+        <field name="res_model">ew.set.task.type.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="model_ew_task_intake"/>
+        <field name="binding_view_types">list</field>
+        <field name="group_ids" eval="[(4, ref('electrical_works.group_supervisor'))]"/>
+    </record>
+    <record id="ew_task_import_list" model="ir.ui.view">
+        <field name="name">ew.task.import.list</field>
+        <field name="model">ew.task.import</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="import_date"/><field name="contract_id"/><field name="created_count"/><field name="updated_count"/><field name="skipped_count"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_task_import_form" model="ir.ui.view">
+        <field name="name">ew.task.import.form</field>
+        <field name="model">ew.task.import</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_import" type="object" string="Run Import" class="btn-primary"/><field name="state" widget="statusbar" statusbar_visible="draft,imported"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="import_file" filename="import_filename"/><field name="import_filename" invisible="1"/><field name="contract_id"/><field name="platform_account_id"/><field name="default_source"/><field name="swap_excel_dates"/></group><group><field name="import_date"/><field name="total_rows"/><field name="created_count"/><field name="updated_count"/><field name="skipped_count"/></group></group><notebook><page string="Log" name="log"><field name="log"/></page><page string="Column Mapping" name="mapping"><group><group><field name="col_task_no"/><field name="col_task_type"/><field name="col_received"/><field name="col_account"/><field name="col_district"/><field name="col_description"/><field name="col_station"/><field name="col_feeder"/><field name="col_category"/><field name="col_classification"/></group><group><field name="col_priority"/><field name="col_isolation"/><field name="col_latitude"/><field name="col_longitude"/><field name="col_team"/><field name="col_assigned"/><field name="col_closed"/><field name="col_qty"/><field name="col_materials"/><field name="col_notice"/></group></group></page></notebook></sheet></form>
+        </field>
+    </record>
+    <record id="action_task_import" model="ir.actions.act_window">
+        <field name="name">Task Import</field>
+        <field name="res_model">ew.task.import</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_material_list" model="ir.ui.view">
+        <field name="name">ew.material.list</field>
+        <field name="model">ew.material.issue</field>
+        <field name="arch" type="xml">
+<list><field name="name"/><field name="issue_date"/><field name="technician_id" widget="many2one_avatar_employee"/><field name="total_amount" sum="Total"/><field name="unallocated_amount" sum="Total"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_material_form" model="ir.ui.view">
+        <field name="name">ew.material.form</field>
+        <field name="model">ew.material.issue</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_supervisor"/><button name="action_restore" type="object" string="Restore" invisible="state != 'cancelled'" groups="electrical_works.group_supervisor"/><field name="state" widget="statusbar" statusbar_visible="issued,partial,settled"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="issue_date"/><field name="technician_id" widget="many2one_avatar_employee"/><field name="company_id"/></group><group><field name="total_amount"/><field name="unallocated_amount"/><field name="currency_id" readonly="1"/></group></group><notebook><page string="Materials" name="materials"><field name="line_ids"><list editable="bottom"><field name="product_id"/><field name="name"/><field name="qty"/><field name="rate"/><field name="returned_qty"/><field name="amount"/><field name="work_order_id"/><field name="currency_id" optional="hide"/></list></field></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_material_search" model="ir.ui.view">
+        <field name="name">ew.material.search</field>
+        <field name="model">ew.material.issue</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="technician_id"/><filter string="Not Linked to a Task" name="unalloc" domain="[('unallocated_amount','!=',0)]"/><separator/><filter string="Technician" name="group_technician_id" context="{'group_by': 'technician_id'}"/><filter string="Status" name="group_state" context="{'group_by': 'state'}"/></search>
+        </field>
+    </record>
+    <record id="action_material" model="ir.actions.act_window">
+        <field name="name">Material Issues</field>
+        <field name="res_model">ew.material.issue</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

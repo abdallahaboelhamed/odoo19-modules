@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_print_statement" model="ir.actions.report">
+        <field name="name">Monthly Statement</field>
+        <field name="model">ew.statement</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">electrical_works.report_statement</field>
+        <field name="binding_model_id" ref="model_ew_statement"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">object.name</field>
+    </record>
+    <template id="report_statement">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+<h2>Monthly Statement <span t-field="o.name"/></h2><table class="table table-sm table-borderless"><tbody><tr><td><strong>Customer</strong></td><td class="text-end"><span t-field="o.partner_id"/></td></tr><tr><td><strong>Contract</strong></td><td class="text-end"><span t-field="o.contract_id"/></td></tr><tr><td><strong>From Date</strong></td><td class="text-end"><span t-field="o.from_date"/></td></tr><tr><td><strong>To Date</strong></td><td class="text-end"><span t-field="o.to_date"/></td></tr></tbody></table><table class="table table-sm"><thead><tr><th>Task Type</th><th>Tasks</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead><tbody><tr t-foreach="o.line_ids" t-as="l"><td><span t-field="l.task_type_id"/></td><td><span t-field="l.task_count"/></td><td><span t-field="l.qty"/></td><td><span t-field="l.rate"/></td><td><span t-field="l.amount"/></td></tr></tbody></table><div class="row"><div class="col-6 offset-6"><table class="table table-sm table-borderless"><tbody><tr><td><strong>Gross Amount</strong></td><td class="text-end"><span t-field="o.gross_amount"/></td></tr><tr><td><strong>Late Penalty</strong></td><td class="text-end"><span t-field="o.penalty_amount"/></td></tr><tr><td><strong>Other Deduction</strong></td><td class="text-end"><span t-field="o.other_deduction"/></td></tr><tr><td><strong>Reversal Amount</strong></td><td class="text-end"><span t-field="o.reversal_amount"/></td></tr><tr><td><strong>Total Deductions</strong></td><td class="text-end"><span t-field="o.total_deduction"/></td></tr><tr><td><strong>Net Amount</strong></td><td class="text-end"><span t-field="o.net_amount"/></td></tr></tbody></table></div></div><t t-if="o.reversal_ids"><h4>Reversed Tasks</h4><table class="table table-sm"><thead><tr><th>Work Order</th><th>Billed In</th><th>Amount</th><th>Rejection Reason</th></tr></thead><tbody><tr t-foreach="o.reversal_ids" t-as="l"><td><span t-field="l.work_order_id"/></td><td><span t-field="l.original_statement_id"/></td><td><span t-field="l.amount"/></td><td><span t-field="l.rejection_reason"/></td></tr></tbody></table></t><h4>Tasks</h4><table class="table table-sm"><thead><tr><th>Task No</th><th>Feeder</th><th>Task Type</th><th>Completed At</th><th>Qty</th><th>Amount</th></tr></thead><tbody><tr t-foreach="o.task_ids" t-as="l"><td><span t-field="l.platform_task_no"/></td><td><span t-field="l.feeder_id"/></td><td><span t-field="l.task_type_id"/></td><td><span t-field="l.completed_at"/></td><td><span t-field="l.qty"/></td><td><span t-field="l.amount"/></td></tr></tbody></table><div class="row mt-5"><div class="col-6 text-center"><strong>Prepared By</strong><br/><br/>____________________</div><div class="col-6 text-center"><strong>Client Supervisor</strong><br/><br/>____________________</div></div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+    <record id="action_print_clearance" model="ir.actions.report">
+        <field name="name">Technician Monthly Clearance</field>
+        <field name="model">ew.clearance</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">electrical_works.report_clearance</field>
+        <field name="binding_model_id" ref="model_ew_clearance"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">object.name</field>
+    </record>
+    <template id="report_clearance">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+<h2>Technician Monthly Clearance <span t-field="o.name"/></h2><table class="table table-sm table-borderless"><tbody><tr><td><strong>Technician</strong></td><td class="text-end"><span t-field="o.technician_id"/></td></tr><tr><td><strong>From Date</strong></td><td class="text-end"><span t-field="o.from_date"/></td></tr><tr><td><strong>To Date</strong></td><td class="text-end"><span t-field="o.to_date"/></td></tr><tr><td><strong>Total Tasks</strong></td><td class="text-end"><span t-field="o.total_tasks"/></td></tr><tr><td><strong>Approved</strong></td><td class="text-end"><span t-field="o.approved_tasks"/></td></tr><tr><td><strong>On-Time %</strong></td><td class="text-end"><span t-field="o.on_time_percent"/></td></tr><tr><td><strong>Approved Work Value</strong></td><td class="text-end"><span t-field="o.work_value"/></td></tr><tr><td><strong>Still With the Technician</strong></td><td class="text-end"><span t-field="o.material_with_technician"/></td></tr><tr><td><strong>Tools Value</strong></td><td class="text-end"><span t-field="o.tools_value"/></td></tr></tbody></table><h4>Tasks</h4><table class="table table-sm"><thead><tr><th>Work Order</th><th>Task Type</th><th>Status</th><th>Completed</th><th>Late (Hours)</th></tr></thead><tbody><tr t-foreach="o.task_ids" t-as="l"><td><span t-field="l.work_order_id"/></td><td><span t-field="l.task_type_id"/></td><td><span t-field="l.work_state"/></td><td><span t-field="l.completed_at"/></td><td><span t-field="l.late_hours"/></td></tr></tbody></table><h4>Tools in Custody</h4><table class="table table-sm"><thead><tr><th>Tool</th><th>Qty</th><th>Value</th></tr></thead><tbody><tr t-foreach="o.tool_ids" t-as="l"><td><span t-field="l.product_id"/></td><td><span t-field="l.qty"/></td><td><span t-field="l.value"/></td></tr></tbody></table><p t-if="o.notes"><strong>Supervisor Notes</strong>: <span t-field="o.notes"/></p><div class="row mt-5"><div class="col-6 text-center"><strong>Technician</strong><br/><br/>____________________</div><div class="col-6 text-center"><strong>Supervisor</strong><br/><br/>____________________</div></div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+    <record id="action_print_tool_movement" model="ir.actions.report">
+        <field name="name">Tool Movement Receipt</field>
+        <field name="model">ew.tool.movement</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">electrical_works.report_tool_movement</field>
+        <field name="binding_model_id" ref="model_ew_tool_movement"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">object.name</field>
+    </record>
+    <template id="report_tool_movement">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+<h2>Tool Movement Receipt <span t-field="o.name"/></h2><table class="table table-sm table-borderless"><tbody><tr><td><strong>Movement Type</strong></td><td class="text-end"><span t-field="o.movement_type"/></td></tr><tr><td><strong>Date</strong></td><td class="text-end"><span t-field="o.posting_date"/></td></tr><tr><td><strong>Store</strong></td><td class="text-end"><span t-field="o.store_id"/></td></tr><tr><td><strong>Keeper</strong></td><td class="text-end"><span t-field="o.keeper_id"/></td></tr></tbody></table><p t-if="o.worker_id"><strong>Worker</strong>: <span t-field="o.worker_id"/></p><p t-if="o.worker_ids"><strong>Workers</strong>: <t t-out="', '.join(o.worker_ids.mapped('name'))"/></p><table class="table table-sm"><thead><tr><th>Tool</th><th>Qty</th></tr></thead><tbody><tr t-foreach="o.line_ids" t-as="l"><td><span t-field="l.product_id"/></td><td><span t-field="l.qty"/></td></tr></tbody></table><div class="row mt-5"><div class="col-6 text-center"><strong>Store Keeper</strong><br/><br/>____________________</div><div class="col-6 text-center"><strong>Worker</strong><br/><br/>____________________</div></div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

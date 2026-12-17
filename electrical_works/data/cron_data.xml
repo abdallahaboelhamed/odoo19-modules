@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="cron_idle" model="ir.cron">
+        <field name="name">Electrical Works: refresh account idle days</field>
+        <field name="model_id" ref="model_ew_platform_account"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_refresh_idle_days()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+    <record id="cron_expire" model="ir.cron">
+        <field name="name">Electrical Works: expire hire agreements</field>
+        <field name="model_id" ref="model_ew_hire_agreement"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_expire()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+    <record id="cron_alert" model="ir.cron">
+        <field name="name">Electrical Works: daily readiness alert</field>
+        <field name="model_id" ref="model_ew_readiness"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_alert()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+</odoo>

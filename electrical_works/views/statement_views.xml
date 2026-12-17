@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ew_statement_list" model="ir.ui.view">
+        <field name="name">ew.statement.list</field>
+        <field name="model">ew.statement</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="title"/><field name="contract_id"/><field name="partner_id" optional="hide"/><field name="from_date"/><field name="to_date"/><field name="task_count"/><field name="net_amount" sum="Total"/><field name="our_share_amount" sum="Total"/><field name="margin" sum="Total" optional="hide"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_statement_form" model="ir.ui.view">
+        <field name="name">ew.statement.form</field>
+        <field name="model">ew.statement</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_stage" type="object" string="Next Workflow Step" invisible="state == 'cancelled' or paid_time" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_reload" type="object" string="Reload Approved Tasks" invisible="state != 'draft'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_submit" type="object" string="Submit" invisible="state != 'draft' or not approved_time" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_create_invoice" type="object" string="Create Customer Invoice" invisible="state != 'submitted' or invoice_name" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_manager,electrical_works.group_accountant" confirm="Cancel this statement and release its tasks?"/><button name="action_draft" type="object" string="Reset to Draft" invisible="state != 'cancelled'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><field name="state" widget="statusbar" statusbar_visible="draft,submitted"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="title"/><field name="contract_id"/><field name="partner_id"/><field name="selection_mode"/><field name="company_id"/></group><group><field name="from_date"/><field name="to_date"/><field name="posting_date"/></group></group><group><field name="feeder_ids" widget="many2many_tags" invisible="selection_mode != 'feeder'" readonly="state != 'draft'"/></group><group string="Statement Workflow"><group><field name="photos_time"/><field name="reviewed_time"/><field name="reviewed_by_id"/><field name="uploaded_time"/><field name="uploaded_file" filename="uploaded_filename"/><field name="uploaded_filename" invisible="1"/></group><group><field name="approved_time"/><field name="approved_by_name"/><field name="paid_time"/><field name="payment_id" groups="account.group_account_invoice"/><field name="invoice_name" invisible="not invoice_name" groups="!account.group_account_invoice"/><field name="invoice_id" invisible="not invoice_id" groups="account.group_account_invoice"/></group></group><notebook><page string="Items" name="items"><field name="line_ids" readonly="1"><list ><field name="task_type_id"/><field name="task_count"/><field name="qty"/><field name="rate"/><field name="amount" sum="Total"/><field name="currency_id" optional="hide"/></list></field></page><page string="Tasks" name="tasks"><field name="task_ids" readonly="1"><list ><field name="work_order_id"/><field name="platform_task_no"/><field name="feeder_id"/><field name="task_type_id"/><field name="completed_at"/><field name="qty"/><field name="rate"/><field name="amount" sum="Total"/><field name="currency_id" optional="hide"/></list></field></page><page string="Selected Work Orders" name="selection" invisible="selection_mode != 'orders'"><button name="action_add_unbilled" type="object" string="Add All Approved Tasks" invisible="state != 'draft'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><field name="selected_order_ids" readonly="state != 'draft'" domain="[('contract_id', '=', contract_id), ('state', '=', 'approved'), ('statement_id', '=', False)]"><list><field name="name"/><field name="platform_task_no"/><field name="feeder_id"/><field name="task_type_id"/><field name="completed_at"/><field name="amount"/><field name="currency_id" optional="hide"/></list></field></page><page string="Reversals" name="reversals"><field name="reversal_ids" readonly="1"><list ><field name="work_order_id"/><field name="task_type_id"/><field name="original_statement_id"/><field name="amount"/><field name="rejection_reason"/><field name="currency_id" optional="hide"/></list></field></page></notebook><group><group string="Deductions"><field name="rejected_count"/><field name="rejected_amount"/><field name="late_count"/><field name="penalty_amount"/><field name="reversal_count"/><field name="reversal_amount"/><field name="other_deduction"/><field name="deduction_note"/><field name="total_deduction"/></group><group string="Totals"><field name="task_count"/><field name="gross_amount"/><field name="net_amount"/><field name="partner_share_percent"/><field name="partner_share_amount"/><field name="our_share_amount"/><field name="total_cost"/><field name="margin"/><field name="margin_percent"/><field name="currency_id" readonly="1"/></group></group></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_statement_search" model="ir.ui.view">
+        <field name="name">ew.statement.search</field>
+        <field name="model">ew.statement</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="title"/><field name="contract_id"/><field name="partner_id"/><filter string="Draft" name="draft" domain="[('state','=','draft')]"/><filter string="Unpaid" name="unpaid" domain="[('state','=','submitted'),('paid_time','=',False)]"/><separator/><filter string="Contract" name="group_contract_id" context="{'group_by': 'contract_id'}"/><filter string="Status" name="group_state" context="{'group_by': 'state'}"/></search>
+        </field>
+    </record>
+    <record id="action_statement" model="ir.actions.act_window">
+        <field name="name">Work Statements</field>
+        <field name="res_model">ew.statement</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_stage_form" model="ir.ui.view">
+        <field name="name">ew.stage.form</field>
+        <field name="model">ew.statement.stage.wizard</field>
+        <field name="arch" type="xml">
+<form ><sheet><group><field name="stage"/><field name="when"/><field name="statement_id" invisible="1"/><field name="approver" invisible="stage != 'approval'" required="stage == 'approval'"/><field name="file" filename="filename" invisible="stage != 'upload'" required="stage == 'upload'"/><field name="filename" invisible="1"/><field name="payment_id" invisible="stage != 'payment'" groups="account.group_account_invoice"/></group><footer><button name="action_confirm" type="object" string="Confirm" class="btn-primary"/><button string="Discard" special="cancel"/></footer></sheet></form>
+        </field>
+    </record>
+    <record id="ew_incentive_list" model="ir.ui.view">
+        <field name="name">ew.incentive.list</field>
+        <field name="model">ew.incentive</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="from_date"/><field name="to_date"/><field name="total_tasks"/><field name="total_incentive" sum="Total"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_incentive_form" model="ir.ui.view">
+        <field name="name">ew.incentive.form</field>
+        <field name="model">ew.incentive</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_calculate" type="object" string="Calculate" invisible="state not in ('draft','calculated')" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_post" type="object" string="Post to Payroll" invisible="state != 'calculated'" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_draft" type="object" string="Reset to Draft" invisible="state != 'cancelled'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><field name="state" widget="statusbar" statusbar_visible="draft,calculated,posted"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="from_date"/><field name="to_date"/><field name="payroll_date"/><field name="company_id"/><field name="contract_id"/></group><group><field name="per_task_rate"/><field name="min_tasks"/><field name="on_time_only"/><field name="total_tasks"/><field name="total_incentive"/><field name="currency_id" readonly="1"/></group></group><notebook><page string="Technicians" name="technicians"><field name="line_ids"><list editable="bottom"><field name="employee_id"/><field name="task_count" readonly="1"/><field name="revenue" readonly="1"/><field name="amount"/><field name="currency_id" optional="hide"/></list></field></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="action_incentive" model="ir.actions.act_window">
+        <field name="name">Production Incentives</field>
+        <field name="res_model">ew.incentive</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_clearance_list" model="ir.ui.view">
+        <field name="name">ew.clearance.list</field>
+        <field name="model">ew.clearance</field>
+        <field name="arch" type="xml">
+<list ><field name="name"/><field name="technician_id" widget="many2one_avatar_employee"/><field name="from_date"/><field name="to_date"/><field name="total_tasks"/><field name="approved_tasks"/><field name="on_time_percent"/><field name="work_value" sum="Total"/><field name="fixed_salary" optional="hide"/><field name="currency_id" optional="hide"/><field name="state" widget="badge"/></list>
+        </field>
+    </record>
+    <record id="ew_clearance_form" model="ir.ui.view">
+        <field name="name">ew.clearance.form</field>
+        <field name="model">ew.clearance</field>
+        <field name="arch" type="xml">
+<form ><header><button name="action_reload" type="object" string="Reload" invisible="state != 'draft'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_submit" type="object" string="Submit" invisible="state != 'draft'" class="btn-primary" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_cancel" type="object" string="Cancel" invisible="state == 'cancelled'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><button name="action_draft" type="object" string="Reset to Draft" invisible="state != 'cancelled'" groups="electrical_works.group_manager,electrical_works.group_accountant"/><field name="state" widget="statusbar" statusbar_visible="draft,submitted"/></header><sheet><div class="oe_title"><h1><field name="name" readonly="1"/></h1></div><group><group><field name="technician_id" widget="many2one_avatar_employee"/><field name="from_date"/><field name="to_date"/><field name="company_id"/></group><group><field name="total_tasks"/><field name="approved_tasks"/><field name="executed_tasks"/><field name="rejected_tasks"/><field name="open_tasks"/><field name="rework_tasks"/></group></group><group><group><field name="on_time_tasks"/><field name="on_time_percent"/><field name="late_hours_total"/><field name="work_value"/></group><group><field name="fixed_salary"/><field name="salary_source"/><field name="cost_per_task"/><field name="incentive_amount"/><field name="currency_id" readonly="1"/></group></group><group><group string="Materials"><field name="material_issued"/><field name="material_returned"/><field name="material_on_tasks"/><field name="material_with_technician"/></group><group><field name="tools_value"/><field name="notes"/></group></group><notebook><page string="Tasks" name="tasks"><field name="task_ids" readonly="1"><list ><field name="work_order_id"/><field name="received_date"/><field name="completed_at"/><field name="task_type_id"/><field name="district"/><field name="work_state"/><field name="within_sla"/><field name="late_hours"/><field name="is_rework"/><field name="amount"/><field name="currency_id" optional="hide"/></list></field></page><page string="Tools" name="tools"><field name="tool_ids" readonly="1"><list ><field name="product_id"/><field name="qty"/><field name="value"/><field name="currency_id" optional="hide"/></list></field></page></notebook></sheet><chatter/></form>
+        </field>
+    </record>
+    <record id="ew_clearance_search" model="ir.ui.view">
+        <field name="name">ew.clearance.search</field>
+        <field name="model">ew.clearance</field>
+        <field name="arch" type="xml">
+<search><field name="name"/><field name="technician_id"/><separator/><filter string="Technician" name="group_technician_id" context="{'group_by': 'technician_id'}"/><filter string="Month" name="group_from_date_month" context="{'group_by': 'from_date:month'}"/></search>
+        </field>
+    </record>
+    <record id="action_clearance" model="ir.actions.act_window">
+        <field name="name">Monthly Clearances</field>
+        <field name="res_model">ew.clearance</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ew_clearance_batch_form" model="ir.ui.view">
+        <field name="name">ew.clearance.batch.form</field>
+        <field name="model">ew.clearance.batch.wizard</field>
+        <field name="arch" type="xml">
+<form ><sheet><group><field name="month"/><field name="technician_ids" widget="many2many_tags"/></group><footer><button name="action_create" type="object" string="Create Clearances" class="btn-primary"/><button string="Discard" special="cancel"/></footer></sheet></form>
+        </field>
+    </record>
+    <record id="action_clearance_batch" model="ir.actions.act_window">
+        <field name="name">Create Monthly Clearances</field>
+        <field name="res_model">ew.clearance.batch.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
